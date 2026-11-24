@@ -1,0 +1,8 @@
+00:20:03 {'kind': 'fe', 'cone': 'octant', 'tag': 'oct_helicity', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045147072883, 'status': None, 'seconds': 7.100496768951416, 'error': ''}
+00:20:04 {'kind': 'fe', 'cone': 'octant', 'tag': 'oct_helicity', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045619849852, 'status': None, 'seconds': 8.192962884902954, 'error': ''}
+00:20:11 {'kind': 'fe', 'cone': 'octant', 'tag': 'oct_helicity', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620324983, 'status': None, 'seconds': 8.607621431350708, 'error': ''}
+00:20:25 {'kind': 'fe', 'cone': 'octant', 'tag': 'oct_helicity', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.767204562045642, 'status': None, 'seconds': 20.897414922714233, 'error': ''}
+00:20:33 {'kind': 'fe', 'cone': 'quarter', 'tag': 'helicity_other', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.6308818950501077, 'status': None, 'seconds': 21.613107681274414, 'error': ''}
+00:20:48 {'kind': 'fe', 'cone': 'fichera', 'tag': 'helicity_other', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.19015152288862858, 'status': None, 'seconds': 15.141698360443115, 'error': ''}
+00:20:51 {'kind': 'fe', 'cone': 'lcone', 'tag': 'helicity_other', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.6294952812071504, 'status': None, 'seconds': 25.81566572189331, 'error': ''}
+ALL_DONE

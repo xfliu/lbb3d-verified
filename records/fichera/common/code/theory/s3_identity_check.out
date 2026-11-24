@@ -1,0 +1,2 @@
+{'sum_of_isotypic_idempotents_is_1': True, 'idempotent': True, 'orthogonal': True, 'central_eE': True, 'p_minus_kills_triv': True, 'p_plus_kills_sgn': True, 'eE p- c^-1 p+ c p- = 3/4 eE p-': True, 'eE p+ c^-1 p- c p+ = 3/4 eE p+': True}
+ALL IDENTITIES HOLD (exact)

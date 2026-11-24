@@ -1,0 +1,80 @@
+[
+ {
+  "domain": "fichera",
+  "d": 4,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.692997534167",
+  "beta_upper_exact": "0.391792333918",
+  "matches_stored": true
+ },
+ {
+  "domain": "fichera",
+  "d": 8,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.779594407799",
+  "beta_upper_exact": "0.331968064881",
+  "matches_stored": true
+ },
+ {
+  "domain": "fichera",
+  "d": 12,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.792727628045",
+  "beta_upper_exact": "0.321925746062",
+  "matches_stored": true
+ },
+ {
+  "domain": "fichera",
+  "d": 16,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.798615299037",
+  "beta_upper_exact": "0.317320579985",
+  "matches_stored": true
+ },
+ {
+  "domain": "fichera",
+  "d": 18,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.800394852943",
+  "beta_upper_exact": "0.315915453134",
+  "matches_stored": true
+ },
+ {
+  "domain": "fichera",
+  "d": 20,
+  "sym": [
+   null,
+   null,
+   null
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.802453899040",
+  "beta_upper_exact": "0.314281801064",
+  "matches_stored": true
+ }
+]

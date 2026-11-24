@@ -1,0 +1,1 @@
+[{"kind": "dualconv", "a": "oct_main_n64.npz", "b": "oct_main_n128.npz", "tag": "dualconv"}, {"kind": "dualconv", "a": "oct_main_n128.npz", "b": "oct_main_n256.npz", "tag": "dualconv"}, {"kind": "dualconv", "a": "oct_clean_n192.npz", "b": "oct_clean_n256.npz", "tag": "dualconv"}, {"kind": "dualconv", "a": "oct_main_n256.npz", "b": "oct_clean_n256.npz", "tag": "dualconv"}]

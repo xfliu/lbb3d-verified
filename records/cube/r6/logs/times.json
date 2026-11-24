@@ -1,0 +1,408 @@
+{
+ "cert_k7685": {
+  "wall": null,
+  "maxrss_gb": null,
+  "gram_s": [
+   1259,
+   1466
+  ],
+  "free_dofs": [
+   "356296",
+   "356295"
+  ],
+  "factor_solve_s": [
+   "24",
+   "26"
+  ]
+ },
+ "cert_k7685_c110": {
+  "wall": "1:13:44",
+  "maxrss_gb": 16.22,
+  "gram_s": [
+   3512
+  ],
+  "free_dofs": [
+   "356296"
+  ],
+  "factor_solve_s": [
+   "34"
+  ]
+ },
+ "cert_k7685_c111": {
+  "wall": "1:19:56",
+  "maxrss_gb": 17.44,
+  "gram_s": [
+   3871
+  ],
+  "free_dofs": [
+   "356296"
+  ],
+  "factor_solve_s": [
+   "35"
+  ]
+ },
+ "cert_k769_c000": {
+  "wall": "1:10:00",
+  "maxrss_gb": 16.21,
+  "gram_s": [
+   3457
+  ],
+  "free_dofs": [
+   "356296"
+  ],
+  "factor_solve_s": [
+   "25"
+  ]
+ },
+ "cert_k769_c100": {
+  "wall": "1:12:01",
+  "maxrss_gb": 16.23,
+  "gram_s": [
+   3559
+  ],
+  "free_dofs": [
+   "356295"
+  ],
+  "factor_solve_s": [
+   "25"
+  ]
+ },
+ "cert_k769_c110": {
+  "wall": "1:17:34",
+  "maxrss_gb": 16.88,
+  "gram_s": [
+   3890
+  ],
+  "free_dofs": [
+   "356296"
+  ],
+  "factor_solve_s": [
+   "26"
+  ]
+ },
+ "cert_k769_c111": {
+  "wall": "1:24:30",
+  "maxrss_gb": 17.6,
+  "gram_s": [
+   4268
+  ],
+  "free_dofs": [
+   "356296"
+  ],
+  "factor_solve_s": [
+   "25"
+  ]
+ },
+ "cert_k770": {
+  "wall": "2:10:41",
+  "maxrss_gb": 21.78,
+  "gram_s": [
+   1426,
+   1456,
+   1558,
+   1770
+  ],
+  "free_dofs": [
+   "356296",
+   "356295",
+   "356296",
+   "356296"
+  ],
+  "factor_solve_s": [
+   "25",
+   "27",
+   "27",
+   "27"
+  ]
+ },
+ "cert_n32_k7685_c000": {
+  "wall": "3:07:37",
+  "maxrss_gb": 45.25,
+  "gram_s": [
+   9286
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "111"
+  ]
+ },
+ "cert_n32_k7685_c100": {
+  "wall": "3:19:06",
+  "maxrss_gb": 45.93,
+  "gram_s": [
+   9993
+  ],
+  "free_dofs": [
+   "724407"
+  ],
+  "factor_solve_s": [
+   "111"
+  ]
+ },
+ "cert_n32_k7685_c110": {
+  "wall": "3:16:00",
+  "maxrss_gb": 46.49,
+  "gram_s": [
+   9770
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "110"
+  ]
+ },
+ "cert_n32_k7685_c111": {
+  "wall": "3:38:27",
+  "maxrss_gb": 48.15,
+  "gram_s": [
+   11078
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "114"
+  ]
+ },
+ "cert_n32_k768_c000": {
+  "wall": "5:03:49",
+  "maxrss_gb": 45.0,
+  "gram_s": [
+   15776
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "96"
+  ]
+ },
+ "cert_n32_k768_c100": {
+  "wall": "5:00:40",
+  "maxrss_gb": 45.86,
+  "gram_s": [
+   15494
+  ],
+  "free_dofs": [
+   "724407"
+  ],
+  "factor_solve_s": [
+   "110"
+  ]
+ },
+ "cert_n32_k768_c110": {
+  "wall": "5:12:26",
+  "maxrss_gb": 46.5,
+  "gram_s": [
+   16215
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "114"
+  ]
+ },
+ "cert_n32_k768_c111": {
+  "wall": "5:16:35",
+  "maxrss_gb": 48.24,
+  "gram_s": [
+   16453
+  ],
+  "free_dofs": [
+   "724408"
+  ],
+  "factor_solve_s": [
+   "110"
+  ]
+ },
+ "sc1_n16_lower": {
+  "wall": null,
+  "maxrss_gb": null,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc1_n32_lower": {
+  "wall": null,
+  "maxrss_gb": null,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc2_n16_belowfloor": {
+  "wall": null,
+  "maxrss_gb": null,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc2_n32_belowfloor": {
+  "wall": null,
+  "maxrss_gb": null,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc3_nearfloor_k7681_c000": {
+  "wall": "45:18.17",
+  "maxrss_gb": 3.3,
+  "gram_s": [
+   2456
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc3_nearfloor_k7681_c100": {
+  "wall": "46:54.78",
+  "maxrss_gb": 3.46,
+  "gram_s": [
+   2552
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc3_nearfloor_k7681_c110": {
+  "wall": "1:26:47",
+  "maxrss_gb": 3.59,
+  "gram_s": [
+   4898
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc3_nearfloor_k7681_c111": {
+  "wall": "2:02:40",
+  "maxrss_gb": 3.61,
+  "gram_s": [
+   6883
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k7685_c000": {
+  "wall": "45:00.43",
+  "maxrss_gb": 3.44,
+  "gram_s": [
+   2431
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k7685_c100": {
+  "wall": "46:52.94",
+  "maxrss_gb": 3.48,
+  "gram_s": [
+   2528
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k7685_c110": {
+  "wall": "1:08:33",
+  "maxrss_gb": 3.76,
+  "gram_s": [
+   3825
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k7685_c111": {
+  "wall": "1:13:22",
+  "maxrss_gb": 3.83,
+  "gram_s": [
+   4112
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k769_c000": {
+  "wall": "1:05:57",
+  "maxrss_gb": 3.42,
+  "gram_s": [
+   3668
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k769_c100": {
+  "wall": "1:07:45",
+  "maxrss_gb": 3.36,
+  "gram_s": [
+   3770
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k769_c110": {
+  "wall": "1:15:11",
+  "maxrss_gb": 3.45,
+  "gram_s": [
+   4209
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_k769_c111": {
+  "wall": "1:24:18",
+  "maxrss_gb": 3.53,
+  "gram_s": [
+   4747
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_n32_k7685_c000": {
+  "wall": "3:15:19",
+  "maxrss_gb": 8.4,
+  "gram_s": [
+   10918
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_n32_k7685_c100": {
+  "wall": "3:35:05",
+  "maxrss_gb": 8.57,
+  "gram_s": [
+   12074
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_n32_k7685_c110": {
+  "wall": "3:49:31",
+  "maxrss_gb": 8.73,
+  "gram_s": [
+   12996
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc4_corrupt_n32_k7685_c111": {
+  "wall": "3:55:23",
+  "maxrss_gb": 8.88,
+  "gram_s": [
+   13253
+  ],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc6_check_global_k769": {
+  "wall": "3:22.24",
+  "maxrss_gb": 1.03,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ },
+ "sc6_check_global_n32_k768": {
+  "wall": "4:29.60",
+  "maxrss_gb": 3.67,
+  "gram_s": [],
+  "free_dofs": [],
+  "factor_solve_s": []
+ }
+}

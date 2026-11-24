@@ -1,0 +1,25 @@
+[indep_mc] cross-checks {"cls": "111", "kappa0": "87/100", "mu": 2, "N": 289, "ndof": 490853, "Jd_quad_err": 2.42861286636753e-16, "Id_quad_err": 4.3021142204224816e-16, "funcs_equal_certifier": true, "ndof_equal": true, "fixed_dofs_of_corrector_zero": true, "scale_rel_diff_vs_certifier": 0.0, "xcheck_Dhat_rel": 2.8508731541831763e-15, "xcheck_Dhat_nonzero_entries": 126258, "xcheck_K_rel": 5.2923970511575005e-14, "xcheck_W_abs": 0.0}
+[indep_mc] RESULT {"cls": "111", "kappa0": "87/100", "mu": 2, "N": 289, "ndof": 490853, "Jd_quad_err": 2.42861286636753e-16, "Id_quad_err": 4.3021142204224816e-16, "funcs_equal_certifier": true, "ndof_equal": true, "fixed_dofs_of_corrector_zero": true, "scale_rel_diff_vs_certifier": 0.0, "xcheck_Dhat_rel": 2.8508731541831763e-15, "xcheck_Dhat_nonzero_entries": 126258, "xcheck_K_rel": 5.2923970511575005e-14, "xcheck_W_abs": 0.0, "points": 20130504, "batches": 4, "lam_true_MC": 0.2565891411475876, "lam_true_MC_se": 5.445389469109365e-06, "lam_true_batches": [0.2565870781656904, 0.25657468693719654, 0.25659563805540664, 0.2565991632082635], "lam_cert_main_plus_rim": 0.25970606380517114, "lam_cert_bound_matrix": 0.2602335188876138, "lam_min_bound_minus_true": 6.373735503498962e-05, "lam_min_certMR_minus_true": 1.3936768909510456e-07, "lam_max_certMR_minus_true": 0.0031185123239411976, "rel_frob_diff_MR": 0.011467846074575244, "top10_diag": [[6, 0.09355281806959642, 0.09461096214754873], [0, 0.08667046248712867, 0.08769049795192362], [15, 0.034362541420310186, 0.034459958943784466], [16, 0.026055493005989538, 0.02633374337146241], [7, 0.019271291368793762, 0.019451728035699452], [199, 0.019045699255955045, 0.019184217514884267], [239, 0.019045316908849474, 0.019184217514884618], [159, 0.010879781453003865, 0.010940639255003977], [129, 0.01087977792775549, 0.010940639255004273], [144, 0.009852776728897034, 0.009907597120559697]], "entries_compared": 4674, "entry_rel_diff_median": 0.005924183759070598, "entry_rel_diff_max": 0.1423707428070391, "rayleigh_cert_MR_at_true_top": 0.25970603869455483, "time_s": 126.44400215148926}
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/host/indep_mc.py ../box_B20.npz 87/100 111 ../corr_B20_111.npz 20000000 4 2 24 ../cert_B20_all_87_100_G111.npz 0.003981071705534973 4 /home/xfliu/App/lbbaudit/code"
+	User time (seconds): 2723.92
+	System time (seconds): 195.74
+	Percent of CPU this job got: 2196%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2284604
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 89769470
+	Voluntary context switches: 16772
+	Involuntary context switches: 3857
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

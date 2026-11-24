@@ -1,0 +1,28 @@
+[check_quad] certified kernel on 5 tets, 194 pieces (97 rim), eps 1.2e-11 7.7e-14  PRM {'MU': 2, 'RULES': (1, 2, 3, 4, 5, 8, 9)}
+[check_quad] GJ n=10 (exact to degree 19) done
+[check_quad] GJ n=12 (exact to degree 23) done
+[check_quad] GJ n=14 (exact to degree 27) done
+[check_quad] RESULT {"cls": "011", "pdeg": 4, "code": "/home/xfliu/App/lbbaudit/code_r3", "tets": [19461, 43712, 46268, 55717, 82428], "pieces": 194, "rim_pieces": 97, "eps_main": 1.2173102914820911e-11, "eps_rim": 7.726519840556455e-14, "scaled_eps_main": 1.3170423942809839e-05, "cert_vs_GJ14": 9.76030096342819e-10, "cert_vs_GJ12": 9.760301837189231e-10, "cert_vs_GJ10": 9.760301837189231e-10, "GJ10_vs_GJ14": 1.922274290427157e-15, "GJ12_vs_GJ14": 6.990088328826026e-16, "enclosure_ratio_unscaled": 0.00023134108270391086, "max_abs_diff_unscaled": 2.8340134228352788e-15, "max_abs_G_unscaled": 2.638591942938362e-06, "n_pieces_deg19_not_exact": 0, "worst_pieces": [], "bad_by_type": {"rim,psi,D": 0, "rim,nopsi,D": 0, "norim,psi,D": 0, "norim,nopsi,D": 0, "noD": 0, "noD,psi": 0}}
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/host/check_quad.py ../box_B20.npz 87/100 011 ../corr_B20_011.npz 2 2 2 0.15 1000 0.00223872113856834"
+	User time (seconds): 357.51
+	System time (seconds): 29.60
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:27.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10859472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1367333
+	Voluntary context switches: 7
+	Involuntary context switches: 308
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

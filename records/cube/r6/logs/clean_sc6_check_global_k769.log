@@ -1,0 +1,24 @@
+[check_global] RESULT {"cls": "110", "kappa0": "769/1000", "mu": 2, "points": 30496896, "lam_true_MC": 0.7907414440085287, "lam_cert_main_plus_rim": 0.8359383916680869, "lam_min_certMR_minus_true": 8.263361773324638e-07, "lam_max_certMR_minus_true": 0.04546540120685198, "rel_frob_diff": 0.05534737329277918, "time_s": 193.57076692581177}
+	Command being timed: "/home/xfliu/App/lbbcert_r6/env/bin/python check_global.py rec.npz 769/1000 110 corr769_110.npz 30000000 16 2 12 cert_k769_c110_G110.npz"
+	User time (seconds): 2259.71
+	System time (seconds): 50.00
+	Percent of CPU this job got: 1142%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:22.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1034368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3203431
+	Voluntary context switches: 613
+	Involuntary context switches: 2550
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

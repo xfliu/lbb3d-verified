@@ -1,0 +1,5 @@
+[     1.6s] exact data checks passed (2 s)
+[     4.8s] W_T exact -> W_up (3 s)
+[   132.8s] pieces: 7809114 (levels [48864, 14868, 504672, 4835766, 2404944]) (128 s)
+[   241.7s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 96/125 (min eigenvalue -1.164e-05)
+[   241.9s] wrote sc2_n16_belowfloor.json

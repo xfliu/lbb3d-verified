@@ -1,0 +1,37 @@
+[     2.0s] exact data checks passed (1 s)
+[     4.9s] W_T exact -> W_up (3 s)
+[    27.7s] pieces: 1010218 (levels [40082, 63768, 905856, 512]) (23 s)
+[    51.1s] weights: {"n_weights": 265773, "all_pd": true, "min_eig_float": 0.004074462633617558, "kappa0_dyadic_num_2pow50": "1058345912432066", "min_eig_at": {"tet": 37699, "level": 2, "centroid": [-0.4414, 0.3086, 0.1172], "phi_min": 1.3557331356795839, "rho_up": 0.00909306772796107, "min_eig_without_rho": 0.013156357952701066}, "kappa0_minus_max_lam_W": -2.1057501404369683, "min_eig_by_location": {"reentrant_edge": 0.045105001670354014, "reentrant_end_vertex": 0.045112158378078644, "convex_edges": 0.0451047044471401, "convex_vertices": 0.045104805215198496, "elsewhere": 0.004074462633617558}, "max_b00": 245.13140937058046, "mean_lamc_where_psi": 0.8867997456559784} (23 s)
+[   785.3s] class (0, 0, 0, 0) Gram: 422046126 points, 543297 rim pieces, eps_main 4.39e-08, eps_rim 3.05e-08, delta 2.758e-02 (635 s, peak 4.8 GB)
+[   785.6s] class (0, 0, 0, 0) final: {"lambda_up": 0.07746814064137317, "lambda_float": 0.0774504802632257, "lam_matrix_up": 0.0774504802632269, "shift": 1.766037814627612e-05, "t": 0.035481338923357565, "eps_main": 4.3948158989529275e-08, "eps_rim": 3.0460882051483343e-08, "eps_delta": 6.891556431942489e-13, "lam_main": 0.037171665475268165, "lam_rim": 0.03812474403484799, "lam_delta": 0.0002558286999890295, "lam_main_plus_rim": 0.0748704717587447, "certified": true, "delta_trace_bound": 0.027579242799346978, "N": 208, "ndof": 357701, "points": 422046126, "rim_pieces": 543297, "gram_time_s": 634.7112786769867, "final_time_s": 0.3635125160217285}
+[  1249.0s] class (0, 0, 0, 1) Gram: 422046126 points, 543297 rim pieces, eps_main 6.36e-08, eps_rim 3.36e-08, delta 2.773e-02 (412 s, peak 5.4 GB)
+[  1249.5s] class (0, 0, 0, 1) final: {"lambda_up": 0.07724416531648833, "lambda_float": 0.07722069675876345, "lam_matrix_up": 0.07722069675876485, "shift": 2.346855772346979e-05, "t": 0.035481338923357565, "eps_main": 6.358895507051165e-08, "eps_rim": 3.3556473125472706e-08, "eps_delta": 6.940310887009713e-13, "lam_main": 0.03702718658191265, "lam_rim": 0.03802711787610362, "lam_delta": 0.0002558286999890295, "lam_main_plus_rim": 0.074637068832491, "certified": true, "delta_trace_bound": 0.02773308155686303, "N": 212, "ndof": 357701, "points": 422046126, "rim_pieces": 543297, "gram_time_s": 411.8979675769806, "final_time_s": 0.4707365036010742}
+[  1997.1s] class (0, 0, 1, 0) Gram: 422046126 points, 543297 rim pieces, eps_main 1.11e-07, eps_rim 4.89e-08, delta 3.120e-02 (689 s, peak 6.2 GB)
+[  1997.8s] class (0, 0, 1, 0) final: {"lambda_up": 0.9571934981085096, "lambda_float": 0.9571500514195432, "lam_matrix_up": 0.9571500514195623, "shift": 4.344668894734097e-05, "t": 0.00707945784384138, "eps_main": 1.1079690713602055e-07, "eps_rim": 4.885893574071305e-08, "eps_delta": 7.824715467803e-13, "lam_main": 0.5688655512000629, "lam_rim": 0.3861760545795858, "lam_delta": 0.0002558286999890295, "lam_main_plus_rim": 0.951912553909595, "certified": true, "delta_trace_bound": 0.031197067858835185, "N": 252, "ndof": 357701, "points": 422046126, "rim_pieces": 543297, "gram_time_s": 689.0044014453888, "final_time_s": 0.6317758560180664}
+[  2851.4s] class (0, 0, 1, 1) Gram: 422046126 points, 543297 rim pieces, eps_main 1.38e-07, eps_rim 5.25e-08, delta 3.127e-02 (797 s, peak 6.2 GB)
+[  2852.0s] class (0, 0, 1, 1) final: {"lambda_up": 0.4751336875571092, "lambda_float": 0.47508064830880153, "lam_matrix_up": 0.47508064830881036, "shift": 5.303924829885509e-05, "t": 0.01, "eps_main": 1.3847750787916264e-07, "eps_rim": 5.249496416973358e-08, "eps_delta": 7.856643203999444e-13, "lam_main": 0.3341551258419565, "lam_rim": 0.13935938382542568, "lam_delta": 0.0002558286999890295, "lam_main_plus_rim": 0.47228414650044703, "certified": true, "delta_trace_bound": 0.03127265937222623, "N": 256, "ndof": 357701, "points": 422046126, "rim_pieces": 543297, "gram_time_s": 796.9499609470367, "final_time_s": 0.6124463081359863}
+[  2853.3s] RESULT: CERTIFIED kappa(lprism) <= 47/50
+[  2853.3s] wrote cert_k94.json
+	Command being timed: "/home/xfliu/App/lbbLcert/env/bin/python /home/xfliu/App/lbbLcert/work/v4/certL/lc_cert2.py certify --data ../lprism_L7.npz --kappa0 94/100 --procs 44 --diag 1 --cref 0 --classes 0000,0001,0010,0011 --lr 2 --epsc 0.15 --mu 2 --corr corr_d1c0_{cls}_k94.npz --out cert_k94.json"
+	User time (seconds): 93751.12
+	System time (seconds): 11912.40
+	Percent of CPU this job got: 3702%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 47:33.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3146940
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 564955787
+	Voluntary context switches: 91822
+	Involuntary context switches: 154287
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

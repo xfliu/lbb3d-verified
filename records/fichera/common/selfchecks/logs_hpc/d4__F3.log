@@ -1,0 +1,31 @@
+[     9.0s] Fichera mesh: 115248 tets (full), 19208 in F6, 3935 F6 vertices; 398 candidate balls
+[    45.7s] design SDP: 19208 tets, 398 ball orbits, 56000 (tet,cell) pairs
+[   475.1s] stage 1: {"sdp_status": "AlmostSolved", "sdp_obj": 33.03912952776204, "sdp_time": 396.27909111976624, "sdp_rows": 201543, "sdp_lmis": 19208, "nz": 8736, "tau_mean": 0.015094716663107846, "tau_min": 0.009999999982265766, "t_min": 0.009999982010226801, "sdp_pairs": 56000}
+[   922.4s] prune: {"sdp_status": "AlmostSolved", "sdp_obj": 33.76947993371202, "sdp_time": 414.5106270313263, "sdp_rows": 201543, "sdp_lmis": 19208, "nz": 8736, "tau_mean": 0.015269808820197722, "tau_min": 0.00999999997606344, "t_min": 0.009999977877200887}
+[   987.1s] polish: {"sdp_status": "AlmostSolved", "sdp_obj": -0.5189134772573111, "sdp_time": 59.60033702850342, "sdp_rows": 0, "sdp_lmis": 19208, "nz": 8736, "tau_mean": 0.015395124583854329, "tau_min": 0.010070366974619655, "t_min": 0.010070367053469136}
+[  1077.7s] setup F3: F6 19208 tets, 41 balls (orbits) with beta > 0 of 398, SDP AlmostSolved/AlmostSolved, cell-wise PD limit 0.83993 (min eig at tet centroid (-0.3438 -0.3125 -0.2812), Phi_low 1.157), max lam(W) at boundary tets 0.83993, Phi mean 0.607, loss box 0.0930, loss rho 0.0153, 1078 s
+[  1078.4s] saved F3.npz: 115248 full tets, 188 balls in 41 orbits, sha256 14a057a14ac1243cbc4a9594de22aed1d6992861e392b84d6f24cf9d0cb6d791
+[  1078.4s] DESIGN_DONE
+	Command being timed: "/mnt/ssd2T-2/lbbcert/env/bin/python /mnt/ssd2T-2/lbbFichera/code/lbbF_design.py F3.json"
+	User time (seconds): 1346.60
+	System time (seconds): 491.44
+	Percent of CPU this job got: 170%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:59.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6900940
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3072815
+	Voluntary context switches: 20051684
+	Involuntary context switches: 2644
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

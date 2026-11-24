@@ -1,0 +1,1 @@
+{'python': '3.11.18', 'numpy': '2.4.6', 'scipy': '1.17.1', 'python_flint': '0.9.0', 'scikit_sparse': '0.5.1'}

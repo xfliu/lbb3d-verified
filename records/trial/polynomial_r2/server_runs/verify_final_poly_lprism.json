@@ -1,0 +1,93 @@
+[
+ {
+  "domain": "lprism",
+  "d": 4,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.869695737450",
+  "beta_upper_exact": "0.255249155288",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 8,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.893420994279",
+  "beta_upper_exact": "0.230845192414",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 12,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.898315194902",
+  "beta_upper_exact": "0.225482599216",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 16,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.901224284290",
+  "beta_upper_exact": "0.222233790984",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 20,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.903319011837",
+  "beta_upper_exact": "0.219864717683",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 22,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.903959040488",
+  "beta_upper_exact": "0.219135756453",
+  "matches_stored": true
+ },
+ {
+  "domain": "lprism",
+  "d": 24,
+  "sym": [
+   null,
+   null,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.904417176994",
+  "beta_upper_exact": "0.218612468773",
+  "matches_stored": true
+ }
+]

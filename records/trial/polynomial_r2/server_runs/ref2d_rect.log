@@ -1,0 +1,13 @@
+{"rect_half_lengths": [1.0, 0.5], "d2": 8, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.4358836913504627, "ritz": 0.6354273030537836, "nb": 5, "nE": 68, "kept": 18}
+{"rect_half_lengths": [1.0, 0.5], "d2": 8, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.47725735943125625, "ritz": 0.6356556501891889, "nb": 4, "nE": 68, "kept": 20}
+{"rect_half_lengths": [1.0, 0.5], "d2": 8, "s2": [0, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.6952624658676448, "ritz": 0.7000561547173537, "nb": 4, "nE": 68, "kept": 20}
+{"rect_half_lengths": [1.0, 0.5], "d2": 8, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.49991889375267734, "ritz": 0.6356728162831333, "nb": 5, "nE": 68, "kept": 19}
+{"rect_half_lengths": [1.0, 0.5], "d2": 16, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5167516035439799, "ritz": 0.6355248884079977, "nb": 9, "nE": 68, "kept": 21}
+{"rect_half_lengths": [1.0, 0.5], "d2": 16, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5302631968474438, "ritz": 0.6356339127047756, "nb": 8, "nE": 68, "kept": 22}
+{"rect_half_lengths": [1.0, 0.5], "d2": 16, "s2": [0, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.6983425890226109, "ritz": 0.7000561533373322, "nb": 8, "nE": 68, "kept": 22}
+{"rect_half_lengths": [1.0, 0.5], "d2": 16, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5341248052759686, "ritz": 0.6356646385063883, "nb": 9, "nE": 68, "kept": 22}
+{"rect_half_lengths": [1.0, 0.5], "d2": 24, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5370709844998024, "ritz": 0.6355632783114301, "nb": 13, "nE": 68, "kept": 25}
+{"rect_half_lengths": [1.0, 0.5], "d2": 24, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5562215279124322, "ritz": 0.635691538473344, "nb": 12, "nE": 68, "kept": 26}
+{"rect_half_lengths": [1.0, 0.5], "d2": 24, "s2": [0, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.6989513723379985, "ritz": 0.7000561562856544, "nb": 12, "nE": 68, "kept": 26}
+{"rect_half_lengths": [1.0, 0.5], "d2": 24, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5564742971816657, "ritz": 0.6356882696228282, "nb": 13, "nE": 68, "kept": 25}
+DONE_MARKER ref2d 807.3s

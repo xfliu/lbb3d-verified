@@ -1,0 +1,34 @@
+[     3.2s] exact data checks passed (3 s)
+[     9.8s] W_T exact -> W_up (7 s)
+[   456.6s] pieces: 4484238 (levels [108144, 28500, 1497822, 862668, 1987104]) (447 s)
+[   885.5s] weights: {"n_weights": 984156, "all_pd": true, "min_eig_float": 0.0003553615912905376, "kappa0_dyadic_num_2pow50": "864691128455135", "min_eig_at": {"tet": 176, "level": 0, "centroid": [0.9062, 0.9998, 0.9999], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.0003553615912905376}, "kappa0_minus_max_lam_W": -3.8516919577530517, "max_b00": 2774.5272003394534, "mean_lamc_where_psi": 0.892653628051376} (429 s)
+[  2196.2s] class (1, 1, 0) oracle: 724408 free dofs, nnz 78010766 (1219 s)
+[  2320.3s] factor+solve 114 s, relative residual 1.66e-14
+[  2456.0s] class (1, 1, 0) oracle done: N 295, ndof 773625, scale 2^-53 -> corrN32_768_110.npz
+[ 18740.5s] class (1, 1, 0) Gram: 1754222214 points, 2545944 rim pieces, eps_main 5.17e-08, eps_rim 1.74e-07, delta 1.654e-01 (16215 s, peak 72.2 GB)
+[ 18741.6s] class (1, 1, 0) final: {"lambda_up": 0.9184892661126173, "lambda_float": 0.918408177889801, "lam_matrix_up": 0.918408177889815, "shift": 8.108822280236646e-05, "t": 0.05011872336272725, "eps_main": 5.168150878707474e-08, "eps_rim": 1.7379864139695056e-07, "eps_delta": 1.3765195428589543e-11, "lam_main": 0.14674098475719177, "lam_rim": 0.7168783923530264, "lam_delta": 0.018889646968636466, "lam_main_plus_rim": 0.8575459415836232, "certified": true, "delta_trace_bound": 0.16536547823722453, "N": 295, "ndof": 773625, "points": 1754222214, "rim_pieces": 2545944, "gram_time_s": 16215.192682743073, "final_time_s": 1.1587560176849365}
+[ 18744.8s] RESULT: NOT CERTIFIED kappa(cube) <= 96/125
+[ 18744.8s] wrote cert_n32_k768_c110.json
+	Command being timed: "/home/xfliu/App/lbbcert_r6/env/bin/python lc_cert2.py run --data tight.npz --kappa0 768/1000 --procs 9 --classes 110 --lr 2 --epsc 0.15 --mu 2 --corr corrN32_768_{cls}.npz --out cert_n32_k768_c110.json"
+	User time (seconds): 138683.84
+	System time (seconds): 21218.50
+	Percent of CPU this job got: 852%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:12:26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46499644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 603102953
+	Voluntary context switches: 739734
+	Involuntary context switches: 184130
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2212952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

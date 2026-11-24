@@ -1,0 +1,23 @@
+# kappa(Om_F) <= 87/100 certificate: sha256 of all inputs (data, verifier, correctors) and outputs
+# exact data (design V4); delivered as lbb3d_fichera_design_V4.npz; server copy ssh:waseda-hpc:~/App/lbbFichera/work/c87/fichera_V4.npz
+0a7ce2e49b4274359934196bc0ad2c67e809cbe8cfebbeec415ed207baff54cf  fichera_V4.npz
+# verifier (certF), ssh:waseda-hpc:~/App/lbbFichera/code/certF/ (identical copies on ssh:hpc:/mnt/ssd2T-2/lbbFichera/code/certF/)
+a27950129dafc318c743a0e019ce9c2fa9dba8ebf026ed657fe14197f9c34642  lc_cert.py
+3be970e4498ee201cae2da3cc7e9a9fec25c362ee990060c691c3e8e6e8fc97c  lc_cert2.py
+9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2  lc_core.py
+e42b7eb2e4602f42c0fc9c0df360a3570d1b4e8560a0aa376d08294dad6d81fd  lc_dom.py
+fb212c571f7c18610318c5a0005a79eafbf2461801e49f5d1c021f4e44840c4f  lc_geom.py
+ec322a7dcf1d7041d90ea69846a4a69bc06f53bbb3929fa1c27ce728972586d0  lc_mc.py
+# correctors (stay on the server): ssh:waseda-hpc:~/App/lbbFichera/work/c87/
+affc5625725581fb1ae12fe29a29bab8d4ed19816eef1104821f6d46a2328e18  corr_c87_Q0.npz   (885885633 bytes; also ssh:hpc:/mnt/ssd2T-2/lbbFichera/work/sc87/corr_c87_Q0.npz)
+e9bf64e271b2eff8c44e445648f247877802193aca19013223144f7182eaa2f1  corr_c87_S1.npz   (123795706 bytes)
+# correctors of the corrupted-corrector test (c90 configuration, same data): ssh:waseda-hpc:~/App/lbbFichera/work/c90/ and ssh:hpc:/mnt/ssd2T-2/lbbFichera/work/sc87/
+094ef4faf9c8b9a5f557323c555bb0d0456c95f46fa44287c300e54337352b2f  corr_c90_Q0.npz
+2ad83bf5142884a6686c30129e95b984cd4fc3817f179d24936f3953a4615a5b  corr_c90_S1.npz
+79d52af8471c76b1cbcc0af28e2dc0005b65d6737087dcfd9424a45dd9d14c4e  lbb3d_fichera_code.tgz
+c2ae479ae12a474514f435fec6e091dea15effcf1f2c46d2707247c3e423561d  lbb3d_fichera_certifier_changes.diff
+0d3e1fdbea35d43b9f4a953e3c7ad68096a9e7b232dd0fd9730a74e1da00e669  raw/lbb3d_cert_fichera_k87.json
+457b1dddfd8e0fae17bfad3ee55b6955f695fcb028f2cf8d8939aa47554be856  raw/lbb3d_cert_fichera_k87.log
+7ded1465e09ef9030e88e9097dfd049b3df380713ea0db9a73873270f331e5a0  raw/lbb3d_cert_fichera_k90.json
+296826053509d017e60d9484540f3e7e2948b981261d0e4cfd68f3a4cf6bd099  raw/lbb3d_cert_fichera_k90.log
+f09c0e831d351c456144da0327d27e20d4eb2b1eb89f1f56aa9aa2d81c7eb305  ../dev/theory/s3_identity_check.py

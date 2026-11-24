@@ -1,0 +1,12 @@
+00:02:37 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 32, 'tau': None, 'U_post': 0.21252736385278323, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 15.743837833404541, 'error': ''}
+00:02:47 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 32, 'tau': None, 'U_post': 0.21243481549738405, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 25.55897831916809, 'error': ''}
+00:03:01 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 32, 'tau': None, 'U_post': 0.21242579235193315, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 39.309842109680176, 'error': ''}
+00:03:36 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 64, 'tau': None, 'U_post': 0.2124528670990375, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 49.35102725028992, 'error': ''}
+00:03:37 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 32, 'tau': None, 'U_post': 0.21242584404955436, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 59.63368487358093, 'error': ''}
+00:05:18 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 64, 'tau': None, 'U_post': 0.21236221806277816, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 137.0392782688141, 'error': ''}
+00:07:57 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 64, 'tau': None, 'U_post': 0.2123600750384889, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 260.75412702560425, 'error': ''}
+00:08:21 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_rho0', 'n': 64, 'tau': None, 'U_post': 0.2123672498569788, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 284.09980297088623, 'error': ''}
+00:11:01 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_var', 'n': 64, 'tau': None, 'U_post': 0.21236341069534603, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 343.3298091888428, 'error': ''}
+00:13:40 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera_var', 'n': 64, 'tau': None, 'U_post': 0.2123614748848814, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 343.0545709133148, 'error': ''}
+00:22:12 {'kind': 'mult', 'cone': 'fichera', 'tag': 'fichera', 'n': 128, 'tau': None, 'U_post': 0.21236758881719986, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 830.7333288192749, 'error': ''}
+ALL_DONE

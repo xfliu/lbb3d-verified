@@ -1,0 +1,44 @@
+[     2.1s] exact data checks passed (1 s)
+[     2.9s] W_T exact -> W_up (1 s)
+[    20.5s] pieces: 2130534 (levels [7508, 17764, 486801, 878146, 634355, 105960]) (18 s)
+[    69.3s] weights: {"n_weights": 1402613, "all_pd": true, "min_eig_float": 0.010199892788356544, "kappa0_dyadic_num_2pow50": "979532918953082", "min_eig_at": {"tet": 14080, "level": 4, "centroid": [-0.252, -0.1309, 0.6211], "phi_min": 0.651735800445978, "rho_up": 0.025478932382104386, "min_eig_without_rho": 0.035048211443999354}, "kappa0_minus_max_lam_W": -2.44058466589285, "min_eig_by_location": {"reentrant_edges": 0.020058930465382617, "fichera_vertex": 0.022385093197798946, "convex_edges": 0.020058847953028723, "convex_vertices": null, "elsewhere": 0.010199892788356544}, "max_b00": 95.66053469097044, "mean_lamc_where_psi": 0.7790582486339707} (49 s)
+[   158.8s] class (3, 0, 0, 1): corrector space 113797 dofs (45 s)
+[   662.6s] class (3, 0, 0, 1) oracle: chunk assembly done (504 s)
+[   667.6s] class (3, 0, 0, 1) oracle: 96292 free dofs (2268 tied), nnz 10092004 (509 s)
+[   675.7s] factor+solve 7 s, relative residual 2.49e-14
+[   676.1s] class (3, 0, 0, 1) oracle FLOAT estimate lambda_max(G) = 0.51639 (not a bound)
+[   689.5s] class (3, 0, 0, 1) oracle done: N 216, ndof 113797, scale 2^-52 -> corr_V4_S1_k87_cr0.npz
+[   693.0s] exact data checks passed (1 s)
+[   695.7s] W_T exact -> W_up (3 s)
+[   748.0s] pieces: 6391602 (levels [22524, 53292, 1460403, 2634438, 1903065, 317880]) (52 s)
+[   890.4s] weights: {"n_weights": 4207479, "all_pd": true, "min_eig_float": 0.01019989278835653, "kappa0_dyadic_num_2pow50": "979532918953082", "min_eig_at": {"tet": 37517, "level": 4, "centroid": [-0.1309, 0.6211, -0.252], "phi_min": 0.651735800445978, "rho_up": 0.025478932382104386, "min_eig_without_rho": 0.035048211443999326}, "kappa0_minus_max_lam_W": -2.44058466589285, "min_eig_by_location": {"reentrant_edges": 0.020058930465382617, "fichera_vertex": 0.022385093197798946, "convex_edges": 0.0200588479530287, "convex_vertices": 0.020058857387743816, "elsewhere": 0.01019989278835653}, "max_b00": 95.66053469097044, "mean_lamc_where_psi": 0.7790582486339706} (142 s)
+[   980.7s] class (1, 0, 0, 0): corrector space 331413 dofs (44 s)
+[  2225.1s] class (1, 0, 0, 0) oracle: chunk assembly done (1244 s)
+[  2252.1s] class (1, 0, 0, 0) oracle: 288846 free dofs (2241 tied), nnz 30660208 (1271 s)
+[  2311.9s] factor+solve 54 s, relative residual 1.91e-14
+[  2314.9s] class (1, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.90316 (not a bound)
+[  2408.4s] class (1, 0, 0, 0) oracle done: N 520, ndof 331413, scale 2^-54 -> corr_V4_Q0_k87_cr0.npz
+[  2408.8s] wrote o4_V4_k87_cr0.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py oracle --data ../d1/V4.npz --kappa0 87/100 --procs 32 --cref 0 --classes S1,Q0 --lr 2 --lmaxc 4 --lmax 5 --epsc 0.05 --mu 2 --corr corr_V4_{cls}_k87_cr0.npz --out o4_V4_k87_cr0.json"
+	User time (seconds): 29417.66
+	System time (seconds): 945.85
+	Percent of CPU this job got: 1260%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 40:09.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 23755524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 73906375
+	Voluntary context switches: 547719
+	Involuntary context switches: 39709
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1972160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

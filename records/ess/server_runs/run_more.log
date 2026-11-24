@@ -1,0 +1,33 @@
+[S8] J=75, nu=-3/2 exactly, min p-component 2.852e-07
+  1263 panels, N=24, prec=160 bits, 727488 nodes
+  double Ritz 0.767204562042701, gap to 2nd 1.376e-01, kept 296/300, cond(M_scaled) 2.02e+13
+  inverse iteration 0: RQ(midpoints) [0.76720456204271014893120529697383117 +/- 4.85e-36]
+  inverse iteration 1: RQ(midpoints) [0.76720456204271014893120529697383405 +/- 3.77e-36]
+  inverse iteration 2: RQ(midpoints) [0.76720456204271014893120529697383405 +/- 3.77e-36]
+  inverse iteration 3: RQ(midpoints) [0.76720456204271014893120529697383405 +/- 3.77e-36]
+  inverse iteration 4: RQ(midpoints) [0.76720456204271014893120529697383405 +/- 3.77e-36]
+  inverse iteration 5: RQ(midpoints) [0.76720456204271014893120529697383405 +/- 3.77e-36]
+[S8] ENCLOSED limit quotient [0.7672045620427101489312053 +/- 3.04e-27] => kappa_ess >= 0.767204562042, inf sigma_ess(S) <= 0.116397718979  (329s)
+[S9] J=87, nu=-3/2 exactly, min p-component 1.712e-08
+  1767 panels, N=24, prec=160 bits, 1017792 nodes
+  double Ritz 0.767204562046190, gap to 2nd 1.360e-01, kept 344/348, cond(M_scaled) 2.02e+13
+  inverse iteration 0: RQ(midpoints) [0.76720456204619870222980302991319954 +/- 4.47e-36]
+  inverse iteration 1: RQ(midpoints) [0.76720456204619870222980302991320253 +/- 4.25e-36]
+  inverse iteration 2: RQ(midpoints) [0.76720456204619870222980302991320253 +/- 4.25e-36]
+  inverse iteration 3: RQ(midpoints) [0.76720456204619870222980302991320253 +/- 4.25e-36]
+  inverse iteration 4: RQ(midpoints) [0.76720456204619870222980302991320253 +/- 4.25e-36]
+  inverse iteration 5: RQ(midpoints) [0.76720456204619870222980302991320253 +/- 4.25e-36]
+[S9] ENCLOSED limit quotient [0.7672045620461987022298030 +/- 3.00e-26] => kappa_ess >= 0.767204562046, inf sigma_ess(S) <= 0.116397718977  (579s)
+[S7] J=139, nu=-3/2 exactly, min p-component 7.324e-05
+  777 panels, N=24, prec=160 bits, 447552 nodes
+  double Ritz 0.767204560808537, gap to 2nd 1.425e-01, kept 308/556, cond(M_scaled) -7.02e+15
+  inverse iteration 0: RQ(midpoints) [0.76720456135206414208448515597607207 +/- 3.86e-36]
+  inverse iteration 1: RQ(midpoints) [0.76720456135206414208448515656482665 +/- 2.44e-36]
+  inverse iteration 2: RQ(midpoints) [0.76720456135206414208448515656482665 +/- 2.44e-36]
+  inverse iteration 3: RQ(midpoints) [0.76720456135206414208448515656482665 +/- 2.44e-36]
+  inverse iteration 4: RQ(midpoints) [0.76720456135206414208448515656482665 +/- 2.44e-36]
+  inverse iteration 5: RQ(midpoints) [0.76720456135206414208448515656482665 +/- 2.44e-36]
+[S7] ENCLOSED limit quotient [0.767204561352 +/- 9.13e-13] => kappa_ess >= 0.767204561351, inf sigma_ess(S) <= 0.116397719325  (516s)
+[S10] J=211, nu=-3/2 exactly, min p-component 2.852e-07
+  1830 panels, N=24, prec=160 bits, 1054080 nodes
+Terminated

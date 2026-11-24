@@ -1,0 +1,29 @@
+[     1.4s] exact data checks passed (1 s)
+[     5.1s] W_T exact -> W_up (4 s)
+[    56.6s] pieces: 1782906 (levels [48580, 98758, 1629686, 5834, 48]) (52 s)
+[   119.0s] weights: {"n_weights": 697800, "all_pd": true, "min_eig_float": 4.6092529822174935e-05, "kappa0_dyadic_num_2pow50": "979476623957740", "min_eig_at": {"tet": 43712, "level": 2, "centroid": [0.5898, 0.1543, 0.1816], "phi_min": 0.6637513991000339, "rho_up": 0.005086335985230142, "min_eig_without_rho": 0.005130416895981799}, "kappa0_minus_max_lam_W": -1.8832197848551584, "max_b00": 21686.934120017613, "mean_lamc_where_psi": 0.8225701295540754} (62 s)
+[   119.1s] build only (diagnostic run)
+[   119.1s] wrote A7_build_86995.json
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/code/lc_cert2.py build --data box_B20.npz --kappa0 86995/100000 --procs 32 --lr 2 --epsc 0.15 --mu 2 --out A7_build_86995.json"
+	User time (seconds): 3199.97
+	System time (seconds): 18.83
+	Percent of CPU this job got: 2697%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:59.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2362492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1563315
+	Voluntary context switches: 47625
+	Involuntary context switches: 4761
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

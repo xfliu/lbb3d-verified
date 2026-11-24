@@ -1,0 +1,28 @@
+[
+ {
+  "domain": "cube",
+  "d": 44,
+  "sym": [
+   0,
+   1,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.741942114914",
+  "beta_upper_exact": "0.359205989014",
+  "matches_stored": true
+ },
+ {
+  "domain": "cube",
+  "d": 48,
+  "sym": [
+   0,
+   1,
+   1
+  ],
+  "admissible_exact": true,
+  "kappa_lower_exact": "0.743070318916",
+  "beta_upper_exact": "0.358419922078",
+  "matches_stored": true
+ }
+]

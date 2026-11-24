@@ -1,0 +1,34 @@
+[fichera] d= 1 class=(None, None, None) dim=   12 ritz=0.428007889546 second=0.42800788954635044 condM=1.48e+00
+[fichera] d=1 done in 0.0s
+[fichera] d= 2 class=(None, None, None) dim=   24 ritz=0.571275041815 second=0.5712750418152269 condM=2.33e+00
+[fichera] d=2 done in 0.0s
+[fichera] d= 3 class=(None, None, None) dim=   40 ritz=0.680170542318 second=0.6801705423181134 condM=4.47e+00
+[fichera] d=3 done in 0.0s
+[fichera] d= 4 class=(None, None, None) dim=   60 ritz=0.692997534167 second=0.6929975341673469 condM=9.38e+00
+[fichera] d=4 EXACT: admissible=True kappa>=0.692997534167 beta<=0.391792333918  (exact-float diff -3.33e-16)
+[fichera] d=4 done in 0.0s
+[fichera] d= 5 class=(None, None, None) dim=   84 ritz=0.737950219766 second=0.7379502197657852 condM=2.11e+01
+[fichera] d=5 done in 0.0s
+[fichera] d= 6 class=(None, None, None) dim=  112 ritz=0.759711162670 second=0.7597111626701859 condM=4.95e+01
+[fichera] d=6 done in 0.0s
+[fichera] d= 7 class=(None, None, None) dim=  144 ritz=0.774007151769 second=0.7740071517689057 condM=1.19e+02
+[fichera] d=7 done in 0.1s
+[fichera] d= 8 class=(None, None, None) dim=  180 ritz=0.779594407800 second=0.7795944077995677 condM=2.85e+02
+[fichera] d=8 EXACT: admissible=True kappa>=0.779594407799 beta<=0.331968064881  (exact-float diff -4.22e-15)
+[fichera] d=8 done in 0.3s
+[fichera] d= 9 class=(None, None, None) dim=  220 ritz=0.783651357963 second=0.7836513579634913 condM=6.69e+02
+[fichera] d=9 done in 0.2s
+[fichera] d=10 class=(None, None, None) dim=  264 ritz=0.786553613049 second=0.7865536130493371 condM=1.56e+03
+[fichera] d=10 EXACT: admissible=True kappa>=0.786553613049 beta<=0.326685159559  (exact-float diff -9.21e-15)
+[fichera] d=10 done in 0.7s
+[fichera] d=11 class=(None, None, None) dim=  312 ritz=0.790099076683 second=0.7900990766827658 condM=3.58e+03
+[fichera] d=11 done in 0.7s
+[fichera] d=12 class=(None, None, None) dim=  364 ritz=0.792727628046 second=0.7927276280459157 condM=8.26e+03
+[fichera] d=12 EXACT: admissible=True kappa>=0.792727628045 beta<=0.321925746062  (exact-float diff 2.33e-15)
+[fichera] d=12 done in 2.0s
+[fichera] d=13 class=(None, None, None) dim=  420 ritz=0.794688879758 second=0.7946888797581335 condM=1.90e+04
+[fichera] d=13 done in 2.1s
+[fichera] d=14 class=(None, None, None) dim=  480 ritz=0.796013713039 second=0.7960137130385387 condM=4.41e+04
+[fichera] d=14 EXACT: admissible=True kappa>=0.796013713038 beta<=0.319363653977  (exact-float diff -5.90e-14)
+[fichera] d=14 done in 5.0s
+DONE_MARKER poly 11.2s

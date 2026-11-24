@@ -1,0 +1,30 @@
+[    19.0s] Fichera mesh: 447216 tets (full), 74536 in F6, 14191 F6 vertices; 398 candidate balls
+[    23.3s] design SDP: 74536 tets, 398 ball orbits, 74536 (tet,cell) pairs
+[   533.2s] stage 1: {"sdp_status": "PrimalInfeasible", "sdp_obj": NaN, "sdp_time": 489.3852882385254, "sdp_rows": 254020, "sdp_lmis": 74536, "nz": 35112, "tau_mean": 2.9712117525117424e-12, "tau_min": 1.7619808707968734e-12, "t_min": -5165.997448607251, "sdp_pairs": 74536}
+[   694.5s] prune: {"sdp_status": "PrimalInfeasible", "sdp_obj": NaN, "sdp_time": 140.49939441680908, "sdp_rows": 254020, "sdp_lmis": 74536, "nz": 35112, "tau_mean": -3.541055149045688e-11, "tau_min": -5.12562312655537e-11, "t_min": -4.253120453682782}
+[   792.6s] setup G1: F6 74536 tets, 0 balls (orbits) with beta > 0 of 398, SDP PrimalInfeasible/None, cell-wise PD limit 1.00000 (min eig at tet centroid (-0.9980 -0.9961 -0.9941), Phi_low 0.000), max lam(W) at boundary tets 1.00000, Phi mean 0.000, loss box 0.0000, loss rho 0.0000, 793 s
+[   793.9s] saved G1.npz: 447216 full tets, 0 balls in 0 orbits, sha256 81c395b889839c241dc0fd26153c2185229857aa9a7b05924e9cef568b8fe330
+[   793.9s] DESIGN_DONE
+	Command being timed: "/mnt/ssd2T-2/lbbcert/env/bin/python /mnt/ssd2T-2/lbbFichera/code/lbbF_design.py G1.json"
+	User time (seconds): 1038.82
+	System time (seconds): 77.02
+	Percent of CPU this job got: 140%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:14.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9610592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5540137
+	Voluntary context switches: 1818319
+	Involuntary context switches: 1710
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

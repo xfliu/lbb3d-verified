@@ -1,0 +1,7 @@
+cube d=30 sym=[0, 1, 1] admissible=True kappa>=0.736064688893 beta<=0.363273527186 matches_stored=True
+cube d=32 sym=[0, 1, 1] admissible=True kappa>=0.737080216999 beta<=0.362573980728 matches_stored=True
+cube d=34 sym=[0, 1, 1] admissible=True kappa>=0.738187744198 beta<=0.361809518810 matches_stored=True
+cube d=36 sym=[0, 1, 1] admissible=True kappa>=0.739028653194 beta<=0.361228007501 matches_stored=True
+cube d=38 sym=[0, 1, 1] admissible=True kappa>=0.739913283075 beta<=0.360615249903 matches_stored=True
+cube d=40 sym=[0, 1, 1] admissible=True kappa>=0.740616555486 beta<=0.360127369492 matches_stored=True
+DONE_MARKER verify 6.2s

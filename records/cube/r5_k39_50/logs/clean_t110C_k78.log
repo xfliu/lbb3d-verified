@@ -1,0 +1,32 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    31.1s] pieces: 1209402 (levels [57084, 72894, 90264, 463656, 525504]) (27 s)
+[    68.8s] weights: {"n_weights": 415422, "all_pd": true, "min_eig_float": 0.011988360082088617, "kappa0_dyadic_num_2pow50": "878201927337246", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.011988360082088617}, "kappa0_minus_max_lam_W": -3.8845557678476483, "max_b00": 83.30373330742586, "mean_lamc_where_psi": 0.8165384873243363} (38 s)
+[   432.8s] class (1, 1, 0) Gram: 258615138 points, 711912 rim pieces, eps_main 1.04e-10, eps_rim 4.83e-10, delta 1.044e+01 (345 s, peak 3.6 GB)
+[   433.0s] class (1, 1, 0) final: {"lambda_up": 1.5140392501623714, "lambda_float": 1.5132558220086456, "lam_matrix_up": 1.513255822008664, "shift": 0.0007834281537072063, "t": 0.5623413251903491, "eps_main": 1.044392566936044e-10, "eps_rim": 4.830869252050013e-10, "eps_delta": 1.3394547963416175e-11, "lam_main": 0.15353748215449758, "lam_rim": 0.6604796949388878, "lam_delta": 0.34268901826339604, "lam_main_plus_rim": 0.8082406939666216, "certified": false, "delta_trace_bound": 10.43672482543203, "N": 135, "ndof": 392985, "points": 258615138, "rim_pieces": 711912, "gram_time_s": 344.91460633277893, "final_time_s": 0.1903693675994873}
+[   433.4s] RESULT: NOT CERTIFIED kappa(cube) <= 39/50
+[   433.4s] wrote t110C_k78.json
+	Command being timed: "/mnt/ssd2T-2/lbb2d_poly/env/bin/python lc_cert2.py certify --data rec.npz --kappa0 39/50 --procs 30 --classes 110 --lr 1 --epsc 0.15 --corr corrB_{cls}.npz --out t110C_k78.json"
+	User time (seconds): 10624.68
+	System time (seconds): 718.25
+	Percent of CPU this job got: 2615%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:13.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1821856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33861125
+	Voluntary context switches: 43363
+	Involuntary context switches: 18143
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0

@@ -1,0 +1,18 @@
+{
+ "kind": "FLOAT Monte Carlo estimate (not a bound)",
+ "cls": "Q0",
+ "kappa0": "87/100",
+ "diag": 1,
+ "N": 520,
+ "points": 3687936,
+ "cref": 0,
+ "lambda_mc": 0.8663855453414198,
+ "half_sample_quotients": [
+  0.8643742725919025,
+  0.8683968180909353
+ ],
+ "nonpositive_weight_points": 0,
+ "corrector": "corr_c87_Q0.npz",
+ "corrector_sha256": "affc5625725581fb1ae12fe29a29bab8d4ed19816eef1104821f6d46a2328e18",
+ "wall_s": 787.5909683704376
+}

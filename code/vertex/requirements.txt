@@ -1,0 +1,8 @@
+# exact verification (tested in this release with Python 3.11.18)
+numpy==2.4.6
+sympy==1.14.0
+# floating-point SDP study (versions of the original runs)
+scipy==1.15.3
+clarabel==0.11.1
+scs==3.3.2
+pandas

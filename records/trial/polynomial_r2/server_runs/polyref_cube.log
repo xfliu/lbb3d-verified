@@ -1,0 +1,19 @@
+[cube] d=30 class=(0, 1, 1) dim=  240 ritz=0.736064688894 second=0.6549857160649464 condM=1.00e+00
+[cube] d=30 EXACT: admissible=True kappa>=0.736064688893 beta<=0.363273527186  (exact-float diff -2.44e-15)
+[cube] d=30 done in 7.2s
+[cube] d=32 class=(0, 1, 1) dim=  272 ritz=0.737080217000 second=0.6590829824526887 condM=1.00e+00
+[cube] d=32 EXACT: admissible=True kappa>=0.737080216999 beta<=0.362573980728  (exact-float diff -2.22e-16)
+[cube] d=32 done in 11.4s
+[cube] d=34 class=(0, 1, 1) dim=  306 ritz=0.738187744198 second=0.6623404070858716 condM=1.00e+00
+[cube] d=34 EXACT: admissible=True kappa>=0.738187744198 beta<=0.361809518810  (exact-float diff -2.11e-15)
+[cube] d=34 done in 16.1s
+[cube] d=36 class=(0, 1, 1) dim=  342 ritz=0.739028653194 second=0.6656646410975916 condM=1.00e+00
+[cube] d=36 EXACT: admissible=True kappa>=0.739028653194 beta<=0.361228007501  (exact-float diff -1.11e-16)
+[cube] d=36 done in 19.5s
+[cube] d=38 class=(0, 1, 1) dim=  380 ritz=0.739913283076 second=0.6683311400862517 condM=1.00e+00
+[cube] d=38 EXACT: admissible=True kappa>=0.739913283075 beta<=0.360615249903  (exact-float diff 2.22e-16)
+[cube] d=38 done in 31.9s
+[cube] d=40 class=(0, 1, 1) dim=  420 ritz=0.740616555486 second=0.6710486194454954 condM=1.00e+00
+[cube] d=40 EXACT: admissible=True kappa>=0.740616555486 beta<=0.360127369492  (exact-float diff -6.66e-16)
+[cube] d=40 done in 46.1s
+DONE_MARKER poly 132.3s

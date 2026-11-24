@@ -1,0 +1,249 @@
+{
+ "name": "E3",
+ "ntets_full": 115248,
+ "ntets_F6": 19208,
+ "nballs_orbits": 35,
+ "ncand": 398,
+ "pmax": 3,
+ "kappa0_design": 0.84,
+ "pd_limit_cellwise": 1.000056190186322,
+ "mineig_at": "tet centroid (-0.1562 -0.0938 -0.0547), Phi_low -0.000",
+ "lamW_boundary": 1.0,
+ "lamW_max": 1.0,
+ "Phi_mean": 0.0007708463966293393,
+ "loss_box": 0.0001293399181029365,
+ "loss_rho": 1.9474026826407483e-05,
+ "sdp": {
+  "sdp_status": "AlmostSolved",
+  "sdp_obj": 45.23103841197869,
+  "sdp_time": 377.9797053337097,
+  "sdp_rows": 201543,
+  "sdp_lmis": 19208,
+  "nz": 8736,
+  "tau_mean": -1.2704676574646755e-12,
+  "tau_min": -1.6773769981382498e-12,
+  "t_min": -3.0819261136684446,
+  "sdp_pairs": 56000,
+  "prune_status": "PrimalInfeasible",
+  "prune_time": 363.71069860458374,
+  "orbits_before_prune": 115,
+  "orbits_after_prune": 35,
+  "tau_min_stage1": 6.48392385739792e-13,
+  "polish_status": "PrimalInfeasible",
+  "polish_time": 24.888976573944092
+ },
+ "mkey": "0264995803fe",
+ "peak_gb": 6.900236,
+ "beta_orbits": [
+  [
+   "(Fraction(-3, 4), Fraction(5, 8), Fraction(5, 8))",
+   0.0009765625,
+   "1/4",
+   3
+  ],
+  [
+   "(Fraction(-5, 8), Fraction(1, 4), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-5, 8), Fraction(3, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-5, 8), Fraction(1, 2), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-5, 8), Fraction(5, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-5, 8), Fraction(3, 4), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2))",
+   0.0009765625,
+   "1/2",
+   1
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 4))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 2), Fraction(0, 1))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 2), Fraction(1, 4))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 2), Fraction(1, 2))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 4), Fraction(-1, 4))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 4), Fraction(0, 1))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 4), Fraction(1, 4))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(-1, 4), Fraction(1, 2))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(0, 1), Fraction(0, 1))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(0, 1), Fraction(1, 4))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(0, 1), Fraction(1, 2))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(1, 4), Fraction(1, 4))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(1, 4), Fraction(1, 2))",
+   0.0009765625,
+   "1/2",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(1, 2), Fraction(1, 2))",
+   0.0009765625,
+   "1/2",
+   3
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(1, 2), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(5, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(3, 4), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   3
+  ],
+  [
+   "(Fraction(-3, 8), Fraction(1, 4), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-3, 8), Fraction(3, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-3, 8), Fraction(1, 2), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-3, 8), Fraction(5, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-3, 8), Fraction(3, 4), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   3
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(-1, 4), Fraction(-1, 4))",
+   0.0009765625,
+   "1773/4096",
+   1
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(-1, 4), Fraction(1, 4))",
+   0.0009765625,
+   "181/512",
+   3
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(-1, 4), Fraction(1, 2))",
+   0.0009765625,
+   "181/512",
+   3
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(3, 8), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(1, 2), Fraction(3, 4))",
+   0.0009765625,
+   "1/4",
+   6
+  ],
+  [
+   "(Fraction(-1, 4), Fraction(5, 8), Fraction(5, 8))",
+   0.0009765625,
+   "1/4",
+   3
+  ]
+ ]
+}

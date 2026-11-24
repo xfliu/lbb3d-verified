@@ -1,0 +1,1 @@
+[{"kind": "mult", "cone": "octant", "n": 192, "rho0": 0.003, "gamma": 2, "diag": "alt", "dual": true, "tag": "oct_main", "save": "oct_main_n192.npz"}, {"kind": "mult", "cone": "octant", "n": 256, "rho0": 0.003, "gamma": 2, "diag": "alt", "dual": true, "tag": "oct_main", "save": "oct_main_n256.npz"}]

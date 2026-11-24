@@ -1,0 +1,6 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    31.0s] pieces: 1209402 (levels [57084, 72894, 90264, 463656, 525504]) (26 s)
+[    68.2s] weights: {"n_weights": 415422, "all_pd": true, "min_eig_float": 0.011988360082088617, "kappa0_dyadic_num_2pow50": "878201927337246", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.011988360082088617}, "kappa0_minus_max_lam_W": -3.8845557678476483, "max_b00": 83.30373330742586, "mean_lamc_where_psi": 0.8165384873243363} (37 s)
+[    68.3s] build only (diagnostic run)
+[    68.3s] wrote b4b.json

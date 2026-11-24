@@ -1,0 +1,2 @@
+[     0.1s] CHECK FAILED: refused: kappa0 = 383602280953/500000000000 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)
+[     0.1s] wrote sc1_n16_lower.json

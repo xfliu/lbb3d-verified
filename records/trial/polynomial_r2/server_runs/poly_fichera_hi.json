@@ -1,0 +1,151 @@
+{
+ "kind": "poly_ritz",
+ "domain": "fichera",
+ "rows": [
+  {
+   "domain": "fichera",
+   "d": 15,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 544,
+   "ritz_float": 0.7974372230992355,
+   "second_float": 0.7974372230992329,
+   "condM": 102507.86115686822,
+   "sv_gap": [
+    2.7206990463513248,
+    0.0
+   ]
+  },
+  {
+   "domain": "fichera",
+   "d": 16,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 612,
+   "ritz_float": 0.7986152990373238,
+   "second_float": 0.7986152990371184,
+   "condM": 238774.28896509958,
+   "sv_gap": [
+    2.720699046351324,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.798615299037",
+    "beta_upper_exact": "0.317320579985",
+    "quotient_float_of_exact": 0.7986152990373176,
+    "quotient_minus_ritz": -6.106226635438361e-15,
+    "n_trace_coeffs": 612,
+    "dyadic_exponent": 94,
+    "mean_h": -7.2355430309292006e-12,
+    "quotient_num_den_digits": [
+     78,
+     78
+    ]
+   }
+  },
+  {
+   "domain": "fichera",
+   "d": 17,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 684,
+   "ritz_float": 0.7996144430195111,
+   "second_float": 0.7996144430193434,
+   "condM": 559404.6328403705,
+   "sv_gap": [
+    2.7206990463513256,
+    0.0
+   ]
+  },
+  {
+   "domain": "fichera",
+   "d": 18,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 760,
+   "ritz_float": 0.8003948529438859,
+   "second_float": 0.8003948529434848,
+   "condM": 1316422.3254708748,
+   "sv_gap": [
+    2.720699046351327,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.800394852943",
+    "beta_upper_exact": "0.315915453134",
+    "quotient_float_of_exact": 0.8003948529436322,
+    "quotient_minus_ritz": -2.5368596112684827e-13,
+    "n_trace_coeffs": 760,
+    "dyadic_exponent": 92,
+    "mean_h": -8.519531175920955e-11,
+    "quotient_num_den_digits": [
+     80,
+     80
+    ]
+   }
+  },
+  {
+   "domain": "fichera",
+   "d": 19,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 840,
+   "ritz_float": 0.8013953701043268,
+   "second_float": 0.8013953701030654,
+   "condM": 3126529.6007703557,
+   "sv_gap": [
+    2.720699046351323,
+    0.0
+   ]
+  },
+  {
+   "domain": "fichera",
+   "d": 20,
+   "sym": [
+    null,
+    null,
+    null
+   ],
+   "dim": 924,
+   "ritz_float": 0.8024538990289194,
+   "second_float": 0.8024538990264091,
+   "condM": 7461341.876814949,
+   "sv_gap": [
+    2.696116872891653,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.802453899039",
+    "beta_upper_exact": "0.314281801065",
+    "quotient_float_of_exact": 0.8024538990395411,
+    "quotient_minus_ritz": 1.0621725721193798e-11,
+    "n_trace_coeffs": 924,
+    "dyadic_exponent": 90,
+    "mean_h": 7.788188317143166e-09,
+    "quotient_num_den_digits": [
+     82,
+     82
+    ]
+   }
+  }
+ ],
+ "seconds": 260.4584991931915
+}

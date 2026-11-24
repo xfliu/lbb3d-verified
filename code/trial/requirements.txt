@@ -1,0 +1,4 @@
+# tested in this release: Python 3.11.18
+numpy==2.4.6
+python-flint==0.9.0      # lbb3d_lprism_sing.py, lbb3d_vertex_enclosed.py (Arb ball arithmetic)
+sympy==1.14.0            # symcheck.py only

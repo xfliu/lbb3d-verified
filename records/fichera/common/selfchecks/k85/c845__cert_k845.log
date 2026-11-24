@@ -1,0 +1,4 @@
+[    11.6s] exact data checks passed (4 s)
+[    22.0s] W_T exact -> W_up (10 s)
+[   166.9s] pieces: 8118432 (levels [92733, 268365, 6015585, 1703349, 36672, 1728]) (144 s)
+[   363.3s] weights: {"n_weights": 4304841, "all_pd": true, "min_eig_float": 0.013546993192434378, "kappa0_dyadic_num_2pow50": "951385421282017", "min_eig_at": {"tet": 120672, "level": 3, "centroid": [-0.377, -0.3164, 0.0684], "phi_min": 1.343908011368999, "rho_up": 0.024993368597310647, "min_eig_without_rho": 0.038538394276886455}, "kappa0_minus_max_lam_W": -2.424974475452702, "min_eig_by_location": {"reentrant_edges": 0.025088637710619865, "fichera_vertex": 0.029170057386058122, "convex_edges": 0.02508829504524101, "convex_vertices": 0.025088313873451062, "elsewhere": 0.013546993192434378}, "max_b00": 73.81140322448918, "mean_lamc_where_psi": 0.7734779376759647} (196 s)

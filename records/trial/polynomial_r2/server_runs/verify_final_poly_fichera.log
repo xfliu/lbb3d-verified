@@ -1,0 +1,7 @@
+fichera d=4 sym=[None, None, None] admissible=True kappa>=0.692997534167 beta<=0.391792333918 matches_stored=True
+fichera d=8 sym=[None, None, None] admissible=True kappa>=0.779594407799 beta<=0.331968064881 matches_stored=True
+fichera d=12 sym=[None, None, None] admissible=True kappa>=0.792727628045 beta<=0.321925746062 matches_stored=True
+fichera d=16 sym=[None, None, None] admissible=True kappa>=0.798615299037 beta<=0.317320579985 matches_stored=True
+fichera d=18 sym=[None, None, None] admissible=True kappa>=0.800394852943 beta<=0.315915453134 matches_stored=True
+fichera d=20 sym=[None, None, None] admissible=True kappa>=0.802453899040 beta<=0.314281801064 matches_stored=True
+DONE_MARKER verify 11.7s

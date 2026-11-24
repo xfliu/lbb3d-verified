@@ -1,0 +1,346 @@
+{
+ "script_sha256": "3be970e4498ee201cae2da3cc7e9a9fec25c362ee990060c691c3e8e6e8fc97c",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "fb212c571f7c18610318c5a0005a79eafbf2461801e49f5d1c021f4e44840c4f",
+  "lc_cert": "a27950129dafc318c743a0e019ce9c2fa9dba8ebf026ed657fe14197f9c34642",
+  "lc_dom": "e42b7eb2e4602f42c0fc9c0df360a3570d1b4e8560a0aa376d08294dad6d81fd"
+ },
+ "data": "fichera_V4.npz",
+ "data_sha256": "0a7ce2e49b4274359934196bc0ad2c67e809cbe8cfebbeec415ed207baff54cf",
+ "kappa0": "9/10",
+ "cmd": "certify",
+ "corrupt": 0.01,
+ "params": {
+  "LR": "2",
+  "LMAX": "4",
+  "LMAXC": "3",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.15",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)",
+  "CREF": "0",
+  "PDEG": "3",
+  "SDELTA": "3",
+  "PDTEST": "False"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "classes": {
+  "S1": {
+   "lambda_up": 571139.6011559846,
+   "lambda_float": 571139.5911038611,
+   "lam_matrix_up": 571139.5911038693,
+   "shift": 0.010052115279800844,
+   "t": 0.0001,
+   "eps_main": 2.577424256409253e-05,
+   "eps_rim": 1.6865542784636263e-05,
+   "eps_delta": 1.5615073952536433e-12,
+   "lam_main": 411175.72624503623,
+   "lam_rim": 160123.07423457204,
+   "lam_delta": 0.001126284399857814,
+   "lam_main_plus_rim": 571120.1360649832,
+   "certified": false,
+   "delta_trace_bound": 0.07257689394322114,
+   "N": 216,
+   "ndof": 113797,
+   "points": 331349760,
+   "rim_pieces": 460818,
+   "gram_time_s": 1674.7221989631653,
+   "final_time_s": 1.0598928928375244,
+   "corrector_sha256": "2ad83bf5142884a6686c30129e95b984cd4fc3817f179d24936f3953a4615a5b",
+   "n_merged_duplicate_functionals": 54,
+   "usegam": true,
+   "lam_float_oracle": 0.48208639687617044
+  },
+  "Q0": {
+   "lambda_up": 215076.6511687996,
+   "lambda_float": 215076.61069873226,
+   "lam_matrix_up": 215076.61069873525,
+   "shift": 0.0404700643578856,
+   "t": 0.0001,
+   "eps_main": 4.046327236370453e-05,
+   "eps_rim": 2.690586418153331e-05,
+   "eps_delta": 8.836239805240599e-12,
+   "lam_main": 154451.9498705638,
+   "lam_rim": 60633.31904606531,
+   "lam_delta": 0.001126284399857813,
+   "lam_main_plus_rim": 215067.1032029022,
+   "certified": false,
+   "delta_trace_bound": 0.16316904595255433,
+   "N": 520,
+   "ndof": 331413,
+   "points": 994049280,
+   "rim_pieces": 1382454,
+   "gram_time_s": 8225.193006753922,
+   "final_time_s": 5.036943197250366,
+   "corrector_sha256": "094ef4faf9c8b9a5f557323c555bb0d0456c95f46fa44287c300e54337352b2f",
+   "n_merged_duplicate_functionals": 48,
+   "usegam": false,
+   "lam_float_oracle": 0.8315738220424385
+  }
+ },
+ "build": {
+  "S3": {
+   "domain": {
+    "name": "fichera",
+    "diag": 0,
+    "group_order": 6,
+    "classes": "S0,S1",
+    "volume_F": "7/6",
+    "mode": "S3",
+    "tets_full": 115248,
+    "tets_F": 19208,
+    "verts_full": 21645,
+    "verts_F": 3935,
+    "balls_full": 68,
+    "balls_F": 18
+   },
+   "mesh": {
+    "vertices_in_closed_region": true,
+    "all_tets_nondegenerate": true,
+    "volume_sum_equals_region_volume": true,
+    "faces_shared_by_at_most_two": true,
+    "boundary_faces_in_boundary_pieces": true,
+    "interior_faces_opposite_sides": true,
+    "n_boundary_faces": 2744,
+    "n_faces": 39788,
+    "boundary_faces_by_kind": {
+     "true": 1568,
+     "mirror_xy": 588,
+     "mirror_yz": 588
+    },
+    "tiling": true
+   },
+   "multiplier": {
+    "m_zero_on_true_boundary": true,
+    "m3_zero_on_mirror_z": true,
+    "m1_eq_m2_on_mirror_diag": true,
+    "n_vertices_true_boundary": 841,
+    "n_vertices_mirror_z": 0,
+    "n_vertices_mirror_diag": 0,
+    "m_zero_on_faces_x=1": true,
+    "m_normal_component_zero_on_symmetry_planes": true,
+    "m_eq_gm_on_mirror_xy": true,
+    "n_vertices_mirror_xy": 330,
+    "m_eq_gm_on_mirror_yz": true,
+    "n_vertices_mirror_yz": 330
+   },
+   "harmonic": {
+    "homogeneous": true,
+    "harmonic": true,
+    "parity": true,
+    "sphere_orthogonal_with_nu": true,
+    "dim_2d_plus_1": true,
+    "pmax": 3,
+    "all": true
+   },
+   "balls": {
+    "R_is_dist": true,
+    "r_le_R": true,
+    "Rp_lt_R": true,
+    "beta_pos": true,
+    "all": true
+   },
+   "red_refinement_tiling": true,
+   "W_by_location": {
+    "reentrant_edges": {
+     "n_tets": 124,
+     "max_lambda_max_W": 0.8499410695346136
+    },
+    "fichera_vertex": {
+     "n_tets": 7,
+     "max_lambda_max_W": 0.8462722823122085
+    },
+    "convex_edges": {
+     "n_tets": 239,
+     "max_lambda_max_W": 0.849941152046967
+    },
+    "convex_vertices": {
+     "n_tets": 0,
+     "max_lambda_max_W": null
+    },
+    "elsewhere": {
+     "n_tets": 18847,
+     "max_lambda_max_W": 3.3105846658928475
+    }
+   },
+   "pieces": {
+    "n": 699132,
+    "per_level": [
+     7526,
+     19336,
+     581630,
+     90640
+    ]
+   },
+   "weights": {
+    "n_weights": 282230,
+    "all_pd": true,
+    "min_eig_float": 0.021156481024293898,
+    "kappa0_dyadic_num_2pow50": "1013309916158361",
+    "min_eig_at": {
+     "tet": 13952,
+     "level": 2,
+     "centroid": [
+      -0.2734,
+      -0.2656,
+      -0.2578
+     ],
+     "phi_min": 1.2560778822594614,
+     "rho_up": 0.046201634802652956,
+     "min_eig_without_rho": 0.06702570113155332
+    },
+    "kappa0_minus_max_lam_W": -2.4105846658928503,
+    "min_eig_by_location": {
+     "reentrant_edges": 0.050058930465382866,
+     "fichera_vertex": 0.052385093197799555,
+     "convex_edges": 0.05005884795302897,
+     "convex_vertices": null,
+     "elsewhere": 0.021156481024293898
+    },
+    "max_b00": 46.93893972060068,
+    "mean_lamc_where_psi": 0.8188558856841578
+   },
+   "Phi_low_max": 3.5281793503285126,
+   "rho_up_max": 0.05892897252660327
+  },
+  "Q": {
+   "domain": {
+    "name": "fichera",
+    "diag": 0,
+    "group_order": 2,
+    "classes": "Q0,Q1",
+    "volume_F": "7/2",
+    "mode": "Q",
+    "tets_full": 115248,
+    "tets_F": 57624,
+    "verts_full": 21645,
+    "verts_F": 11145,
+    "balls_full": 68,
+    "balls_F": 40
+   },
+   "mesh": {
+    "vertices_in_closed_region": true,
+    "all_tets_nondegenerate": true,
+    "volume_sum_equals_region_volume": true,
+    "faces_shared_by_at_most_two": true,
+    "boundary_faces_in_boundary_pieces": true,
+    "interior_faces_opposite_sides": true,
+    "n_boundary_faces": 5880,
+    "n_faces": 118188,
+    "boundary_faces_by_kind": {
+     "true": 4704,
+     "mirror_xy": 1176
+    },
+    "tiling": true
+   },
+   "multiplier": {
+    "m_zero_on_true_boundary": true,
+    "m3_zero_on_mirror_z": true,
+    "m1_eq_m2_on_mirror_diag": true,
+    "n_vertices_true_boundary": 2409,
+    "n_vertices_mirror_z": 0,
+    "n_vertices_mirror_diag": 0,
+    "m_zero_on_faces_x=1": true,
+    "m_normal_component_zero_on_symmetry_planes": true,
+    "m_eq_gm_on_mirror_xy": true,
+    "n_vertices_mirror_xy": 645,
+    "m_eq_gm_on_mirror_yz": true,
+    "n_vertices_mirror_yz": 0
+   },
+   "harmonic": {
+    "homogeneous": true,
+    "harmonic": true,
+    "parity": true,
+    "sphere_orthogonal_with_nu": true,
+    "dim_2d_plus_1": true,
+    "pmax": 3,
+    "all": true
+   },
+   "balls": {
+    "R_is_dist": true,
+    "r_le_R": true,
+    "Rp_lt_R": true,
+    "beta_pos": true,
+    "all": true
+   },
+   "red_refinement_tiling": true,
+   "W_by_location": {
+    "reentrant_edges": {
+     "n_tets": 372,
+     "max_lambda_max_W": 0.8499410695346136
+    },
+    "fichera_vertex": {
+     "n_tets": 21,
+     "max_lambda_max_W": 0.8462722823122087
+    },
+    "convex_edges": {
+     "n_tets": 948,
+     "max_lambda_max_W": 0.849941152046967
+    },
+    "convex_vertices": {
+     "n_tets": 18,
+     "max_lambda_max_W": 0.849941142612252
+    },
+    "elsewhere": {
+     "n_tets": 56310,
+     "max_lambda_max_W": 3.3105846658928484
+    }
+   },
+   "pieces": {
+    "n": 2097396,
+    "per_level": [
+     22578,
+     58008,
+     1744890,
+     271920
+    ]
+   },
+   "weights": {
+    "n_weights": 846666,
+    "all_pd": true,
+    "min_eig_float": 0.02115648102429389,
+    "kappa0_dyadic_num_2pow50": "1013309916158361",
+    "min_eig_at": {
+     "tet": 32280,
+     "level": 2,
+     "centroid": [
+      -0.2656,
+      -0.2578,
+      -0.2734
+     ],
+     "phi_min": 1.2560778822594614,
+     "rho_up": 0.046201634802652956,
+     "min_eig_without_rho": 0.06702570113155332
+    },
+    "kappa0_minus_max_lam_W": -2.4105846658928503,
+    "min_eig_by_location": {
+     "reentrant_edges": 0.050058930465382866,
+     "fichera_vertex": 0.052385093197799215,
+     "convex_edges": 0.05005884795302895,
+     "convex_vertices": 0.05005885738774404,
+     "elsewhere": 0.02115648102429389
+    },
+    "max_b00": 46.93893972060068,
+    "mean_lamc_where_psi": 0.8188558856841577
+   },
+   "Phi_low_max": 3.5281793503285126,
+   "rho_up_max": 0.05892897252660327
+  }
+ },
+ "rules": {
+  "GM1_deg3": true,
+  "GM2_deg5": true,
+  "GM3_deg7": true,
+  "GM4_deg9": true,
+  "GM5_deg11": true,
+  "GM7_deg15": true,
+  "GM8_deg17": true
+ },
+ "CERTIFIED": false,
+ "wall_s": 10981.602774143219,
+ "peak_rss_gb": 11.983296
+}

@@ -1,0 +1,253 @@
+{
+ "kind": "poly_ritz",
+ "domain": "lprism",
+ "rows": [
+  {
+   "domain": "lprism",
+   "d": 19,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 420,
+   "ritz_float": 0.7141180391882721,
+   "second_float": 0.7136006208492784,
+   "condM": 39921663459.71708,
+   "sv_gap": [
+    3.129631975919636,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 19,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 420,
+   "ritz_float": 0.9029135016563763,
+   "second_float": 0.7930267782076205,
+   "condM": 39921699322.7248,
+   "sv_gap": [
+    3.1296319759196423,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 20,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 462,
+   "ritz_float": 0.7154048921660686,
+   "second_float": 0.7151734757215672,
+   "condM": 69474827075.75368,
+   "sv_gap": [
+    2.830092945737788,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 20,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 462,
+   "ritz_float": 0.9033190118135015,
+   "second_float": 0.7936504367971774,
+   "condM": 69475258337.54659,
+   "sv_gap": [
+    2.8300929457377926,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.903319011837",
+    "beta_upper_exact": "0.219864717683",
+    "quotient_float_of_exact": 0.9033190118372838,
+    "quotient_minus_ritz": 2.3782309455100403e-11,
+    "n_trace_coeffs": 462,
+    "dyadic_exponent": 84,
+    "mean_h": -3.801665496046304e-11,
+    "quotient_num_den_digits": [
+     91,
+     91
+    ]
+   }
+  },
+  {
+   "domain": "lprism",
+   "d": 21,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 506,
+   "ritz_float": 0.7168426573261093,
+   "second_float": 0.7163437494341007,
+   "condM": 13713998670.187971,
+   "sv_gap": [
+    2.5488603308809994,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 21,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 506,
+   "ritz_float": 0.9036675039804102,
+   "second_float": 0.7940403555355388,
+   "condM": 13714015049.642746,
+   "sv_gap": [
+    2.548860330881001,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 22,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 552,
+   "ritz_float": 0.7184705031966537,
+   "second_float": 0.7180600212394054,
+   "condM": 58379055876.38871,
+   "sv_gap": [
+    2.2873580936533067,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 22,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 552,
+   "ritz_float": 0.9039590405083038,
+   "second_float": 0.7945899668671117,
+   "condM": 58380547578.34564,
+   "sv_gap": [
+    2.287358093653313,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.903959040488",
+    "beta_upper_exact": "0.219135756453",
+    "quotient_float_of_exact": 0.9039590404882459,
+    "quotient_minus_ritz": -2.005784427439039e-11,
+    "n_trace_coeffs": 552,
+    "dyadic_exponent": 82,
+    "mean_h": -3.2985348459313417e-10,
+    "quotient_num_den_digits": [
+     95,
+     95
+    ]
+   }
+  },
+  {
+   "domain": "lprism",
+   "d": 23,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 600,
+   "ritz_float": 0.7201332038398957,
+   "second_float": 0.7198931245627271,
+   "condM": 32074070403.17877,
+   "sv_gap": [
+    2.0462353312830457,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 23,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 600,
+   "ritz_float": 0.9042115992513188,
+   "second_float": 0.794983784924319,
+   "condM": 32074183869.02383,
+   "sv_gap": [
+    2.046235331283048,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 24,
+   "sym": [
+    null,
+    null,
+    0
+   ],
+   "dim": 650,
+   "ritz_float": 0.7218453400847051,
+   "second_float": 0.7213161925859297,
+   "condM": 80710669696.98517,
+   "sv_gap": [
+    1.825415749283154,
+    0.0
+   ]
+  },
+  {
+   "domain": "lprism",
+   "d": 24,
+   "sym": [
+    null,
+    null,
+    1
+   ],
+   "dim": 650,
+   "ritz_float": 0.9044171768979364,
+   "second_float": 0.7954754796002572,
+   "condM": 80709766776.93585,
+   "sv_gap": [
+    1.8254157492831506,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.904417176994",
+    "beta_upper_exact": "0.218612468773",
+    "quotient_float_of_exact": 0.9044171769940903,
+    "quotient_minus_ritz": 9.615386264982817e-11,
+    "n_trace_coeffs": 650,
+    "dyadic_exponent": 81,
+    "mean_h": -5.435243588103743e-10,
+    "quotient_num_den_digits": [
+     99,
+     99
+    ]
+   }
+  }
+ ],
+ "seconds": 281.0178174972534
+}

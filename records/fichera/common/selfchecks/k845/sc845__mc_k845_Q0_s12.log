@@ -1,0 +1,24 @@
+{"kind": "FLOAT Monte Carlo estimate (not a bound)", "cls": "Q0", "kappa0": "169/200", "diag": 1, "N": 492, "points": 7155456, "cref": 0, "lambda_mc": 0.9312586977246258, "half_sample_quotients": [0.9953884154682068, 0.8671289799810443], "nonpositive_weight_points": 0, "corrector": "../c845/corr_c845_Q0.npz", "corrector_sha256": "f7710e1e01c0d03faed95c977e8972a0f15075a62a628e7d9e134d0215628256", "wall_s": 714.6284236907959}
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_mc.py --data ../c845/fichera_G2.npz --corr ../c845/corr_c845_Q0.npz --cls Q0 --kappa0 169/200 --cref 0 --npt 32 --procs 8 --mu 2 --seed 12 --out mc_k845_Q0_s12.json"
+	User time (seconds): 4983.26
+	System time (seconds): 11.42
+	Percent of CPU this job got: 698%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:55.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9792208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1228371
+	Voluntary context switches: 4280
+	Involuntary context switches: 7624
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,31 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    77.4s] pieces: 3653046 (levels [56916, 14892, 509094, 677520, 2394624]) (73 s)
+[   166.0s] weights: {"n_weights": 483732, "all_pd": true, "min_eig_float": 8.836008208881752e-05, "kappa0_dyadic_num_2pow50": "864803718445819", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 8.836008208881752e-05}, "kappa0_minus_max_lam_W": -3.8964557678476486, "max_b00": 10749.145430886661, "mean_lamc_where_psi": 0.9168051076529302} (89 s)
+[  2814.0s] class (1, 0, 0) Gram: 1393765314 points, 1524864 rim pieces, eps_main 1.89e-07, eps_rim 2.61e-07, delta 7.291e-02 (2552 s, peak 6.8 GB)
+[  2814.1s] class (1, 0, 0) final: {"lambda_up": 0.7118701746909104, "lambda_float": 0.7118095643312525, "lam_matrix_up": 0.7118095643312604, "shift": 6.061035964999433e-05, "t": 0.03162277660168379, "eps_main": 1.8866764791738933e-07, "eps_rim": 2.6098821974899403e-07, "eps_delta": 2.407639628843466e-12, "lam_main": 0.22355358704021527, "lam_rim": 0.4678586282191567, "lam_delta": 0.002830918184293745, "lam_main_plus_rim": 0.6831908722195958, "certified": true, "delta_trace_bound": 0.07290747988502148, "N": 125, "ndof": 392985, "points": 1393765314, "rim_pieces": 1524864, "gram_time_s": 2551.88831281662, "final_time_s": 0.16042137145996094}
+[  2814.5s] RESULT: NOT CERTIFIED kappa(cube) <= 7681/10000
+[  2814.5s] wrote sc3_nearfloor_k7681_c100.json
+	Command being timed: "/mnt/ssd2T-2/lbb2d_poly/env/bin/python lc_cert2.py certify --data rec.npz --kappa0 7681/10000 --procs 13 --classes 100 --lr 2 --epsc 0.15 --mu 2 --corr corr7685_{cls}.npz --out sc3_nearfloor_k7681_c100.json"
+	User time (seconds): 34160.94
+	System time (seconds): 48.43
+	Percent of CPU this job got: 1215%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:54.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3459724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 5319171
+	Voluntary context switches: 80629
+	Involuntary context switches: 29082
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

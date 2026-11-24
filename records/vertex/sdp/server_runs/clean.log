@@ -1,0 +1,9 @@
+00:17:59 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 128, 'tau': None, 'U_post': 0.7672176087655762, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 184.50265097618103, 'error': ''}
+00:19:39 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 96, 'tau': None, 'U_post': 0.7672270958465753, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 99.54173493385315, 'error': ''}
+00:20:24 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 64, 'tau': None, 'U_post': 0.7672540866727106, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 45.15127372741699, 'error': ''}
+00:20:48 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 48, 'tau': None, 'U_post': 0.7672918092717752, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 23.58358144760132, 'error': ''}
+00:20:59 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 32, 'tau': None, 'U_post': 0.7673988370825515, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 11.072007894515991, 'error': ''}
+00:21:02 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 16, 'tau': None, 'U_post': 0.7679660715177107, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 2.7638697624206543, 'error': ''}
+00:23:17 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 192, 'tau': None, 'U_post': 0.7672106907600093, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 501.6409819126129, 'error': ''}
+00:30:20 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_clean', 'n': 256, 'tau': None, 'U_post': 0.7672082914264358, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 924.7557692527771, 'error': ''}
+ALL_DONE

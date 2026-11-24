@@ -1,0 +1,8 @@
+lprism d=4 sym=[None, None, 1] admissible=True kappa>=0.869695737450 beta<=0.255249155288 matches_stored=True
+lprism d=8 sym=[None, None, 1] admissible=True kappa>=0.893420994279 beta<=0.230845192414 matches_stored=True
+lprism d=12 sym=[None, None, 1] admissible=True kappa>=0.898315194902 beta<=0.225482599216 matches_stored=True
+lprism d=16 sym=[None, None, 1] admissible=True kappa>=0.901224284290 beta<=0.222233790984 matches_stored=True
+lprism d=20 sym=[None, None, 1] admissible=True kappa>=0.903319011837 beta<=0.219864717683 matches_stored=True
+lprism d=22 sym=[None, None, 1] admissible=True kappa>=0.903959040488 beta<=0.219135756453 matches_stored=True
+lprism d=24 sym=[None, None, 1] admissible=True kappa>=0.904417176994 beta<=0.218612468773 matches_stored=True
+DONE_MARKER verify 6.3s

@@ -1,0 +1,38 @@
+[S6] J=63, nu=-3/2 exactly, min p-component 4.578e-06
+  804 panels, N=24, prec=160 bits, 463104 nodes
+  double Ritz 0.767204561906552, gap to 2nd 1.402e-01, kept 248/252, cond(M_scaled) 2.01e+13
+  inverse iteration 0: RQ(midpoints) [0.76720456190656010710198490860372569 +/- 1.37e-36]
+  inverse iteration 1: RQ(midpoints) [0.76720456190656010710198490860372871 +/- 2.20e-36]
+  inverse iteration 2: RQ(midpoints) [0.76720456190656010710198490860372871 +/- 2.20e-36]
+  inverse iteration 3: RQ(midpoints) [0.76720456190656010710198490860372871 +/- 2.20e-36]
+  inverse iteration 4: RQ(midpoints) [0.76720456190656010710198490860372871 +/- 2.20e-36]
+  inverse iteration 5: RQ(midpoints) [0.76720456190656010710198490860372871 +/- 2.20e-36]
+[S6] ENCLOSED limit quotient [0.7672045619065601071019849 +/- 8.62e-27] => kappa_ess >= 0.767204561906, inf sigma_ess(S) <= 0.116397719047  (100s)
+  804 panels, N=24, prec=160 bits, 463104 nodes
+  check eps=1/1000000000000: quotient [0.76720456190633039344309389846 +/- 6.58e-30]
+  804 panels, N=24, prec=160 bits, 463104 nodes
+  check eps=1/1000000: quotient [0.76720433219286906999700751374 +/- 7.13e-30]
+DONE_MARKER
+	Command being timed: "venv/bin/python lbb3d_ess_enclosure.py --spaces S6 --check_eps 1/1000000000000,1/1000000 --procs 4 --out res_S6.json"
+	User time (seconds): 1326.93
+	System time (seconds): 2.82
+	Percent of CPU this job got: 357%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:11.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 184272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1412121
+	Voluntary context switches: 4279
+	Involuntary context switches: 2225
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

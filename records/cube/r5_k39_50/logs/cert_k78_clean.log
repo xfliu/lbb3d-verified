@@ -1,0 +1,47 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    33.9s] pieces: 1635660 (levels [57084, 14796, 552252, 486024, 525504]) (29 s)
+[    74.4s] weights: {"n_weights": 466428, "all_pd": true, "min_eig_float": 0.011988360082088617, "kappa0_dyadic_num_2pow50": "878201927337246", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.011988360082088617}, "kappa0_minus_max_lam_W": -3.8845557678476483, "max_b00": 83.30373330742586, "mean_lamc_where_psi": 0.8434390223589824} (40 s)
+[   284.6s] class (0, 0, 0) oracle: 356296 free dofs, nnz 37728576 (119 s)
+[   310.9s] factor+solve 25 s, relative residual 8.48e-15
+[   337.7s] class (0, 0, 0) oracle done: N 117, ndof 392985, scale 2^-56 -> corrM2_000.npz
+[  1142.1s] class (0, 0, 0) Gram: 754510380 points, 984696 rim pieces, eps_main 1.28e-08, eps_rim 3.02e-08, delta 7.056e-02 (754 s, peak 22.7 GB)
+[  1142.3s] class (0, 0, 0) final: {"lambda_up": 0.47867986586417904, "lambda_float": 0.4786743683616669, "lam_matrix_up": 0.4786743683616707, "shift": 5.497502508309159e-06, "t": 0.039810717055349734, "eps_main": 1.2798450556908495e-08, "eps_rim": 3.0163978005631384e-08, "eps_delta": 2.555716373509955e-12, "lam_main": 0.18008274585781742, "lam_rim": 0.27731683869835466, "lam_delta": 0.0030331875317557303, "lam_main_plus_rim": 0.45600674200050173, "certified": true, "delta_trace_bound": 0.07055779786591684, "N": 117, "ndof": 392985, "points": 754510380, "rim_pieces": 984696, "gram_time_s": 753.9534590244293, "final_time_s": 0.14873528480529785}
+[  1310.4s] class (1, 0, 0) oracle: 356295 free dofs, nnz 37728033 (122 s)
+[  1337.6s] factor+solve 25 s, relative residual 8.40e-15
+[  1366.7s] class (1, 0, 0) oracle done: N 125, ndof 392985, scale 2^-55 -> corrM2_100.npz
+[  2211.3s] class (1, 0, 0) Gram: 754510380 points, 984696 rim pieces, eps_main 1.53e-08, eps_rim 3.71e-08, delta 7.458e-02 (794 s, peak 33.4 GB)
+[  2211.6s] class (1, 0, 0) final: {"lambda_up": 0.616825959819913, "lambda_float": 0.6168188562815846, "lam_matrix_up": 0.6168188562815901, "shift": 7.1035383228336385e-06, "t": 0.03162277660168379, "eps_main": 1.529444083691718e-08, "eps_rim": 3.712306462330535e-08, "eps_delta": 2.59746426960972e-12, "lam_main": 0.19309926372510822, "lam_rim": 0.40415160916166204, "lam_delta": 0.0030331875317557303, "lam_main_plus_rim": 0.593327171183526, "certified": true, "delta_trace_bound": 0.07457652090566197, "N": 125, "ndof": 392985, "points": 754510380, "rim_pieces": 984696, "gram_time_s": 794.3446826934814, "final_time_s": 0.25670933723449707}
+[  3130.5s] class (1, 1, 0) Gram: 754510380 points, 984696 rim pieces, eps_main 1.81e-08, eps_rim 4.61e-08, delta 7.870e-02 (868 s, peak 33.5 GB)
+[  3130.8s] class (1, 1, 0) final: {"lambda_up": 0.7989938069006702, "lambda_float": 0.7989843500530156, "lam_matrix_up": 0.7989843500530236, "shift": 9.456847646639329e-06, "t": 0.0223872113856834, "eps_main": 1.809607385100111e-08, "eps_rim": 4.6111200549298834e-08, "eps_delta": 2.6392486934556145e-12, "lam_main": 0.20705982300997372, "lam_rim": 0.5720197703368153, "lam_delta": 0.003033187531755731, "lam_main_plus_rim": 0.774572061818108, "certified": true, "delta_trace_bound": 0.07869800785415465, "N": 135, "ndof": 392985, "points": 754510380, "rim_pieces": 984696, "gram_time_s": 867.6844861507416, "final_time_s": 0.30299973487854004}
+[  3310.1s] class (1, 1, 1) oracle: 356296 free dofs, nnz 38440562 (133 s)
+[  3339.1s] factor+solve 27 s, relative residual 5.06e-14
+[  3372.0s] class (1, 1, 1) oracle done: N 143, ndof 392985, scale 2^-53 -> corrM2_111.npz
+[  4375.0s] class (1, 1, 1) Gram: 754510380 points, 984696 rim pieces, eps_main 2.14e-08, eps_rim 5.66e-08, delta 8.240e-02 (952 s, peak 35.7 GB)
+[  4375.3s] class (1, 1, 1) final: {"lambda_up": 0.5859448567842777, "lambda_float": 0.5859324761101679, "lam_matrix_up": 0.5859324761101732, "shift": 1.238067410450116e-05, "t": 0.025118864315095822, "eps_main": 2.1447455802744655e-08, "eps_rim": 5.656661996595495e-08, "eps_delta": 2.5573681506183847e-12, "lam_main": 0.20252457293734755, "lam_rim": 0.3790623756174025, "lam_delta": 0.0030331875317557303, "lam_main_plus_rim": 0.5688486320118171, "certified": true, "delta_trace_bound": 0.08239598793121321, "N": 143, "ndof": 392985, "points": 754510380, "rim_pieces": 984696, "gram_time_s": 952.1361663341522, "final_time_s": 0.2299177646636963}
+[  4375.7s] RESULT: CERTIFIED kappa(cube) <= 39/50
+[  4375.7s] wrote cert_k78.json
+	Command being timed: "/mnt/ssd2T-2/lbb2d_poly/env/bin/python lc_cert2.py run --data rec.npz --kappa0 39/50 --procs 30 --classes 000,100,110,111 --lr 2 --epsc 0.15 --mu 2 --corr corrM2_{cls}.npz --out cert_k78.json"
+	User time (seconds): 101346.67
+	System time (seconds): 5234.11
+	Percent of CPU this job got: 2435%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:12:56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 22168584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 296078160
+	Voluntary context switches: 901736
+	Involuntary context switches: 171805
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1508680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0

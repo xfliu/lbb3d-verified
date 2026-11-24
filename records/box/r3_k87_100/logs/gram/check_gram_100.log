@@ -1,0 +1,2 @@
+[check_gram] 14 tets, 378 pieces (209 rim), 205596 points, eps 5.3e-13 3.5e-14 2.8e-20  (250 s)
+[check_gram] (1) certified kernel vs same integrand with GM s=9: max rel entry diff 7.62e-10  (1230 s)

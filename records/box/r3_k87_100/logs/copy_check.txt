@@ -1,0 +1,8 @@
+box_B20.npz: OK
+corr_B20_000.npz: OK
+corr_B20_010.npz: OK
+corr_B20_011.npz: OK
+corr_B20_100.npz: OK
+corr_B20_110.npz: OK
+corr_B20_111.npz: OK
+CHECK_EXIT 0

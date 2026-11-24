@@ -1,0 +1,42 @@
+[TEST HARNESS] Gram restricted to every 10-th tetrahedron (code /home/xfliu/App/lbbaudit/code_r3)
+[     1.9s] exact data checks passed (2 s)
+[     6.0s] W_T exact -> W_up (4 s)
+[   154.1s] pieces: 1782878 (levels [48580, 98762, 1629654, 5834, 48]) (148 s)
+[   281.8s] weights: {"n_weights": 697772, "all_pd": true, "min_eig_float": 9.60925298220584e-05, "kappa0_dyadic_num_2pow50": "979532918953082", "min_eig_at": {"tet": 43712, "level": 2, "centroid": [0.5898, 0.1543, 0.1816], "phi_min": 0.6637513991000339, "rho_up": 0.005086335985230142, "min_eig_without_rho": 0.005180416895981682}, "kappa0_minus_max_lam_W": -1.8831697848551583, "max_b00": 10402.532545739994, "mean_lamc_where_psi": 0.8226361221497213} (128 s)
+[   907.9s] class (0, 0, 0) Gram: 117552956 points, 99795 rim pieces, eps_main 2.59e-04, eps_rim 2.38e-05, delta 2.864e-04 (397 s, peak 8.6 GB)
+[   908.6s] class (0, 0, 0) final: {"lambda_up": 6224541.818700378, "lambda_float": 6224541.743031747, "lam_matrix_up": 6224541.743031837, "shift": 0.07566854028679333, "t": 0.0001, "eps_main": 0.0002586476568118243, "eps_rim": 2.3836721860457395e-05, "eps_delta": 1.4250749735205925e-15, "lam_main": 5856239.689545874, "lam_rim": 384806.4517135927, "lam_delta": 2.0710426104540325e-06, "lam_main_plus_rim": 6224504.878603861, "certified": false, "delta_trace_bound": 0.0002863868578969359, "N": 244, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 396.7268464565277, "final_time_s": 0.6561615467071533}
+[  1803.8s] class (1, 0, 0) Gram: 117552956 points, 99795 rim pieces, eps_main 2.58e-04, eps_rim 2.38e-05, delta 2.876e-04 (776 s, peak 9.9 GB)
+[  1804.7s] class (1, 0, 0) final: {"lambda_up": 6215228.048929927, "lambda_float": 6215227.973106927, "lam_matrix_up": 6215227.973107015, "shift": 0.07582291258120973, "t": 0.0001, "eps_main": 0.0002578048002139001, "eps_rim": 2.384689371784169e-05, "eps_delta": 1.4345293044435245e-15, "lam_main": 5816650.612327781, "lam_rim": 401407.044327864, "lam_delta": 2.0710426104540333e-06, "lam_main_plus_rim": 6215188.085567229, "certified": false, "delta_trace_bound": 0.0002876333301653122, "N": 246, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 775.5840420722961, "final_time_s": 0.9097318649291992}
+[  2817.2s] class (0, 1, 0) Gram: 117552956 points, 99795 rim pieces, eps_main 9.64e-04, eps_rim 8.90e-05, delta 3.106e-04 (869 s, peak 10.0 GB)
+[  2818.3s] class (0, 1, 0) final: {"lambda_up": 24716601.980975766, "lambda_float": 24716601.677577868, "lam_matrix_up": 24716601.677578304, "shift": 0.30339746292979886, "t": 0.0001, "eps_main": 0.0009637472674293324, "eps_rim": 8.898556941603268e-05, "eps_delta": 1.428681112110299e-15, "lam_main": 23240643.27014754, "lam_rim": 1517956.570643048, "lam_delta": 2.333790448884041e-06, "lam_main_plus_rim": 24716453.922224857, "certified": false, "delta_trace_bound": 0.00031062449255747377, "N": 265, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 869.328414440155, "final_time_s": 1.042271375656128}
+[  3796.8s] class (1, 1, 0) Gram: 117552956 points, 99795 rim pieces, eps_main 9.66e-04, eps_rim 8.91e-05, delta 3.104e-04 (856 s, peak 10.1 GB)
+[  3797.8s] class (1, 1, 0) final: {"lambda_up": 24762414.220791128, "lambda_float": 24762413.9156534, "lam_matrix_up": 24762413.915653862, "shift": 0.30513726467054786, "t": 0.0001, "eps_main": 0.0009655288860973655, "eps_rim": 8.912503186812486e-05, "eps_delta": 1.4231168098040195e-15, "lam_main": 23283467.77097762, "lam_rim": 1518515.9949914357, "lam_delta": 2.333790448884041e-06, "lam_main_plus_rim": 24762265.862322915, "certified": false, "delta_trace_bound": 0.00031036872885566234, "N": 265, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 855.8140149116516, "final_time_s": 1.0146584510803223}
+[  4588.9s] class (0, 1, 1) Gram: 117552956 points, 99795 rim pieces, eps_main 1.65e-02, eps_rim 1.52e-03, delta 3.351e-04 (661 s, peak 10.9 GB)
+[  4589.8s] class (0, 1, 1) final: {"lambda_up": 401875513.3470969, "lambda_float": 401875507.7229927, "lam_matrix_up": 401875507.7229993, "shift": 5.624097673954198, "t": 0.0001, "eps_main": 0.016473964421584723, "eps_rim": 0.0015230246896475379, "eps_delta": 1.4926693966338619e-15, "lam_main": 378388145.9605424, "lam_rim": 24313012.86736048, "lam_delta": 2.7118711926575e-06, "lam_main_plus_rim": 401873158.4450674, "certified": false, "delta_trace_bound": 0.0003351382711757883, "N": 286, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 660.5645759105682, "final_time_s": 0.9800643920898438}
+[  5232.9s] class (1, 1, 1) Gram: 117552956 points, 99795 rim pieces, eps_main 1.66e-02, eps_rim 1.53e-03, delta 3.372e-04 (520 s, peak 10.9 GB)
+[  5233.8s] class (1, 1, 1) final: {"lambda_up": 404299278.8164506, "lambda_float": 404299273.0944689, "lam_matrix_up": 404299273.09447616, "shift": 5.721974433539941, "t": 0.0001, "eps_main": 0.01655452397878158, "eps_rim": 0.0015345668102167368, "eps_delta": 1.493303196740638e-15, "lam_main": 378563380.489687, "lam_rim": 25936744.749830447, "lam_delta": 2.7118711926575004e-06, "lam_main_plus_rim": 404296698.4394553, "certified": false, "delta_trace_bound": 0.00033715930752756837, "N": 289, "ndof": 490853, "points": 117552956, "rim_pieces": 99795, "gram_time_s": 520.2205147743225, "final_time_s": 0.984961748123169}
+[  5235.7s] RESULT: NOT CERTIFIED kappa(box) <= 87/100
+[  5235.7s] wrote E2_corrupt_sub10.json
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/host/wrap_subset.py certify --data box_B20.npz --kappa0 87/100 --procs 12 --classes 000,100,010,110,011,111 --lr 2 --epsc 0.15 --mu 2 --corrupt 0.01 --corr corr_B20_{cls}.npz --out E2_corrupt_sub10.json"
+	User time (seconds): 44788.81
+	System time (seconds): 3886.18
+	Percent of CPU this job got: 929%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:27:15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6141672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 142463467
+	Voluntary context switches: 80070
+	Involuntary context switches: 59356
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 13136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

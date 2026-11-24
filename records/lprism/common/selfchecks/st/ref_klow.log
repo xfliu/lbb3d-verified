@@ -1,0 +1,2 @@
+[     1.1s] CHECK FAILED: refused: kappa0 = 14270859047/15625000000 is not above the enclosed lower bound 14270859047/15625000000 of kappa(lprism)
+[     1.1s] wrote ref_klow.json

@@ -1,0 +1,209 @@
+{
+ "original": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": true,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "hi=(1,1,1)": {
+  "tiling": false,
+  "vol": false,
+  "bnd": false,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": false,
+  "balls": false,
+  "hi": [
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ "hi=(1,1/2,1)": {
+  "tiling": false,
+  "vol": false,
+  "bnd": false,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": false,
+  "balls": false,
+  "hi": [
+   "1",
+   "1/2",
+   "1"
+  ]
+ },
+ "hi=(1,1/2,1/4)": {
+  "tiling": false,
+  "vol": false,
+  "bnd": false,
+  "inoct": false,
+  "m_outer": false,
+  "m_sym": true,
+  "m_perm": true,
+  "balls": false,
+  "hi": [
+   "1",
+   "1/2",
+   "1/4"
+  ]
+ },
+ "domain=cube (keys kept)": {
+  "load": "CHECK FAILED: cube octant"
+ },
+ "ball5 R+1/4096": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": true,
+  "balls": false,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "ball0 centre y<0": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": true,
+  "balls": false,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "m_x != 0 at a vertex on y=1/2": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": false,
+  "m_sym": true,
+  "m_perm": false,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "m_z != 0 at a vertex on z=1/2": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": false,
+  "m_sym": true,
+  "m_perm": false,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "m_y != 0 at a vertex on x=1": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": false,
+  "m_sym": true,
+  "m_perm": false,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "m_y != 0 at a vertex on y=0": {
+  "tiling": true,
+  "vol": true,
+  "bnd": true,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": false,
+  "m_perm": false,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "one tet removed": {
+  "tiling": false,
+  "vol": false,
+  "bnd": false,
+  "inoct": true,
+  "m_outer": true,
+  "m_sym": true,
+  "m_perm": true,
+  "balls": true,
+  "hi": [
+   "1",
+   "1/2",
+   "1/2"
+  ]
+ },
+ "P2_fixed": {
+  "000": {
+   "nodes": 122713,
+   "nodes_on_outer_faces": 7513,
+   "all_fixed_on_outer": true,
+   "outer_nodes_cube_logic_would_leave_free": 5832,
+   "nodes_outside_octant": 0,
+   "parity_fixing_ok": true,
+   "fixed_nodes_off_special_planes": 0,
+   "gamma_free": false,
+   "free": 446232,
+   "ndof": 490853
+  },
+  "011": {
+   "nodes": 122713,
+   "nodes_on_outer_faces": 7513,
+   "all_fixed_on_outer": true,
+   "outer_nodes_cube_logic_would_leave_free": 5832,
+   "nodes_outside_octant": 0,
+   "parity_fixing_ok": true,
+   "fixed_nodes_off_special_planes": 0,
+   "gamma_free": false,
+   "free": 446232,
+   "ndof": 490853
+  },
+  "111": {
+   "nodes": 122713,
+   "nodes_on_outer_faces": 7513,
+   "all_fixed_on_outer": true,
+   "outer_nodes_cube_logic_would_leave_free": 5832,
+   "nodes_outside_octant": 0,
+   "parity_fixing_ok": true,
+   "fixed_nodes_off_special_planes": 0,
+   "gamma_free": true,
+   "free": 446232,
+   "ndof": 490853
+  }
+ },
+ "time_s": 16.013267040252686
+}

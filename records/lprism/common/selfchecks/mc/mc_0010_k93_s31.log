@@ -1,0 +1,24 @@
+{"kind": "FLOAT Monte Carlo estimate (not a bound)", "cls": "0010", "kappa0": "93/100", "diag": 1, "N": 252, "points": 15925248, "cref": 1, "lambda_mc": 0.9307303010998434, "half_sample_quotients": [0.9729552427691734, 0.8885053594305152], "nonpositive_weight_points": 0, "corrector": "../c93/corr_c93_0010.npz", "corrector_sha256": "746aeb06ab4cdc8ed9c4e3911a42fbb144db0b6464410df37a37a2388cdf05e5", "wall_s": 540.0422868728638}
+	Command being timed: "/home/xfliu/App/lbbLcert/env/bin/python /home/xfliu/App/lbbLcert/work/v4/certL/lc_mc.py --data ../lprism_L7.npz --corr ../c93/corr_c93_0010.npz --cls 0010 --kappa0 93/100 --diag 1 --cref 1 --npt 32 --procs 8 --mu 2 --seed 31 --out mc_0010_k93_s31.json"
+	User time (seconds): 3700.32
+	System time (seconds): 11.20
+	Percent of CPU this job got: 686%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:00.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11095232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1098919
+	Voluntary context switches: 1336
+	Involuntary context switches: 5055
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

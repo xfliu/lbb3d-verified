@@ -1,0 +1,19 @@
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [1, 1], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.45511917079929026, "ritz": 0.6354714294309773, "nb": 5, "nE": 32, "kept": 18}
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.45511917079929026, "ritz": 0.635470392690544, "nb": 5, "nE": 68, "kept": 18}
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [1, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.49775108328280787, "ritz": 0.6357188216403976, "nb": 4, "nE": 32, "kept": 20}
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.49775108328280787, "ritz": 0.6356832538205118, "nb": 4, "nE": 68, "kept": 20}
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [0, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5076654791482315, "ritz": 0.6356243121889319, "nb": 5, "nE": 32, "kept": 18}
+{"rect_half_lengths": [1.0, 1.0], "d2": 8, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5076654791482315, "ritz": 0.6356769436378702, "nb": 5, "nE": 68, "kept": 19}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [1, 1], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5137778672551061, "ritz": 0.6355429857568899, "nb": 9, "nE": 32, "kept": 21}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5137778672551061, "ritz": 0.6355357940155745, "nb": 9, "nE": 68, "kept": 21}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [1, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5458080935204853, "ritz": 0.6356879109437963, "nb": 8, "nE": 32, "kept": 22}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5458080935204853, "ritz": 0.6356672221033878, "nb": 8, "nE": 68, "kept": 22}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [0, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.549510034183631, "ritz": 0.6356983809068407, "nb": 9, "nE": 32, "kept": 22}
+{"rect_half_lengths": [1.0, 1.0], "d2": 16, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.549510034183631, "ritz": 0.6356752498806105, "nb": 9, "nE": 68, "kept": 22}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [1, 1], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5376839908579882, "ritz": 0.6354152838067345, "nb": 13, "nE": 32, "kept": 24}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [1, 1], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5376839908579882, "ritz": 0.6354000993838619, "nb": 13, "nE": 68, "kept": 24}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [1, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5631454102819654, "ritz": 0.6357250715882702, "nb": 12, "nE": 32, "kept": 26}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [1, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5631454102819654, "ritz": 0.6357040029661338, "nb": 12, "nE": 68, "kept": 26}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [0, 0], "which": "mobius", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5657019531912655, "ritz": 0.6357320740049303, "nb": 13, "nE": 32, "kept": 25}
+{"rect_half_lengths": [1.0, 1.0], "d2": 24, "s2": [0, 0], "which": "both", "quad": {"sigma": 0.15, "K": 67, "p": 26}, "poly_only": 0.5657019531912655, "ritz": 0.635705254991729, "nb": 13, "nE": 68, "kept": 25}
+DONE_MARKER ref2d 1403.3s

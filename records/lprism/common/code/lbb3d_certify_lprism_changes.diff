@@ -1,0 +1,912 @@
+--- a/lc_geom.py	2026-11-21 01:17:56.245672814 +0900
++++ b/lc_geom.py	2026-11-21 06:52:11.528434164 +0900
+@@ -257,3 +257,73 @@
+                 out['tets'].append(((i, j, k), P))
+     out['check'] = (acc == vol6)
+     return out
++
++# ------------------------------------------------------------------ [L-prism generalisation] checks for a fundamental region given by lc_dom
++def _piece_int(piece, one):
++    """scale a convex piece (Fractions) to the integer vertex lattice: a.x_int (=|<=) b * 2^QV; b * 2^QV must be an integer"""
++    eqs, ineqs = piece; out = []
++    for L in (eqs, ineqs):
++        M = []
++        for a, b in L:
++            bi = b * one; assert bi.denominator == 1; M.append((tuple(int(v) for v in a), int(bi)))
++        out.append(M)
++    return out
++def _in_int(pi, x):
++    eqs, ineqs = pi
++    return all(a[0] * x[0] + a[1] * x[1] + a[2] * x[2] == b for a, b in eqs) and all(a[0] * x[0] + a[1] * x[1] + a[2] * x[2] <= b for a, b in ineqs)
++
++def vertex_pieces(Xi, QV, dom):
++    """per vertex: frozenset of indices of the boundary pieces (closed convex polygons) of the fundamental region containing it (exact)"""
++    one = 1 << QV; PI = [_piece_int(pc, one) for _, pc in dom.bpieces]
++    return [frozenset(k for k, pi in enumerate(PI) if _in_int(pi, x)) for x in Xi.tolist()]
++
++def mesh_checks_dom(Xi, tets, QV, dom):
++    """exact tiling checks of the closed fundamental region F (union of convex cells, possibly non-convex):
++       every vertex in closed F; all tets nondegenerate; sum of volumes = |F|; every face shared by at most two tets; every boundary face
++       contained in one closed boundary piece of F (convex polygon in a boundary plane); the two tets at an interior face on opposite sides.
++       => the covering number is locally constant off the boundary faces, which lie in dF; it is 0 outside closure(F) (connected exterior),
++          hence a constant d on the connected open set F, and the volume identity gives d = 1."""
++    one = 1 << QV; Xl = [tuple(int(v) for v in x) for x in Xi]
++    CI = [_piece_int(c, one) for c in dom.cells]; PI = [_piece_int(pc, one) for _, pc in dom.bpieces]
++    res = {}
++    res['vertices_in_closed_region'] = all(any(_in_int(ci, x) for ci in CI) for x in Xl)
++    dets = [tdet([Xl[v] for v in t]) for t in tets]
++    res['all_tets_nondegenerate'] = all(dd != 0 for dd in dets)
++    vol6 = dom.volume * 6 * one ** 3; assert vol6.denominator == 1
++    res['volume_sum_equals_region_volume'] = (sum(abs(dd) for dd in dets) == int(vol6))
++    fmap = {}
++    for ti, t in enumerate(tets):
++        for k, f in enumerate(FACES):
++            key = tuple(sorted(int(t[i]) for i in f)); fmap.setdefault(key, []).append((ti, int(t[k])))
++    nb = 0; ok_mult = True; ok_bnd = True; ok_opp = True; nbk = {}
++    for key, lst in fmap.items():
++        if len(lst) > 2: ok_mult = False
++        elif len(lst) == 1:
++            nb += 1; P = [Xl[v] for v in key]
++            hit = [k for k, pi in enumerate(PI) if all(_in_int(pi, p) for p in P)]
++            if not hit: ok_bnd = False
++            else: kind = dom.bpieces[hit[0]][0]; nbk[kind] = nbk.get(kind, 0) + 1
++        else:
++            P = [Xl[v] for v in key]; sg = [det3(sub(P[1], P[0]), sub(P[2], P[0]), sub(Xl[o], P[0])) for _, o in lst]
++            if not (sg[0] * sg[1] < 0): ok_opp = False
++    res.update(faces_shared_by_at_most_two=ok_mult, boundary_faces_in_boundary_pieces=ok_bnd, interior_faces_opposite_sides=ok_opp,
++               n_boundary_faces=nb, n_faces=len(fmap), boundary_faces_by_kind=nbk)
++    res['tiling'] = all(res[k] for k in ('vertices_in_closed_region', 'all_tets_nondegenerate', 'volume_sum_equals_region_volume',
++                                          'faces_shared_by_at_most_two', 'boundary_faces_in_boundary_pieces', 'interior_faces_opposite_sides'))
++    return res, dets
++
++def multiplier_checks_dom(Xi, mi, QV, dom):
++    """exact: m = 0 at every vertex on the true boundary (outer faces, notch faces x = 0 / y = 0, top face; P1 => m = 0 on dOmega after extension);
++       m_3 = 0 at vertices on the mirror z = 0 and m_1 = m_2 at vertices on the mirror x = y (=> the extension m(gx) = g m(x) is continuous,
++       hence Lipschitz on closure(Omega))"""
++    vp = vertex_pieces(Xi, QV, dom); kinds = [k for k, _ in dom.bpieces]; res = {}
++    on = lambda v, kd: any(kinds[k] == kd for k in vp[v])
++    res['m_zero_on_true_boundary'] = all((mi[v] == 0).all() for v in range(len(Xi)) if on(v, 'true'))
++    res['m3_zero_on_mirror_z'] = all(mi[v, 2] == 0 for v in range(len(Xi)) if on(v, 'mirror_z'))
++    res['m1_eq_m2_on_mirror_diag'] = all(mi[v, 0] == mi[v, 1] for v in range(len(Xi)) if on(v, 'mirror_diag'))
++    res['n_vertices_true_boundary'] = sum(1 for v in range(len(Xi)) if on(v, 'true'))
++    res['n_vertices_mirror_z'] = sum(1 for v in range(len(Xi)) if on(v, 'mirror_z')); res['n_vertices_mirror_diag'] = sum(1 for v in range(len(Xi)) if on(v, 'mirror_diag'))
++    # aliases used by the driver's require()
++    res['m_zero_on_faces_x=1'] = res['m_zero_on_true_boundary']
++    res['m_normal_component_zero_on_symmetry_planes'] = res['m3_zero_on_mirror_z'] and res['m1_eq_m2_on_mirror_diag']
++    return res
+--- a/lc_cert.py	2026-11-21 01:17:56.245672814 +0900
++++ b/lc_cert.py	2026-11-21 06:52:11.528434164 +0900
+@@ -10,8 +10,12 @@
+ 
+ KAPPA_LOWER_ENCLOSED = Fr(767204561906, 10 ** 12)      # exact lower bound kappa(cube) >= 0.767204561906 (supplied, enclosed): nothing at or below may be certified
+ # [box generalisation] supplied rigorous lower bounds per domain; the domain is read from the data file (key 'domain', default 'cube')
+-KAPPA_LOWER_BY_DOMAIN = {'cube': Fr(767204561906, 10 ** 12), 'box': Fr(856899468588, 10 ** 12)}
++KAPPA_LOWER_BY_DOMAIN = {'cube': Fr(767204561906, 10 ** 12), 'box': Fr(856899468588, 10 ** 12),
++                         'lprism': Fr(913334979008, 10 ** 12)}          # [L-prism generalisation] supplied rigorous lower bound kappa(L-prism) >= 0.913334979008
+ CLASSES_BY_DOMAIN = {'cube': '000,100,110,111', 'box': '000,100,010,110,011,111'}   # [box generalisation] class representatives modulo the octant-preserving permutations
++import lc_dom as DOM                                    # [L-prism generalisation] exact domain / group descriptions
++DIAG = [1]                                              # [L-prism generalisation] 1: use the diagonal mirror x <-> y (4 classes on a quarter), 0: z-mirror only (2 classes on the half)
++SIGN_GROUP = [((0, 1, 2), S) for S in itertools.product((1, -1), repeat=3)]     # [L-prism generalisation] reflections of the cube/box, in the order of the original copy loop
+ QW = G.QW                                              # C'' and W_up in units 2^-50
+ QM_ = 40                                               # M in units 2^-40
+ NW = 64; NC = 32; ZLO = 56                             # pieces on the 1/64 grid, Q1 correctors on the 1/32 grid, Z zone: two coordinates >= 56/64
+@@ -37,10 +41,18 @@
+         self.Xi = d['vert_int'].astype(np.int64); self.QV = int(d['vert_q']); self.tets = d['tets'].astype(np.int64)
+         # [box generalisation] octant [0,hi_1]x[0,hi_2]x[0,hi_3] of the box prod(-hi_i, hi_i); default: cube octant [0,1]^3
+         self.domain = str(d['domain']) if 'domain' in d.files else 'cube'
+-        self.hi = tuple(Fr(int(x), int(d['octant_hi_den'])) for x in d['octant_hi_num']) if 'octant_hi_num' in d.files else (Fr(1), Fr(1), Fr(1))
+-        require(self.domain in KAPPA_LOWER_BY_DOMAIN, 'known domain'); require(self.domain != 'cube' or self.hi == (1, 1, 1), 'cube octant')
+-        require(all((h * (1 << self.QV)).denominator == 1 for h in self.hi), 'octant corner on the vertex lattice')
+-        self.hi_int = tuple(int(h * (1 << self.QV)) for h in self.hi)
++        require(self.domain in KAPPA_LOWER_BY_DOMAIN, 'known domain')
++        self.dom = DOM.DOMAINS[self.domain](DIAG[0]) if self.domain in DOM.DOMAINS else None      # [L-prism generalisation]
++        if self.dom is None:
++            self.hi = tuple(Fr(int(x), int(d['octant_hi_den'])) for x in d['octant_hi_num']) if 'octant_hi_num' in d.files else (Fr(1), Fr(1), Fr(1))
++            require(self.domain != 'cube' or self.hi == (1, 1, 1), 'cube octant')
++            require(all((h * (1 << self.QV)).denominator == 1 for h in self.hi), 'octant corner on the vertex lattice')
++            self.hi_int = tuple(int(h * (1 << self.QV)) for h in self.hi)
++            self.group = SIGN_GROUP; self.classes = CLASSES_BY_DOMAIN[self.domain]
++        else:
++            self.hi = None; self.hi_int = None
++            self.group = self.dom.group; self.classes = ','.join(self.dom.classes)
++        self.nG = len(self.group)                                                                   # [L-prism generalisation] |G| (8 for cube/box)
+         self.mi = d['m_int'].astype(np.int64); self.QM = int(d['m_q'])
+         cd = int(d['ball_centre_den']); Rd = int(d['ball_R_den']); rd = int(d['ball_r_den']); bd = int(d['ball_beta_den'])
+         self.balls = []
+@@ -51,14 +63,52 @@
+         self.hcoef = np.rint(d['harm_coef_int']).astype(np.int64); require(np.abs(d['harm_coef_int'] - self.hcoef).max() == 0, 'harmonic coefficients integral')
+         self.hnu = [Fr(int(a), int(b)) for a, b in zip(d['harm_nu_num'], d['harm_nu_den'])]
+         self.hdeg = d['harm_degree'].astype(np.int64); self.hpar = d['harm_parity'].astype(np.int64)
+-        # all reflected copies (distinct centres) of every ball
++        if self.dom is not None:                                                                    # [audit r2 F2 analogue] tie the label to the declared geometry
++            require('domain_boxes_num' in d.files and 'symmetry_red' in d.files and 'symmetry_perm' in d.files, 'lprism data declare region and symmetries')
++            bx = sorted(tuple(tuple(Fr(int(v), int(d['domain_boxes_den'])) for v in corner) for corner in box) for box in d['domain_boxes_num'])
++            h_ = Fr(1, 2); exp = sorted([((-1, -1, 0), (0, 0, h_)), ((0, -1, 0), (1, 0, h_)), ((-1, 0, 0), (0, 1, h_))])
++            require(bx == [tuple(tuple(Fr(v) for v in c) for c in b) for b in exp], 'declared region = L x [0,1/2] (three boxes)')
++            require(list(map(bool, d['symmetry_red'])) == [False, False, True] and list(map(int, d['symmetry_perm'])) == [1, 0, 2], 'declared symmetries: z-mirror, x <-> y')
++        if self.dom is not None and self.dom.diag: self._reduce_diag()                              # [L-prism generalisation]
++        # all images (distinct centres) of every ball under the group
+         self.copies = []
+         for k, b in enumerate(self.balls):
+             seen = set()
+-            for S in itertools.product((1, -1), repeat=3):
+-                cen = tuple(S[i] * b['a'][i] for i in range(3))
++            for g in self.group:
++                cen = DOM.g_apply(g, b['a'])
+                 if cen in seen: continue
+-                seen.add(cen); self.copies.append(dict(k=k, S=S, c=cen))
++                seen.add(cen); self.copies.append(dict(k=k, S=g[1], g=g, c=cen))
++
++    def chi(self, s, g):
++        """[L-prism generalisation] class character; cube/box: chi_s(S) = prod_{S_i = -1} (-1)^{s_i}"""
++        if self.dom is not None: return self.dom.chi(s, g)
++        return math.prod((-1) ** s[i] for i in range(3) if g[1][i] < 0)
++    def parse_class(self, cs):
++        return self.dom.parse_class(cs) if self.dom is not None else tuple(int(x) for x in cs)
++
++    def _reduce_diag(self):
++        """[L-prism generalisation] the data describe L x [0,1/2] (z-mirror only) with a configuration invariant under Q: x <-> y.
++           Checks exactly that mesh, multiplier and balls are Q-invariant (m(Qx) = Q m(x), balls in Q-orbits with equal data),
++           then keeps the tetrahedra in {y >= x} and one ball per Q-orbit (the one with a_y >= a_x)."""
++        X = self.Xi; idx = {tuple(x): k for k, x in enumerate(X.tolist())}
++        Qv = np.array([idx.get((x[1], x[0], x[2]), -1) for x in X.tolist()], dtype=np.int64)
++        require(bool((Qv >= 0).all()), 'diag reduction: vertex set Q-invariant')
++        ts = {tuple(sorted(t)) for t in self.tets.tolist()}
++        require(all(tuple(sorted(Qv[t].tolist())) in ts for t in self.tets.tolist()), 'diag reduction: tetrahedra Q-invariant')
++        require(bool(np.array_equal(self.mi[Qv][:, [1, 0, 2]], self.mi)), 'diag reduction: m(Qx) = Q m(x) at every vertex')
++        dxy = (X[:, 1] - X[:, 0])[self.tets]
++        require(not bool(((dxy > 0).any(1) & (dxy < 0).any(1)).any()), 'diag reduction: no tetrahedron crosses x = y')
++        keep = (dxy >= 0).all(1)
++        T = self.tets[keep]; used = np.unique(T); newid = -np.ones(len(X), dtype=np.int64); newid[used] = np.arange(len(used))
++        self.diag_info = dict(tets_half=int(len(self.tets)), tets_quarter=int(keep.sum()), verts_half=int(len(X)), verts_quarter=int(len(used)))
++        self.tets = newid[T]; self.Xi = X[used]; self.mi = self.mi[used]
++        key = lambda b: (b['R'], b['r'], b['beta'], b['p'], b['q'])
++        byc = {b['a']: b for b in self.balls}; require(len(byc) == len(self.balls), 'distinct ball centres')
++        for b in self.balls:
++            qa = (b['a'][1], b['a'][0], b['a'][2]); require(qa in byc and key(byc[qa]) == key(b), 'diag reduction: balls in Q-orbits with equal R, r, beta, p, q')
++        self.balls_half = len(self.balls)
++        self.balls = [b for b in self.balls if b['a'][1] >= b['a'][0]]
++        self.diag_info.update(balls_half=self.balls_half, balls_quarter=len(self.balls))
+ 
+ def sph_mom(e):
+     """(1/4pi) int_{S^2} x^a y^b z^c, exact"""
+@@ -273,41 +323,60 @@
+ 
+ # ======================================================================================== class data: functionals, scales, copies
+ class ClassData:
++    """[L-prism generalisation] group-generic class data.  For ball k (representative, centre a) and harmonic Y_j (deg <= p_k) the class-projected
++       representer is  Pi D_kj = sum over the copies c = g^{-1} a of psi(|x - c|) P_{c,j}(x - c) e0  with
++       P_{c,j}(z) = (1/|G|) sum_{g : g^{-1} a = c} chi(g) det(g) Y_j(g z)   (exact rational coefficients; for the sign group this is the
++       original omega * P_j).  Functionals with Pi D = 0 are dropped (they vanish on the class); a functional equal up to sign to an earlier one of the
++       same ball is merged into it with weight count + 1 (exact identity l_j(F)^2 + l_j'(F)^2 = 2 l_j(F)^2 on the class).
++       Weight of functional a: mult_k * count_a * beta_k, mult_k = number of distinct copies (orbit size)."""
+     def __init__(self, D, s):
+-        self.s = s; self.funcs = []                 # (k, j)
++        self.s = s; G = D.group; nG = len(G)
++        mono = [tuple(int(x) for x in m) for m in D.hmono]; self.mono = mono; midx = {m: i for i, m in enumerate(mono)}
++        self.funcs = []; self.cnt = []; vecs = []
+         for k, b in enumerate(D.balls):
++            cps = [ci for ci, cp in enumerate(D.copies) if cp['k'] == k]; kept = []
+             for j in range(len(D.hdeg)):
+                 if D.hdeg[j] > b['p']: continue
+-                if all(D.hpar[j, i] == 1 - s[i] for i in range(3) if b['a'][i] == 0): self.funcs.append((k, j))
+-        self.N = len(self.funcs); self.usegam = (s == (1, 1, 1))
+-        # omega[copy, a] = sum_{S: S a_k = centre} chi_s(S) det(S) prod_i S_i^{par_ji} / 8   (0 if the copy is not of ball k)
+-        self.omega = np.zeros((len(D.copies), self.N))
+-        for ci, cp in enumerate(D.copies):
+-            k = cp['k']; a = D.balls[k]['a']
+-            for ai, (kk, j) in enumerate(self.funcs):
+-                if kk != k: continue
+-                w = Fr(0)
+-                for S in itertools.product((1, -1), repeat=3):
+-                    if tuple(S[i] * a[i] for i in range(3)) != cp['c']: continue
+-                    chi = math.prod((-1) ** s[i] for i in range(3) if S[i] < 0); det = S[0] * S[1] * S[2]
+-                    w += Fr(chi * det * math.prod(S[i] ** int(D.hpar[j, i]) for i in range(3)), 8)
+-                self.omega[ci, ai] = float(w)              # multiples of 1/8: exact
+-        # s_a^2 = mult beta R^3 J_d R^{2d} / (4 pi nu_j R'^{4d+6} I_d^2)  as  rational q_a / (4 pi)
++                Yj = {mono[i]: int(D.hcoef[j, i]) for i in range(len(mono)) if D.hcoef[j, i] != 0}
++                vec = {}
++                for ci in cps:
++                    c = D.copies[ci]['c']; acc = {}
++                    for g in G:
++                        if DOM.g_apply(DOM.g_inv(g), b['a']) != c: continue
++                        f = Fr(D.chi(s, g) * DOM.g_det(g), nG)
++                        for m, v in DOM.poly_compose(Yj, g).items():
++                            require(m in midx, 'monomial set closed under the group'); acc[m] = acc.get(m, 0) + f * v
++                    acc = {m: v for m, v in acc.items() if v != 0}
++                    if acc: vec[ci] = acc
++                if not vec: continue
++                dup = None
++                for t, vv in kept:
++                    for sg in (1, -1):
++                        if vv.keys() == vec.keys() and all(vv[ci].keys() == vec[ci].keys() and all(vv[ci][m] == sg * vec[ci][m] for m in vec[ci]) for ci in vec): dup = t
++                if dup is not None: self.cnt[dup] += 1; continue
++                kept.append((len(self.funcs), vec)); self.funcs.append((k, j)); self.cnt.append(1); vecs.append(vec)
++        self.N = len(self.funcs)
++        self.usegam = all(D.chi(s, g) == DOM.g_det(g) for g in G)          # gamma e0 only where the constants belong to the class (cube: 111)
++        self.n_merged = int(sum(c - 1 for c in self.cnt))
++        # s_a^2 = mult cnt beta R^3 J_d R^{2d} / (4 pi nu_j R'^{4d+6} I_d^2)  as  rational q_a / (4 pi)
+         self.s2q = []
+-        for (k, j) in self.funcs:
++        for a_, (k, j) in enumerate(self.funcs):
+             b = D.balls[k]; d = int(D.hdeg[j]); th = b['r'] / b['R']
+             Jd = 2 * th ** (2 * d + 3) / ((2 * d + 3) * (2 * d + 5)); mu = PSI_MU[0]
+             Id = sum((Fr(math.comb(mu, kk) * (-1) ** kk, 2 * d + 3 + 2 * kk) for kk in range(mu + 1)), Fr(0))      # int_0^1 (1-t^2)^mu t^(2d+2) dt
+-            mult = 2 ** sum(1 for x in b['a'] if x != 0)
++            mult = sum(1 for cp in D.copies if cp['k'] == k) * self.cnt[a_]
+             self.s2q.append(mult * b['beta'] * b['R'] ** 3 * Jd * b['R'] ** (2 * d) / (D.hnu[j] * b['Rp'] ** (4 * d + 6) * Id * Id))
+         self.s2_up = np.array([float(q) / (4 * math.pi) for q in self.s2q]) * (1 + 1e-12)
+-        self.cop_active = np.where(np.abs(self.omega).sum(1) > 0)[0]
+-        # per copy: functional columns and coefficient matrix (monomials -> omega * P_j)
+-        self.cop_cols = {}
++        # per copy: functional columns and coefficient matrix (monomials -> P_{c,a}); exact in binary64 (integers / |G|)
++        self.cop_cols = {}; act = set()
++        for v in vecs: act |= set(v.keys())
++        self.cop_active = np.array(sorted(act), dtype=np.int64)
+         for ci in self.cop_active:
+-            cols = np.where(self.omega[ci] != 0)[0]
+-            js = [self.funcs[a][1] for a in cols]
+-            Cm = (D.hcoef[js].T.astype(np.float64)) * self.omega[ci, cols][None, :]          # exact: integer * multiple of 1/8
++            cols = np.array([a_ for a_, v in enumerate(vecs) if ci in v], dtype=np.int64)
++            Cm = np.zeros((len(mono), len(cols)))
++            for t, a_ in enumerate(cols):
++                for m, v in vecs[a_][ci].items():
++                    Cm[midx[m], t] = float(v); require(Fr(Cm[midx[m], t]) == v, 'representer coefficient exact in binary64')
+             self.cop_cols[ci] = (cols, Cm, float(D.balls[D.copies[ci]['k']]['Rp'] ** 2), D.copies[ci]['c'])
+ 
+ def monomials_ia(z, mono):
+--- a/lc_cert2.py	2026-11-21 01:17:56.245672814 +0900
++++ b/lc_cert2.py	2026-11-21 06:52:11.529434153 +0900
+@@ -16,12 +16,14 @@
+ from lc_cert import IA, Fail, require, log, peak_gb, Data, ClassData, eval_D, Acc, d2_bounds, rem_const, harmonic_checks, final_lambda, Dstar_pattern
+ U = C.U; QW = G.QW
+ KAPPA_LOWER_ENCLOSED = L1.KAPPA_LOWER_ENCLOSED
+-PRM = dict(LR=2, LMAX=4, LMAXC=3, EPSB=1e9, EPSC=0.08, RHOLM=0.05, DIP=0.0, MU=1, RULES=(1, 2, 3, 4, 5, 6))
++PRM = dict(LR=2, LMAX=4, LMAXC=3, EPSB=1e9, EPSC=0.08, RHOLM=0.05, DIP=0.0, MU=1, RULES=(1, 2, 3, 4, 5, 6), CREF=0, PDEG=3, SDELTA=3)   # [L-prism generalisation] CREF; [audit r3 ported] PDEG: max Taylor degree, SDELTA: rule of the Young remainder
+ 
+ def ball_checks2(D):
+     res = dict(R_is_dist=True, r_le_R=True, Rp_lt_R=True, beta_pos=True)
+     for b in D.balls:
+-        if b['R'] != min(h - x for h, x in zip(D.hi, b['a'])) or min(b['a']) < 0: res['R_is_dist'] = False      # [box generalisation] R = dist(a, boundary of the box)
++        if D.dom is not None:                                                                    # [L-prism generalisation]
++            if not (D.dom.in_closed_F(b['a']) and D.dom.dist_ok(b['a'], b['R'])): res['R_is_dist'] = False   # a in closed F, B(a,R) in Omega (exact)
++        elif b['R'] != min(h - x for h, x in zip(D.hi, b['a'])) or min(b['a']) < 0: res['R_is_dist'] = False      # [box generalisation] R = dist(a, boundary of the box)
+         if not (0 < b['r'] <= b['R']): res['r_le_R'] = False
+         if not (0 < b['Rp'] < b['R']): res['Rp_lt_R'] = False
+         if not b['beta'] > 0: res['beta_pos'] = False
+@@ -130,7 +132,7 @@
+ 
+ def _refine_tet(t):
+     D = _G2['D']; k0f = float(_G2['k0']); Wf = np.ldexp(_G2['Wup'][t].astype(np.float64), -QW); LM = PRM['LMAX']
+-    Lam = (np.eye(4, dtype=np.int64) << LM)[None]; lev = 0; acc = []
++    Lam = (np.eye(4, dtype=np.int64) << LM)[None]; lev = 0; acc = []; ch = np.zeros(1, np.int64)     # [L-prism generalisation] ch: level-1 child containing the piece
+     while len(Lam):
+         V = _phys(D, t, Lam); cont, phmin, phmax, rho, rst, (crossb, rcross) = piece_data(D, V, Wf, k0f)
+         rim = (rst == 2).any(1)
+@@ -141,40 +143,120 @@
+         m_ = np.maximum(phmax - phmin, 0.0); c_ = m_ * b00
+         chord_loss = np.where(np.isfinite(c_), m_ * np.minimum(c_, 1e300) / (4 * (1 + np.minimum(c_, 1e300) / 2)), np.inf)     # Phi-equivalent loss of the chord bound
+         ref = ((rim & (lev < PRM['LR'])) | (crossb > PRM['EPSB']) | (chord_loss > PRM['EPSC'])) & (lev < PRM['LMAXC']) | (rcross & (lmin < PRM['RHOLM']) & (lmin < 0.5 * lmin0))
++        if PRM['CREF'] and lev == 0: ref[:] = True                                    # [L-prism generalisation] correctors on the red-refined mesh: pieces at level >= 1
+         ref &= lev < LM
+         kp = ~ref
+-        if kp.any(): acc.append((Lam[kp], np.full(int(kp.sum()), lev)))
++        if kp.any(): acc.append((Lam[kp], np.full(int(kp.sum()), lev), ch[kp]))
++        ch = np.tile(np.arange(8), int(ref.sum())) if lev == 0 else np.repeat(ch[ref], 8)
+         Lam = refine_bary(Lam[ref]) // 2 if False else _ref_scaled(Lam[ref], lev); lev += 1
+-    L_ = np.concatenate([a[0] for a in acc]); lv = np.concatenate([a[1] for a in acc])
+-    return np.full(len(L_), t, dtype=np.int64), lv, L_
++    L_ = np.concatenate([a[0] for a in acc]); lv = np.concatenate([a[1] for a in acc]); cc = np.concatenate([a[2] for a in acc])
++    return np.full(len(L_), t, dtype=np.int64), lv, L_, cc
+ 
+ def _ref_scaled(Lam, lev):
+     """children of sub-tets stored at the fixed scale 2^LMAX (exact: lev < LMAX)"""
+     if len(Lam) == 0: return Lam
+     return np.einsum('kvw,nwj->nkvj', CHB, Lam).reshape(-1, 4, 4) // 2
+ 
++_LOC = {}
++def w_diagnostics(D, Wf):
++    """[L-prism generalisation] informational only (the proof checks B_P > 0 exactly on every piece): lambda_max(W_T) over the tetrahedra touching
++       the re-entrant edge x = y = 0, its end vertex (0,0,1/2), the convex edges and the convex vertices of the true boundary, and elsewhere"""
++    one = 1 << D.QV; X = D.Xi; h = one // 2
++    vp = G.vertex_pieces(X, D.QV, D.dom); kinds = [k for k, _ in D.dom.bpieces]
++    def planes(v):
++        out = set()
++        for k in vp[v]:
++            if kinds[k] == 'true': out.add(tuple(D.dom.bpieces[k][1][0][0][0]) + (D.dom.bpieces[k][1][0][0][1],))
++        return out
++    npl = np.array([len(planes(v)) for v in range(len(X))])
++    reent = (X[:, 0] == 0) & (X[:, 1] == 0); endv = reent & (X[:, 2] == h)
++    T = D.tets; lmax = np.linalg.eigvalsh(Wf)[:, -1]
++    cat = dict(reentrant_edge=reent[T].any(1), reentrant_end_vertex=endv[T].any(1),
++               convex_edges=((npl >= 2) & ~reent)[T].any(1), convex_vertices=((npl >= 3) & ~reent)[T].any(1))
++    cat['elsewhere'] = ~(cat['reentrant_edge'] | cat['convex_edges'])
++    _LOC.clear(); _LOC.update({k: np.where(v)[0] for k, v in cat.items()})
++    return {k: dict(n_tets=int(v.sum()), max_lambda_max_W=(float(lmax[v].max()) if v.any() else None)) for k, v in cat.items()}
++
++# ======================================================================================== [L-prism generalisation] refined corrector mesh
++def _child_inv():
++    """B_k (4x4): rows = vertices of red child k in parent barycentric coordinates (CHB/2); B_k^-1 is an integer matrix (checked exactly)"""
++    out = []
++    for k in range(8):
++        B = [[Fr(int(x), 2) for x in CHB[k, v]] for v in range(4)]
++        Bi = [[None] * 4 for _ in range(4)]
++        for j in range(4):
++            col = _solve4([[B[v][i] for v in range(4)] for i in range(4)], [Fr(int(i == j)) for i in range(4)])    # B^T y = e_j  -> column j of B^-T
++            for v in range(4): Bi[j][v] = col[v]
++        # Bi[j][v] = (B^-T)[v][j] = (B^-1)[j][v]
++        require(all(x.denominator == 1 for row in Bi for x in row), 'red child inverse integral')
++        require(all(sum(Bi[i][m] * B[m][j] for m in range(4)) == (1 if i == j else 0) for i in range(4) for j in range(4)), 'red child inverse exact')
++        out.append(np.array([[int(x) for x in row] for row in Bi], dtype=np.int64))
++    return np.array(out)
++
++def child_coords(D, P):
++    """per piece: child-relative barycentric vertices (exact integers, scale 2^LMAX) lam_rel = lam @ B_k^-1, level lev - 1, child id 8 t + k;
++       check: lam_rel >= 0 (piece inside its child) and lam_rel @ B_k == lam exactly"""
++    BI = _child_inv(); require(bool((P['lev'] >= 1).all()), 'all pieces at level >= 1 (CREF)')
++    P['lam_rel'] = np.einsum('nvj,njk->nvk', P['lam'], BI[P['ch']])
++    require(bool((P['lam_rel'] >= 0).all()), 'every piece lies in its red child')
++    back = np.einsum('nvk,nkj->nvj', P['lam_rel'], CHB[P['ch']]); require(bool((back == 2 * P['lam']).all()), 'child-relative coordinates exact')
++    P['lev_rel'] = P['lev'] - 1; P['ct'] = 8 * P['t'] + P['ch']
++    return dict(kind='P2 on the red refinement of every multiplier tetrahedron', n_child_tets=int(8 * len(D.tets)))
++
++class RefinedMesh:
++    """[L-prism generalisation] red refinement of the multiplier mesh as a mesh object for SpaceP2 / p1_grads / tet_setup (vertex scale 2^(QV+1))"""
++    def __init__(self, D):
++        nv = len(D.Xi); E = {}
++        for t in D.tets:
++            for i, j in itertools.combinations(sorted(int(v) for v in t), 2): E.setdefault((i, j), None)
++        edges = sorted(E); eid = {e: nv + k for k, e in enumerate(edges)}
++        ea = np.array([e[0] for e in edges]); eb = np.array([e[1] for e in edges])
++        self.Xi = np.concatenate([2 * D.Xi, D.Xi[ea] + D.Xi[eb]]).astype(np.int64); self.QV = D.QV + 1
++        T = []
++        for t in D.tets:
++            v = [int(x) for x in t]
++            def node(bc):
++                nz = [i for i in range(4) if bc[i]]
++                return v[nz[0]] if len(nz) == 1 else eid[tuple(sorted((v[nz[0]], v[nz[1]])))]
++            for k in range(8): T.append([node(CHB[k, q]) for q in range(4)])
++        self.tets = np.array(T, dtype=np.int64)
++        for a_ in ('dom', 'group', 'chi', 'domain', 'hi', 'hi_int', 'nG'): setattr(self, a_, getattr(D, a_))
++        # exact: every child has volume |T|/8 (sum of 6|det| = 8 * parent's at the doubled scale... i.e. |det_child| (scale 2^(QV+1)) = |det_parent| (scale 2^QV))
++        dp = np.array([abs(G.tdet([tuple(int(c) for c in D.Xi[j]) for j in t])) for t in D.tets], dtype=object)
++        dc = np.array([abs(G.tdet([tuple(int(c) for c in self.Xi[j]) for j in t])) for t in self.tets], dtype=object).reshape(-1, 8)
++        require(all(all(x == dp[i] for x in dc[i]) for i in range(len(dp))), 'red children have volume |T|/8')
++
++
+ def build2(D, kappa0, procs):
+     import multiprocessing as mp
+     res = {}
+     KL = L1.KAPPA_LOWER_BY_DOMAIN[D.domain]                 # [box generalisation] domain-dependent refusal threshold
+-    require(kappa0 > KL, 'refused: kappa0 = %s is not above the enclosed lower bound %s of kappa(%s)' % (kappa0, KL, D.domain))
+-    t0 = time.time(); mc, dets = G.mesh_checks(D.Xi, D.tets, D.QV, D.hi_int); res['mesh'] = mc; require(mc['tiling'], 'mesh tiling of the octant')
+-    res['multiplier'] = G.multiplier_checks(D.Xi, D.mi, D.QV, D.tets, D.hi_int)
++    if not PRM.get('PDTEST'):                               # [L-prism generalisation] --pdtest (diagnostic, never certifies) skips only this refusal
++        require(kappa0 > KL, 'refused: kappa0 = %s is not above the enclosed lower bound %s of kappa(%s)' % (kappa0, KL, D.domain))
++    if D.dom is not None:                                   # [L-prism generalisation] non-convex fundamental region, true boundary incl. notch faces, mirrors z = 0 and x = y
++        res['domain'] = dict(name=D.domain, diag=D.dom.diag, group_order=D.nG, classes=D.classes, volume_F=str(D.dom.volume), **getattr(D, 'diag_info', {}))
++        t0 = time.time(); mc, dets = G.mesh_checks_dom(D.Xi, D.tets, D.QV, D.dom); res['mesh'] = mc; require(mc['tiling'], 'mesh tiling of the fundamental region')
++        res['multiplier'] = G.multiplier_checks_dom(D.Xi, D.mi, D.QV, D.dom)
++    else:
++        t0 = time.time(); mc, dets = G.mesh_checks(D.Xi, D.tets, D.QV, D.hi_int); res['mesh'] = mc; require(mc['tiling'], 'mesh tiling of the octant')
++        res['multiplier'] = G.multiplier_checks(D.Xi, D.mi, D.QV, D.tets, D.hi_int)
+     require(res['multiplier']['m_zero_on_faces_x=1'] and res['multiplier']['m_normal_component_zero_on_symmetry_planes'], 'multiplier boundary/equivariance')
+     res['harmonic'] = harmonic_checks(D); require(res['harmonic']['all'], 'harmonic basis')
+     res['balls'] = ball_checks2(D); require(res['balls']['all'], 'ball conditions')
+     res['red_refinement_tiling'] = red_tiling_check(); require(res['red_refinement_tiling'], 'red refinement tiles the parent')
+     log('exact data checks passed (%.0f s)' % (time.time() - t0))
+     t0 = time.time(); Wup, Wf = G.W_exact(D.Xi, D.mi, D.tets, D.QV, D.QM); log('W_T exact -> W_up (%.0f s)' % (time.time() - t0))
++    if D.dom is not None: res['W_by_location'] = w_diagnostics(D, Wf)       # [L-prism generalisation] informational (edges / vertices)
+     t0 = time.time(); _G2.update(D=D, Wup=Wup, k0=kappa0)
+     with mp.get_context('fork').Pool(procs) as pool: R = pool.map(_refine_tet, range(len(D.tets)), chunksize=32)
+-    P = dict(t=np.concatenate([r[0] for r in R]), lev=np.concatenate([r[1] for r in R]), lam=np.concatenate([r[2] for r in R]))
++    P = dict(t=np.concatenate([r[0] for r in R]), lev=np.concatenate([r[1] for r in R]), lam=np.concatenate([r[2] for r in R]), ch=np.concatenate([r[3] for r in R]))
+     order = np.argsort(P['t'], kind='stable'); P = {k: v[order] for k, v in P.items()}
+     P['tptr'] = np.searchsorted(P['t'], np.arange(len(D.tets) + 1))
+     # exact volume identity: sum over the pieces of each tet of 8^-lev = 1
+     vs = np.zeros(len(D.tets)); np.add.at(vs, P['t'], np.ldexp(1.0, -3 * P['lev']))
+     require(bool((vs == 1.0).all()), 'pieces of every tet have total volume |T| (sum 8^-level = 1, exact in binary)')
+     log('pieces: %d (levels %s) (%.0f s)' % (len(P['t']), np.bincount(P['lev']).tolist(), time.time() - t0))
++    if PRM['CREF']: res['corrector_mesh'] = child_coords(D, P)                    # [L-prism generalisation]
+     res['pieces'] = dict(n=int(len(P['t'])), per_level=np.bincount(P['lev']).tolist())
+     # per piece data
+     t0 = time.time()
+@@ -200,6 +282,8 @@
+                                         min_eig_without_rho=float(np.linalg.eigvalsh(Bf[im] + np.diag([P['rho'][pi], 0, 0, 0]))[0]))
+     lw = np.linalg.eigvalsh(np.ldexp(np.array(Wup[:, :, :].astype(np.float64)), -QW))[:, -1]
+     res['weights']['kappa0_minus_max_lam_W'] = float(float(kappa0) - lw.max())
++    if D.dom is not None:                                   # [L-prism generalisation] informational: smallest eigenvalue of B_P by location
++        lamP = lam[P['widx']]; res['weights']['min_eig_by_location'] = {k: (float(lamP[np.isin(P['t'], v)].min()) if np.isin(P['t'], v).any() else None) for k, v in _LOC.items()}
+     if not pd.all(): raise Fail('refused: B_P (hence C\') is not positive definite on every piece at kappa0 = %s (min eigenvalue %.3e)' % (kappa0, lam.min()))
+     # exact inverse: B^-1 = adj(B)/det(B) -> interval enclosures (entries), u = B^-1 e0, b00
+     with mp.get_context('fork').Pool(procs) as pool:
+@@ -252,6 +336,8 @@
+         self.edges = sorted(E); self.eid = {e: nv + k for k, e in enumerate(self.edges)}; self.nn = nv + len(self.edges)
+         one = 1 << D.QV; X = D.Xi
+         ea = np.array([e[0] for e in self.edges]); eb = np.array([e[1] for e in self.edges])
++        self.tie_s = np.zeros(0, np.int64); self.tie_m = np.zeros(0, np.int64); self.tie_g = np.zeros(0, np.int64)
++        if D.dom is not None: self._constraints_dom(D, s, ea, eb); return          # [L-prism generalisation]
+         # node lies on plane x_i = c iff (vertex coordinate == c) or (both edge endpoints have coordinate c)
+         fixed = np.zeros((self.nn, 4), bool)
+         for i in range(3):
+@@ -263,6 +349,44 @@
+             if s[i] == 1: fixed[on0, 3] = True
+         self.fixed = np.concatenate([fixed.ravel(), [not (s == (1, 1, 1))]]); self.ndof = len(self.fixed); self.gdof = self.ndof - 1
+         self.free = np.where(~self.fixed)[0]
++    def _constraints_dom(self, D, s, ea, eb):
++        """[L-prism generalisation] node = vertex or edge midpoint; its boundary pieces are decided exactly from its coordinates (2x scaled integers).
++           true boundary: all 4 components fixed (chi in H^1_0).  mirror z = 0 (class s_3): as on x_i = 0 for the cube.
++           mirror x = y (class e, g = Q, det Q = -1): the extension is continuous iff phi = chi(Q) det(Q) Q phi, s = chi(Q) s on the plane:
++             e = 0: phi_3 = 0, phi_2 = -phi_1, s free;   e = 1: s = 0, phi_2 = phi_1, phi_3 free   (ties slave phi_2 -> master phi_1)."""
++        one = 1 << D.QV; X = D.Xi.astype(object)
++        PI = [G._piece_int(pc, one) for _, pc in D.dom.bpieces]; kinds = [k for k, _ in D.dom.bpieces]
++        PI2 = [([(a, 2 * b) for a, b in eqs], [(a, 2 * b) for a, b in ineqs]) for eqs, ineqs in PI]
++        pts2 = [tuple(2 * int(c) for c in x) for x in D.Xi.tolist()] + [tuple(int(D.Xi[a, i]) + int(D.Xi[b, i]) for i in range(3)) for a, b in zip(ea, eb)]
++        fixed = np.zeros((self.nn, 4), bool); ts = []; tm = []; tg = []; sz = s[2]; e = s[3]
++        self.n_nodes_by_kind = {}
++        for nd, x in enumerate(pts2):
++            ks = {kinds[k] for k, pi in enumerate(PI2) if G._in_int(pi, x)}
++            for kd in ks: self.n_nodes_by_kind[kd] = self.n_nodes_by_kind.get(kd, 0) + 1
++            if 'true' in ks: fixed[nd] = True; continue
++            if 'mirror_z' in ks:
++                for j in range(3):
++                    if (sz + (1 if j == 2 else 0)) % 2 == 0: fixed[nd, j] = True
++                if sz == 1: fixed[nd, 3] = True
++            if 'mirror_diag' in ks:
++                if e == 0: fixed[nd, 2] = True; sg = -1
++                else: fixed[nd, 3] = True; sg = 1
++                if fixed[nd, 0] or fixed[nd, 1]: fixed[nd, 0] = fixed[nd, 1] = True
++                else: ts.append(4 * nd + 1); tm.append(4 * nd); tg.append(sg)
++        usegam = all(D.chi(s, g) == L1.DOM.g_det(g) for g in D.group)
++        self.fixed = np.concatenate([fixed.ravel(), [not usegam]]); self.ndof = len(self.fixed); self.gdof = self.ndof - 1
++        self.tie_s = np.array(ts, np.int64); self.tie_m = np.array(tm, np.int64); self.tie_g = np.array(tg, np.int64)
++        slave = np.zeros(self.ndof, bool); slave[self.tie_s] = True
++        require(not slave[self.tie_m].any() and not self.fixed[self.tie_m].any() and not self.fixed[self.tie_s].any(), 'tie structure')
++        self.free = np.where(~self.fixed & ~slave)[0]
++    def prolong(self):
++        """T (ndof x nfree): full dof vector = T @ free vector (identity on free dofs, ties slave = sign * master, zero on fixed dofs)"""
++        import scipy.sparse as sp
++        pos = -np.ones(self.ndof, np.int64); pos[self.free] = np.arange(len(self.free))
++        r = np.concatenate([self.free, self.tie_s]); c = np.concatenate([np.arange(len(self.free)), pos[self.tie_m]])
++        v = np.concatenate([np.ones(len(self.free)), self.tie_g.astype(np.float64)])
++        require(bool((c >= 0).all()), 'tie masters are free dofs')
++        return sp.csr_matrix((v, (r, c)), shape=(self.ndof, len(self.free)))
+     def tet_dofs(self, D, t):
+         v = [int(x) for x in D.tets[t]]; nodes = v + [self.eid[tuple(sorted((v[i], v[j])))] for i, j in ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3))]
+         return np.array([4 * nd + c for nd in nodes for c in range(4)])
+@@ -292,9 +416,9 @@
+             self.gm[s] = (IA(Lm, np.abs(Lm) * U + C.ETA), IA(Wm, np.abs(Wm) * U + C.ETA), Lm, Wm)
+ 
+ _GV = {}
+-def tet_setup(t):
++def tet_setup(t, D=None):
+     """exact per-tet data: barycentric gradients (IA), |T| (IA), physical vertices (exact floats)"""
+-    D = _GV['D']; g = L1.p1_grads(D, t)
++    D = _GV['D'] if D is None else D; g = L1.p1_grads(D, t)                                # [L-prism generalisation] D may be the refined corrector mesh
+     v = [tuple(int(c) for c in D.Xi[j]) for j in D.tets[t]]; d6 = abs(G.tdet(v))
+     vol = Fr(d6, 6 * (1 << (3 * D.QV))); vf = float(vol); volT = IA(np.array(vf), np.array(abs(vf) * U + 1e-300))
+     Xt = np.ldexp(D.Xi[D.tets[t]].astype(np.float64), -D.QV)
+@@ -350,12 +474,10 @@
+     D = _GV['D']; CD = _GV['CD']; SP = _GV['SP']; RU = _GV['RU']; P = _GV['P']; CHI = _GV['CHI']; N = CD.N
+     aM = Acc(N); aR = Acc(N); aD = Acc(N); delta = 0.0; npts = 0; nrim = 0
+     act_cols = CD.cop_active
++    LAM, LEV = (P['lam_rel'], P['lev_rel']) if PRM['CREF'] else (P['lam'], P['lev'])     # [L-prism generalisation] corrector-tet relative pieces
+     for t in tidx:
+-        a, b = P['tptr'][t], P['tptr'][t + 1]
+-        if a == b: continue
+-        g, volT, Xt = tet_setup(t)
+-        chiT = CHI[SP.tet_dofs(D, t)]; gam = CHI[SP.gdof] if CD.usegam else None
+-        idx = np.arange(a, b)
++      for idx, g, volT, Xt, dofs in tet_groups(t):                                         # [L-prism generalisation] one group per corrector tetrahedron
++        chiT = CHI[dofs]; gam = CHI[SP.gdof] if CD.usegam else None
+         rst = P['rst'][idx]; hasD = (rst[:, act_cols] != 0).any(1); rim = (rst[:, act_cols] == 2).any(1); haspsi = P['cont'][idx].any(1)
+         # branch for rim pieces (exactly the same polynomial branch is used in all three terms) and Young remainder
+         actp_all = rst == 1
+@@ -366,7 +488,7 @@
+             delta += dl; nrim += int(rim.sum()); actp_all[rim] = br
+             # matrix remainder: Delta += b00 n_P ebar_c^2 int_P v_c v_c^T  (v_c = omega_c P_j(x - c), exact rule s = 3)
+             nP = (ebar > 0).sum(1)
+-            lamT, x, w = pieces_points(RU, 3, P['lam'][ri], P['lev'][ri], volT, Xt); nq3 = RU.gm[3][2].shape[0]
++            lamT, x, w = pieces_points(RU, PRM['SDELTA'], LAM[ri], LEV[ri], volT, Xt); nq3 = RU.gm[PRM['SDELTA']][2].shape[0]   # [audit r3 ported] v_c v_c^T has degree 2*PDEG
+             for ci in np.where((ebar > 0).any(0))[0]:
+                 sel_p = np.where(ebar[:, ci] > 0)[0]; pts = (sel_p[:, None] * nq3 + np.arange(nq3)[None]).ravel()
+                 cols, Cm, Rp2, cen = CD.cop_cols[ci]
+@@ -375,7 +497,7 @@
+                 Vfull = IA(np.zeros((len(pts), CD.N)), np.zeros((len(pts), CD.N))); Vfull.m[:, cols] = np.ldexp(Pv.m, CD.k2[cols][None, :]); Vfull.r[:, cols] = np.ldexp(Pv.r, CD.k2[cols][None, :])
+                 coef = np.repeat(b00r[sel_p] * nP[sel_p] * ebar[sel_p, ci] ** 2 * (1 + 1e-12), nq3)
+                 aD.add(Vfull, Vfull, IA(w.m[pts], w.r[pts]) * IA(coef, np.zeros(len(coef))))
+-        dD = 2 * PRM['MU'] + 3; sr = lambda deg: (deg) // 2            # smallest s with 2s+1 >= deg
++        dD = 2 * PRM['MU'] + PRM['PDEG']; sr = lambda deg: (deg) // 2            # smallest s with 2s+1 >= deg   [audit r3 ported] degree of psi^mu P_j is 2 mu + PDEG
+         for gm_, (sDD, sX, sC) in (((hasD & haspsi), (sr(2 * dD + 2), sr(dD + 3), 2)), ((hasD & ~haspsi), (sr(2 * dD), sr(dD + 1), 1)), ((~hasD & haspsi), (0, 0, 2)), ((~hasD & ~haspsi), (0, 0, 1))):
+             allsel = np.where(gm_)[0]
+             if len(allsel) == 0: continue
+@@ -384,7 +506,7 @@
+                 nq = RU.gm[s_][2].shape[0]; csz = max(1, 8000 // nq)
+                 for c0 in range(0, len(allsel), csz):
+                     loc = allsel[c0:c0 + csz]; sel = idx[loc]
+-                    lamT, x, w = pieces_points(RU, s_, P['lam'][sel], P['lev'][sel], volT, Xt); n = len(w.m)
++                    lamT, x, w = pieces_points(RU, s_, LAM[sel], LEV[sel], volT, Xt); n = len(w.m)
+                     wi = P['widx'][sel]; Mm = np.repeat(P['Minv_m'][wi], nq, 0); Mr = np.repeat(P['Minv_r'][wi], nq, 0)
+                     M00 = IA(Mm[:, 0, 0], Mr[:, 0, 0])
+                     trow = np.repeat(rim[loc], nq)
+@@ -439,20 +561,20 @@
+ # ======================================================================================== oracle (float)
+ def oracle_tets(tidx):
+     D = _GV['D']; CD = _GV['CD']; SP = _GV['SP']; RU = _GV['RU']; P = _GV['P']; N = CD.N
+-    rows = []; cols = []; vals = []; Lr = []; Lc = []
++    rows = []; cols = []; vals = []; Lr = []; Lc = []; DD = np.zeros((N, N))     # [L-prism generalisation] DD: float int D^T C'^-1 D (estimate only)
++    LAM, LEV = (P['lam_rel'], P['lev_rel']) if PRM['CREF'] else (P['lam'], P['lev'])     # [L-prism generalisation]
+     for t in tidx:
+-        a, b = P['tptr'][t], P['tptr'][t + 1]
+-        if a == b: continue
+-        g, volT, Xt = tet_setup(t); gf = [gi.m[0] for gi in g]
+-        dofs = SP.tet_dofs(D, t); loc = list(dofs) + ([SP.gdof] if CD.usegam else []); nl = len(loc)
++      for idx, g, volT, Xt, dofs in tet_groups(t):                                         # [L-prism generalisation]
++        gf = [gi.m[0] for gi in g]
++        loc = list(dofs) + ([SP.gdof] if CD.usegam else []); nl = len(loc)
+         A = np.zeros((nl, nl)); Lm = np.zeros((nl, N))
+-        idx = np.arange(a, b); rst = P['rst'][idx]; hasD = (rst[:, CD.cop_active] != 0).any(1)
++        rst = P['rst'][idx]; hasD = (rst[:, CD.cop_active] != 0).any(1)
+         for grp0, s_ in ((hasD, 4 if 4 in RU.gm else 3), (~hasD, 2)):
+           nq = RU.gm[s_][2].shape[0]; csz = max(1, 6000 // nq); allsel = idx[grp0]
+           for c0 in range(0, len(allsel), csz):
+             sel = allsel[c0:c0 + csz]; grp = np.ones(len(sel), bool)
+             if len(sel) == 0: continue
+-            lamT, x, w = pieces_points(RU, s_, P['lam'][sel], P['lev'][sel], volT, Xt); n = len(w.m)
++            lamT, x, w = pieces_points(RU, s_, LAM[sel], LEV[sel], volT, Xt); n = len(w.m)
+             Bq = Dstar_pattern([IA(q) for q in p2_grads_float(lamT.m, gf)]).m          # (n,4,40)
+             if CD.usegam: Bq = np.concatenate([Bq, np.tile(np.eye(4)[:, :1], (n, 1, 1))], 2)
+             wi = P['widx'][sel]; M = np.repeat(P['Minv_m'][wi], nq, 0)
+@@ -467,12 +589,39 @@
+                     cols_, Cm, Rp2, cen = CD.cop_cols[ci]; act[:, ci] = ((x.m - np.array([float(v) for v in cen])) ** 2).sum(1) < Rp2
+                 Dh = eval_D(D, CD, IA(x.m), act).m
+                 Lm += np.einsum('nl,nk->lk', MB[:, 0, :], Dh)
++                DD += Dh.T @ (Dh * (Mw[:, 0, 0] * w.m)[:, None])
+         loc = np.array(loc); r_, c_ = np.meshgrid(loc, loc, indexing='ij')
+         rows.append(r_.ravel()); cols.append(c_.ravel()); vals.append(A.ravel()); Lr.append(loc); Lc.append(Lm)
+-    return rows, cols, vals, Lr, Lc
++    if rows:                                                                               # [L-prism generalisation] sum duplicates inside the chunk
++        import scipy.sparse as sp
++        ndof = SP.ndof; Ac = sp.coo_matrix((np.concatenate(vals), (np.concatenate(rows), np.concatenate(cols))), shape=(ndof, ndof)).tocsr()
++        lr = np.concatenate(Lr); u, inv = np.unique(lr, return_inverse=True); Lu = np.zeros((len(u), N)); np.add.at(Lu, inv, np.concatenate(Lc))
++        return Ac, None, None, [u], [Lu], DD
++    return rows, cols, vals, Lr, Lc, DD
++
++def corr_mesh(D):
++    """[L-prism generalisation] mesh of the corrector space: the multiplier mesh, or its red refinement (CREF)"""
++    if not PRM['CREF']: return D
++    if 'DC' not in _GV: _GV['DC'] = RefinedMesh(D)
++    return _GV['DC']
++
++def tet_groups(t):
++    """[L-prism generalisation] pieces of multiplier tet t grouped by corrector tetrahedron: (piece indices, exact barycentric gradients, |K|, vertices, dofs)"""
++    P = _GV['P']; SP = _GV['SP']; DC = corr_mesh(_GV['D']); a, b = P['tptr'][t], P['tptr'][t + 1]
++    if a == b: return []
++    if not PRM['CREF']:
++        g, volT, Xt = tet_setup(t); return [(np.arange(a, b), g, volT, Xt, SP.tet_dofs(DC, t))]
++    out = []; ct = P['ct'][a:b]
++    for c_ in np.unique(ct):
++        idx = a + np.where(ct == c_)[0]; g, volT, Xt = tet_setup(int(c_), DC); out.append((idx, g, volT, Xt, SP.tet_dofs(DC, int(c_))))
++    return out
+ 
+ def setup_class2(D, P, s, CHI=None):
+-    CD = ClassData(D, s); SP = SpaceP2(D, s); CD.k2 = np.rint(0.5 * np.log2(CD.s2_up)).astype(np.int64)
++    CD = ClassData(D, s); SP = SpaceP2(corr_mesh(D), s); CD.k2 = np.rint(0.5 * np.log2(CD.s2_up)).astype(np.int64)
++    dD = 2 * PRM['MU'] + PRM['PDEG']                                                       # [audit r3 ported] every integrand degree within its rule
++    require(max(int(D.hdeg[j]) for _, j in CD.funcs) <= PRM['PDEG'] and 2 * PRM['SDELTA'] + 1 >= 2 * PRM['PDEG'] and PRM['SDELTA'] in PRM['RULES']
++            and all(sd in PRM['RULES'] and 2 * sd + 1 >= dg for sd, dg in (((2 * dD + 2) // 2, 2 * dD + 2), ((2 * dD) // 2, 2 * dD), ((dD + 3) // 2, dD + 3), ((dD + 1) // 2, dD + 1), (2, 4), (1, 2))),
++            'rules exact for the Taylor degree of every functional')
+     _GV.update(D=D, CD=CD, SP=SP, P=P); _GV.setdefault('RU', Rules2())
+     if CHI is not None: _GV['CHI'] = np.ldexp(CHI, CD.k2[None, :])         # exact column scaling by 2^k2 (verifier only)
+     return CD, SP
+@@ -484,44 +633,63 @@
+ def run_oracle2(D, P, s, procs, fn):
+     import multiprocessing as mp, scipy.sparse as sp
+     from sksparse.cholmod import cho_factor
+-    CD, SP = setup_class2(D, P, s); t0 = time.time(); order = tet_order(D, P)
+-    chunks = [order[i::procs * 8] for i in range(procs * 8)]
++    t0 = time.time(); CD, SP = setup_class2(D, P, s); log('class %s: corrector space %d dofs (%.0f s)' % (s, SP.ndof, time.time() - t0)); t0 = time.time()
++    chunks = np.array_split(np.arange(len(D.tets)), procs * 16)                            # [L-prism generalisation] contiguous chunks (local dof sets)
+     with mp.get_context('fork').Pool(procs) as pool: R = pool.map(oracle_tets, chunks)
+-    rows = np.concatenate([np.concatenate(r[0]) for r in R if r[0]]); cols = np.concatenate([np.concatenate(r[1]) for r in R if r[1]]); vals = np.concatenate([np.concatenate(r[2]) for r in R if r[2]])
+-    A = sp.csc_matrix((vals, (rows, cols)), shape=(SP.ndof, SP.ndof)); L = np.zeros((SP.ndof, CD.N))
++    log('class %s oracle: chunk assembly done (%.0f s)' % (s, time.time() - t0))
++    Cs = [r[0].tocoo() for r in R if not isinstance(r[0], list)]                         # [L-prism generalisation] one COO concatenation (no repeated sparse sums)
++    A = sp.coo_matrix((np.concatenate([q.data for q in Cs]), (np.concatenate([q.row for q in Cs]), np.concatenate([q.col for q in Cs]))), shape=(SP.ndof, SP.ndof)).tocsc()
++    del Cs; L = np.zeros((SP.ndof, CD.N))
+     for r in R:
+         for lr, lc in zip(r[3], r[4]): np.add.at(L, lr, lc)
+-    fr = SP.free; Af = A[fr][:, fr]; Af = (Af + Af.T) / 2; Af = Af + sp.diags(1e-13 * Af.diagonal() + 1e-300)
+-    log('class %s oracle: %d free dofs, nnz %d (%.0f s)' % (s, len(fr), Af.nnz, time.time() - t0)); t1 = time.time()
+-    F = cho_factor(sp.csc_matrix(Af)); Lf = L[fr]; X = np.zeros_like(Lf)
++    fr = SP.free; Tp = SP.prolong()                         # [L-prism generalisation] prolongation (free dofs + ties) instead of plain restriction
++    Af = (Tp.T @ A @ Tp).tocsc(); Af = (Af + Af.T) / 2; Af = Af + sp.diags(1e-13 * Af.diagonal() + 1e-300)
++    log('class %s oracle: %d free dofs (%d tied), nnz %d (%.0f s)' % (s, len(fr), len(SP.tie_s), Af.nnz, time.time() - t0)); t1 = time.time()
++    Lf = np.asarray(Tp.T @ L); X = np.zeros_like(Lf)
++    try:
++        from threadpoolctl import threadpool_limits; tpl = threadpool_limits(min(procs, 48))      # [L-prism generalisation] threaded BLAS for CHOLMOD only (oracle, float)
++    except ImportError: tpl = None
++    Af = sp.csc_matrix(Af)
++    if Af.shape[0] > 600000: Af.indices = Af.indices.astype(np.int64); Af.indptr = Af.indptr.astype(np.int64)    # [L-prism generalisation] 64-bit CHOLMOD
++    F = cho_factor(Af)
+     for j0 in range(0, Lf.shape[1], 64): X[:, j0:j0 + 64] = F.solve(np.ascontiguousarray(Lf[:, j0:j0 + 64]))
++    if tpl is not None: tpl.unregister()
+     log('factor+solve %.0f s, relative residual %.2e' % (time.time() - t1, float(np.linalg.norm(Af @ X - Lf) / max(np.linalg.norm(Lf), 1e-300))))
+-    CHI = np.zeros((SP.ndof, CD.N)); CHI[fr] = X
++    # [L-prism generalisation] FLOAT estimate of lambda_max(G) by the Galerkin identity (oracle quadrature, no rim/Young terms; not part of the proof)
++    DD = sum(r[5] for r in R); Gf = DD - Lf.T @ X; sq = np.sqrt(CD.s2_up); Gf = D.nG * sq[:, None] * ((Gf + Gf.T) / 2) * sq[None, :]
++    lam_est = float(np.linalg.eigvalsh(Gf)[-1]); log('class %s oracle FLOAT estimate lambda_max(G) = %.5f (not a bound)' % (s, lam_est))
++    ORACLE_EST[tuple(s)] = lam_est
++    CHI = np.asarray(Tp @ X)
+     # float estimate of G (Galerkin identity, oracle only): G = DD - X^T A X   (not used by the proof)
+     mx = np.abs(CHI).max(); q = 50 - int(math.ceil(math.log2(mx))) if mx > 0 else 0
+     ci = np.rint(np.ldexp(CHI, q)).astype(np.int64)
+-    np.savez_compressed(fn, chi_int=ci, q=q, cls=np.array(s), ndof=SP.ndof, N=CD.N, data_sha=D.sha)
++    require(bool(np.array_equal(ci[SP.tie_s], SP.tie_g[:, None] * ci[SP.tie_m])), 'rounded corrector keeps the ties')
++    np.savez_compressed(fn, chi_int=ci, q=q, cls=np.array(s), ndof=SP.ndof, N=CD.N, data_sha=D.sha, lam_float_oracle=lam_est)
+     log('class %s oracle done: N %d, ndof %d, scale 2^-%d -> %s' % (s, CD.N, SP.ndof, q, fn))
+ 
++ORACLE_EST = {}
+ def load_corr2(fn, D, SP, CD, s, corrupt=0.0):
+     z = np.load(fn); require(tuple(int(x) for x in z['cls']) == tuple(s) and int(z['ndof']) == SP.ndof and int(z['N']) == CD.N, 'corrector file matches class/space')
+     require(bool((np.abs(z['chi_int']) < 2 ** 53).all()), 'corrector integers exactly representable')
+     CHI = np.ldexp(z['chi_int'].astype(np.float64), -int(z['q']))
+-    require(not np.any(CHI[SP.fixed]), 'corrector vanishes on all fixed dofs (boundary x_i = 1, parity on x_i = 0)')
++    require(not np.any(CHI[SP.fixed]), 'corrector vanishes on all fixed dofs (true boundary, parity on the mirror planes)')
++    require(bool(np.array_equal(CHI[SP.tie_s], SP.tie_g[:, None].astype(np.float64) * CHI[SP.tie_m])), 'corrector satisfies the mirror ties on x = y exactly')   # [L-prism generalisation]
+     if corrupt:
+         rng = np.random.default_rng(7); sc = np.abs(CHI).max()
+-        pert = np.ldexp(np.rint(rng.standard_normal(CHI.shape) * corrupt * 2 ** 20), -20) * 2.0 ** math.floor(math.log2(sc)); pert[SP.fixed] = 0; CHI = CHI + pert
++        pert = np.ldexp(np.rint(rng.standard_normal(CHI.shape) * corrupt * 2 ** 20), -20) * 2.0 ** math.floor(math.log2(sc)); pert[SP.fixed] = 0
++        pert[SP.tie_s] = SP.tie_g[:, None] * pert[SP.tie_m]; CHI = CHI + pert          # [L-prism generalisation] corrupted corrector stays conforming
+     return CHI
+ 
+ def run_verify2(D, P, s, procs, fn, corrupt=0.0):
+     import multiprocessing as mp
+-    CD = ClassData(D, s); SP = SpaceP2(D, s); CHI = load_corr2(fn, D, SP, CD, s, corrupt)
++    CD = ClassData(D, s); SP = SpaceP2(corr_mesh(D), s); CHI = load_corr2(fn, D, SP, CD, s, corrupt)     # [L-prism generalisation]
+     CD, SP = setup_class2(D, P, s, CHI); order = tet_order(D, P); chunks = [order[i::procs * 8] for i in range(procs * 8)]
+     t0 = time.time()
+     with mp.get_context('fork').Pool(procs) as pool: R = pool.map(verify_tets, chunks)
+     aM = Acc(CD.N); aR = Acc(CD.N); aD = Acc(CD.N); delta = 0.0; pts = 0; nr = 0
+     for a, b, dl, np_, nr_, d_ in R: aM.merge(a); aR.merge(b); aD.merge(d_); delta += dl; pts += np_; nr += nr_
+-    Gm = 8 * aM.G; Gr = 8 * aR.G; Gd = 8 * aD.G; em = 8 * aM.bound(); er = 8 * aR.bound(); ed = 8 * aD.bound(); delta = 8 * delta * (1 + 1e-12)
++    nG = D.nG                                               # [L-prism generalisation] |G| copies of the fundamental region (8 for cube/box)
++    Gm = nG * aM.G; Gr = nG * aR.G; Gd = nG * aD.G; em = nG * aM.bound(); er = nG * aR.bound(); ed = nG * aD.bound(); delta = nG * delta * (1 + 1e-12)
+     tg = time.time() - t0
+     log('class %s Gram: %d points, %d rim pieces, eps_main %.2e, eps_rim %.2e, delta %.3e (%.0f s, peak %.1f GB)' % (s, pts, nr, em, er, delta, tg, peak_gb()))
+     t0 = time.time(); fl = final_lambda2(CD, Gm, em, Gr, er, Gd, ed); fl['delta_trace_bound'] = delta; fl.update(N=CD.N, ndof=SP.ndof, points=pts, rim_pieces=nr, gram_time_s=tg, final_time_s=time.time() - t0)
+@@ -581,27 +749,35 @@
+     ap.add_argument('--epsb', type=float, default=PRM['EPSB']); ap.add_argument('--epsc', type=float, default=PRM['EPSC']); ap.add_argument('--maxtets', type=int, default=0)
+     ap.add_argument('--rholm', type=float, default=PRM['RHOLM']); ap.add_argument('--dip', type=float, default=PRM['DIP'])
+     ap.add_argument('--lmaxc', type=int, default=PRM['LMAXC']); ap.add_argument('--mu', type=int, default=PRM['MU'])
+-    a = ap.parse_args(); PRM.update(LR=a.lr, LMAX=max(a.lmax, a.lr, a.lmaxc, 1), LMAXC=a.lmaxc, EPSB=a.epsb, EPSC=a.epsc, RHOLM=a.rholm, DIP=a.dip, MU=a.mu)
+-    L1.PSI_MU[0] = a.mu; dD = 2 * a.mu + 3; PRM['RULES'] = tuple(sorted(set([1, 2, 3, (2 * dD + 2) // 2, (2 * dD) // 2, (dD + 3) // 2, (dD + 1) // 2])))
++    ap.add_argument('--diag', type=int, default=1); ap.add_argument('--pdtest', type=int, default=0); ap.add_argument('--cref', type=int, default=0)        # [L-prism generalisation]
++    a = ap.parse_args(); PRM.update(LR=a.lr, LMAX=max(a.lmax, a.lr, a.lmaxc, 1), LMAXC=a.lmaxc, EPSB=a.epsb, EPSC=a.epsc, RHOLM=a.rholm, DIP=a.dip, MU=a.mu, PDTEST=bool(a.pdtest), CREF=a.cref)
++    L1.DIAG[0] = a.diag
++    if a.pdtest: require(a.cmd == 'build', '--pdtest only with cmd build')
++    L1.PSI_MU[0] = a.mu
+     kappa0 = Fr(a.kappa0); D = Data(a.data)
++    PRM['PDEG'] = max(min(b['p'], int(D.hdeg.max())) for b in D.balls); PRM['SDELTA'] = PRM['PDEG']; dD = 2 * a.mu + PRM['PDEG']   # [audit r3 ported]
++    PRM['RULES'] = tuple(sorted(set([1, 2, 3, PRM['SDELTA'], (2 * dD + 2) // 2, (2 * dD) // 2, (dD + 3) // 2, (dD + 1) // 2])))   # [audit r3 ported]
+     me = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
+-    res = dict(script_sha256=me(__file__), modules_sha256={m.__name__: me(m.__file__) for m in (C, G, L1)}, data=a.data, data_sha256=D.sha,
++    res = dict(script_sha256=me(__file__), modules_sha256={m.__name__: me(m.__file__) for m in (C, G, L1, L1.DOM)}, data=a.data, data_sha256=D.sha,
+                kappa0=str(kappa0), cmd=a.cmd, corrupt=a.corrupt, params={k: str(v) for k, v in PRM.items()}, RPF=str(L1.RPF), psi_mu=L1.PSI_MU[0])
+     try:
+         bres, P, Wup = build2(D, kappa0, a.procs); res['build'] = bres; res['classes'] = {}
+         if a.cmd == 'build': raise Fail('build only (diagnostic run)')
+         _GV['RU'] = Rules2(); res['rules'] = _GV['RU'].ok
+         for cs in a.classes.split(','):
+-            s = tuple(int(x) for x in cs); fn = a.corr.format(cls=cs)
++            s = D.parse_class(cs); fn = a.corr.format(cls=cs)                  # [L-prism generalisation] (s_1, s_2, s_3, e) for the L-prism
+             if a.cmd == 'oracle' or (a.cmd == 'run' and not os.path.exists(fn)): run_oracle2(D, P, s, a.procs, fn)
+             if a.cmd in ('run', 'certify'):
+                 fl, Gm, Gr, Gd = run_verify2(D, P, s, a.procs, fn, a.corrupt)
+                 fl['corrector_sha256'] = me(fn); res['classes'][cs] = fl
++                CDx = ClassData(D, s); fl['n_merged_duplicate_functionals'] = CDx.n_merged; fl['usegam'] = bool(CDx.usegam)
++                try: fl['lam_float_oracle'] = float(np.load(fn)['lam_float_oracle'])
++                except Exception: pass
+                 np.savez_compressed(a.out.replace('.json', '_G%s.npz' % cs), Gm=Gm, Gr=Gr, Gd=Gd)
+                 json.dump(res, open(a.out, 'w'), indent=1)
+         if a.cmd in ('run', 'certify'):
+             ok = all(res['classes'][c]['certified'] for c in a.classes.split(','))
+-            res['CERTIFIED'] = bool(ok and a.classes == L1.CLASSES_BY_DOMAIN[D.domain] and a.corrupt == 0.0 and not a.maxtets)     # [box generalisation] all class representatives of the domain
++            res['CERTIFIED'] = bool(ok and a.classes == D.classes and a.corrupt == 0.0 and not a.maxtets and not a.pdtest)     # [box generalisation] all class representatives of the domain
+             if res['CERTIFIED']: res['beta_lower_rounded_down'], res['beta_lower_exact_fraction'] = beta_round_down(kappa0)
+             log('RESULT: %s kappa(%s) <= %s' % ('CERTIFIED' if res['CERTIFIED'] else 'NOT CERTIFIED', D.domain, kappa0))
+     except Fail as e:
+--- /dev/null	2026-09-13 16:15:04.856464052 +0900
++++ certL/lc_dom.py	2026-11-21 00:45:15.035346639 +0900
+@@ -0,0 +1,111 @@
++"""lc_dom: [L-prism generalisation] exact descriptions of the computational domain for the 3D LBB certifier.
++
++   Domain 'lprism':  Omega = L x (-1/2, 1/2),  L = (-1,1)^2 minus [0,1)^2  (the L-shaped prism ((-1,1)^2 minus [0,1)^2) x (0,1) shifted by -1/2 in z;
++                     kappa is translation invariant).  Re-entrant edge {x = y = 0}, opening 3 pi/2.
++   Symmetry group G (signed permutations, all involutions):
++       diag = 1:  G = {I, Z, Q, QZ},  Z(x,y,z) = (x,y,-z),  Q(x,y,z) = (y,x,z)     fundamental region F = {y >= x} cap L x [0,1/2]  (|G| = 4)
++       diag = 0:  G = {I, Z}                                                       fundamental region F = L x [0,1/2]               (|G| = 2)
++   Class (s_1, s_2, s_3, e):  character chi(g) = (-1)^(e q(g)) prod_{i : S_i = -1} (-1)^(s_i)  for g = (perm, S), q(g) = 1 iff perm swaps x,y;
++       s_1 = s_2 = 0 (no mirror in x or y), e = 0 if diag = 0.  U_g F(x) = (det g h(gx), g^T g(gx)); class = {U_g F = chi(g) F for all g}.
++   Everything here is exact (Fractions / Python integers)."""
++import itertools
++from fractions import Fraction as Fr
++
++# ------------------------------------------------------------------ group elements: (perm, sign), (g x)_i = sign_i * x[perm_i]
++def g_apply(g, x):
++    p, s = g; return tuple(s[i] * x[p[i]] for i in range(3))
++def g_det(g):
++    p, s = g; inv = sum(1 for i in range(3) for j in range(i + 1, 3) if p[i] > p[j]); return (-1) ** inv * s[0] * s[1] * s[2]
++def g_compose(g, h):          # (g o h) x = g(h(x))
++    # (g(hx))_i = sg_i (hx)_{pg_i} = sg_i sh_{pg_i} x_{ph_{pg_i}}
++    pg, sg = g; ph, sh = h; return (tuple(ph[pg[i]] for i in range(3)), tuple(sg[i] * sh[pg[i]] for i in range(3)))
++def g_inv(g):
++    for h in all_signed_perms():
++        if g_compose(g, h) == ((0, 1, 2), (1, 1, 1)): return h
++def all_signed_perms():
++    for p in itertools.permutations(range(3)):
++        for s in itertools.product((1, -1), repeat=3): yield (p, s)
++def g_swaps_xy(g): return g[0] != (0, 1, 2)
++
++def poly_compose(terms, g):
++    """terms: dict monomial exponent tuple -> coefficient; returns the polynomial z -> P(g z) as dict"""
++    p, s = g; out = {}
++    for al, c in terms.items():
++        sgn = 1; be = [0, 0, 0]
++        for i in range(3):
++            sgn *= s[i] ** al[i]; be[p[i]] += al[i]
++        be = tuple(be); out[be] = out.get(be, 0) + sgn * c
++    return {k: v for k, v in out.items() if v != 0}
++
++# ------------------------------------------------------------------ convex pieces: (equalities [(a, b)]: a.x = b, inequalities [(a, b)]: a.x <= b)
++def _in_piece(piece, x):
++    eqs, ineqs = piece
++    return all(sum(a[i] * x[i] for i in range(3)) == b for a, b in eqs) and all(sum(a[i] * x[i] for i in range(3)) <= b for a, b in ineqs)
++
++def _box_ineqs(lo, hi):
++    out = []
++    for i in range(3):
++        e = [0, 0, 0]; e[i] = 1; out.append((tuple(e), hi[i]))
++        e = [0, 0, 0]; e[i] = -1; out.append((tuple(e), -lo[i]))
++    return out
++
++class LPrism:
++    name = 'lprism'
++    def __init__(self, diag=1):
++        self.diag = int(diag); h = Fr(1, 2); o = Fr(0); one = Fr(1)
++        I = ((0, 1, 2), (1, 1, 1)); Z = ((0, 1, 2), (1, 1, -1)); Q = ((1, 0, 2), (1, 1, 1)); QZ = g_compose(Q, Z)
++        self.group = [I, Z, Q, QZ] if self.diag else [I, Z]
++        self.mirror_axes = (2,)
++        X = (1, 0, 0); Y = (0, 1, 0); Zc = (0, 0, 1); mX = (-1, 0, 0); mY = (0, -1, 0); mZ = (0, 0, -1)
++        D = (1, -1, 0); mD = (-1, 1, 0)                           # D.x = x - y
++        zr = [(Zc, h), (mZ, o)]                                   # 0 <= z <= 1/2
++        if self.diag:
++            # F = A u B,  A = [-1,0] x [0,1] x [0,1/2],  B = {-1 <= x <= y <= 0} x [0,1/2]
++            self.cells = [([], _box_ineqs((-one, o, o), (o, one, h))), ([], [(mX, one), (D, o), (Y, o)] + zr)]
++            self.volume = Fr(3, 4)
++            A2 = [(mX, one), (X, o), (mY, o), (Y, one)]; B2 = [(mX, one), (D, o), (Y, o)]
++            self.bpieces = [('true', ([(X, -one)], [(mY, one), (Y, one)] + zr)),          # x = -1, -1 <= y <= 1
++                            ('true', ([(Y, one)], [(mX, one), (X, o)] + zr)),             # y = 1, -1 <= x <= 0
++                            ('true', ([(X, o)], [(mY, o), (Y, one)] + zr)),               # notch face x = 0, 0 <= y <= 1
++                            ('true', ([(Zc, h)], A2)), ('true', ([(Zc, h)], B2)),         # top face z = 1/2
++                            ('mirror_z', ([(Zc, o)], A2)), ('mirror_z', ([(Zc, o)], B2)), # mirror z = 0
++                            ('mirror_diag', ([(D, o)], [(mX, one), (X, o)] + zr))]         # mirror x = y, -1 <= x <= 0
++        else:
++            sq = [((-one, -one), (o, o)), ((o, -one), (one, o)), ((-one, o), (o, one))]
++            self.cells = [([], _box_ineqs((a[0], a[1], o), (b[0], b[1], h))) for a, b in sq]
++            self.volume = Fr(3, 2)
++            S2 = [[(mX, -a[0]), (X, b[0]), (mY, -a[1]), (Y, b[1])] for a, b in sq]
++            self.bpieces = [('true', ([(X, -one)], [(mY, one), (Y, one)] + zr)), ('true', ([(X, one)], [(mY, one), (Y, o)] + zr)),
++                            ('true', ([(Y, -one)], [(mX, one), (X, one)] + zr)), ('true', ([(Y, one)], [(mX, one), (X, o)] + zr)),
++                            ('true', ([(X, o)], [(mY, o), (Y, one)] + zr)), ('true', ([(Y, o)], [(mX, o), (X, one)] + zr))] + \
++                           [('true', ([(Zc, h)], s)) for s in S2] + [('mirror_z', ([(Zc, o)], s)) for s in S2]
++        self.classes = ['0000', '0001', '0010', '0011'] if self.diag else ['000', '001']
++
++    # ---- class characters
++    def parse_class(self, cs):
++        t = tuple(int(c) for c in cs)
++        if len(t) == 3: t = t + (0,)
++        if not (len(t) == 4 and t[0] == 0 and t[1] == 0 and (self.diag or t[3] == 0)): raise ValueError('class %s not valid for lprism (diag=%d)' % (cs, self.diag))
++        return t
++    def chi(self, cls, g):
++        p, s = g; v = 1
++        for i in self.mirror_axes:
++            if s[i] < 0 and cls[i] == 1: v = -v
++        if g_swaps_xy(g) and cls[3] == 1: v = -v
++        return v
++
++    # ---- exact tests
++    def in_closed_F(self, x):
++        return any(_in_piece(c, x) for c in self.cells)
++    def dist_ok(self, a, R):
++        """exact: the open ball B(a, R) is contained in Omega = L x (-1/2,1/2)  <=>  R <= dist(a, complement of Omega)
++           = min(1-x, 1+x, 1-y, 1+y, 1/2-z, 1/2+z, dist_2D((x,y), [0,1]^2)) for a in closure(Omega)"""
++        x, y, z = a; h = Fr(1, 2)
++        lin = min(1 - x, 1 + x, 1 - y, 1 + y, h - z, h + z)
++        d2n = max(Fr(0), -x) ** 2 + max(Fr(0), -y) ** 2 + max(Fr(0), x - 1) ** 2 + max(Fr(0), y - 1) ** 2
++        return R > 0 and R <= lin and R * R <= d2n
++    def pieces_of_point(self, x):
++        """indices of the boundary pieces containing the point x (Fractions)"""
++        return [k for k, (_, pc) in enumerate(self.bpieces) if _in_piece(pc, x)]
++
++DOMAINS = {'lprism': LPrism}
+--- /dev/null	2026-09-13 16:15:04.856464052 +0900
++++ certL/lc_mc.py	2026-11-21 00:56:16.890625293 +0900
+@@ -0,0 +1,76 @@
++"""lc_mc.py -- [L-prism generalisation] FLOAT plausibility check (not part of the proof): Monte Carlo estimate of the true Gram matrix
++   G_ab = sqrt(w_a w_b) |G| int_F k_a^T C'(x)^-1 k_b,   C'(x) = kappa0 I - W_T + (Phi(x) - rho_up(x)) e0 e0^T  (true pointwise weight),
++   k = Pi D - D* chi - gamma e0 with the corrector of a certifier run.  Stratified: n points per tetrahedron, uniform (Dirichlet(1,1,1,1)).
++   Independent of the certifier's pieces, chord bounds, rims and interval arithmetic; it shares only Data, ClassData (class projection) and the
++   P2 corrector space.  lambda_MC should lie below the certified lambda_up (G_true <= G_up)."""
++import sys, os, time, json, math, argparse
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
++import numpy as np
++from fractions import Fraction as Fr
++import lc_cert as L1, lc_cert2 as L2, lc_geom as G
++
++def phi_rho_float(D, x):
++    Phi = np.zeros(len(x)); rho = np.zeros(len(x))
++    for cp in D.copies:
++        b = D.balls[cp['k']]; c = np.array([float(v) for v in cp['c']]); d2 = ((x - c) ** 2).sum(1)
++        Phi += float(b['beta']) * np.maximum(1 - d2 / float(b['r']) ** 2, 0.0)
++        rho += np.where(d2 < float(b['R']) ** 2, float(b['beta'] * L1.rem_const(b)), 0.0)
++    return Phi, rho
++
++def dh_float(D, CD, x, mu):
++    out = np.zeros((len(x), CD.N))
++    for ci in CD.cop_active:
++        cols, Cm, Rp2, cen = CD.cop_cols[ci]; z = x - np.array([float(v) for v in cen]); r2 = (z ** 2).sum(1); ins = r2 < Rp2
++        if not ins.any(): continue
++        zi = z[ins]; mon = np.stack([zi[:, 0] ** a[0] * zi[:, 1] ** a[1] * zi[:, 2] ** a[2] for a in D.hmono], 1)
++        out[np.ix_(np.where(ins)[0], cols)] += (mon @ Cm) * ((1 - r2[ins] / Rp2) ** mu)[:, None]
++    return out
++
++_W = {}
++def work(tidx):
++    D, CD, SP, CHI, Wf, k0, npt, seed, mu, DC, cref = (_W[k] for k in ('D', 'CD', 'SP', 'CHI', 'Wf', 'k0', 'npt', 'seed', 'mu', 'DC', 'cref'))
++    N = CD.N; Gacc = np.zeros((N, N)); rng = np.random.default_rng(seed + int(tidx[0])); nneg = 0
++    gam = CHI[SP.gdof] if CD.usegam else None
++    for t in tidx:
++        g, volT, Xt = L2.tet_setup(t, DC); gf = [gi.m[0] for gi in g]; vol = float(volT.m); tw = t // 8 if cref else t
++        lam = rng.dirichlet(np.ones(4), npt); x = lam @ Xt
++        Bq = L1.Dstar_pattern([L1.IA(q) for q in L2.p2_grads_float(lam, gf)]).m           # (n,4,40)
++        c = np.einsum('nij,jk->nik', Bq, CHI[SP.tet_dofs(DC, t)])
++        if gam is not None: c[:, 0, :] += gam[None]
++        K = -c; K[:, 0, :] += dh_float(D, CD, x, mu)
++        Phi, rho = phi_rho_float(D, x)
++        Cm = np.repeat((k0 * np.eye(4) - Wf[tw])[None], npt, 0); Cm[:, 0, 0] += Phi - rho
++        ev = np.linalg.eigvalsh(Cm)[:, 0]; nneg += int((ev <= 0).sum())
++        Y = np.linalg.solve(Cm, K)                                                          # C'^-1 k
++        w = vol / npt
++        Gacc += w * np.einsum('nik,nil->kl', K, Y)
++    return Gacc, nneg
++
++def main():
++    ap = argparse.ArgumentParser(); ap.add_argument('--data', required=True); ap.add_argument('--corr', required=True); ap.add_argument('--cls', required=True)
++    ap.add_argument('--kappa0', required=True); ap.add_argument('--diag', type=int, default=1); ap.add_argument('--npt', type=int, default=64)
++    ap.add_argument('--procs', type=int, default=8); ap.add_argument('--mu', type=int, default=2); ap.add_argument('--seed', type=int, default=11)
++    ap.add_argument('--out', default='mc.json'); ap.add_argument('--cref', type=int, default=0)
++    a = ap.parse_args(); t0 = time.time(); L1.DIAG[0] = a.diag; L1.PSI_MU[0] = a.mu
++    D = L1.Data(a.data); s = D.parse_class(a.cls); CD = L1.ClassData(D, s); DC = L2.RefinedMesh(D) if a.cref else D; SP = L2.SpaceP2(DC, s)
++    z = np.load(a.corr); CHI = np.ldexp(z['chi_int'].astype(np.float64), -int(z['q']))
++    assert tuple(int(v) for v in z['cls']) == tuple(s) and CHI.shape == (SP.ndof, CD.N)
++    _, Wf = G.W_exact(D.Xi, D.mi, D.tets, D.QV, D.QM)
++    L2._GV.update(D=D)
++    _W.update(D=D, CD=CD, SP=SP, CHI=CHI, Wf=Wf, k0=float(Fr(a.kappa0)), npt=a.npt, seed=a.seed, mu=a.mu, DC=DC, cref=a.cref)
++    import multiprocessing as mp
++    chunks = np.array_split(np.arange(len(DC.tets)), a.procs * 8)
++    with mp.get_context('fork').Pool(a.procs) as pool: R = pool.map(work, chunks)
++    Gm = sum(r[0] for r in R); nneg = sum(r[1] for r in R)
++    sq = np.sqrt(CD.s2_up); Gs = D.nG * sq[:, None] * ((Gm + Gm.T) / 2) * sq[None, :]
++    ev, V = np.linalg.eigh(Gs); lam = float(ev[-1])
++    # standard error of the Rayleigh quotient of the top eigenvector across independent halves (split by chunk parity)
++    G1 = sum(r[0] for i, r in enumerate(R) if i % 2 == 0); G2 = Gm - G1; v = V[:, -1]
++    q1 = float(2 * D.nG * (sq * v) @ G1 @ (sq * v)); q2 = float(2 * D.nG * (sq * v) @ G2 @ (sq * v))
++    res = dict(kind='FLOAT Monte Carlo estimate (not a bound)', cls=a.cls, kappa0=a.kappa0, diag=a.diag, N=CD.N, points=int(a.npt * len(DC.tets)), cref=a.cref,
++               lambda_mc=lam, half_sample_quotients=[q1, q2], nonpositive_weight_points=nneg, corrector=a.corr,
++               corrector_sha256=__import__('hashlib').sha256(open(a.corr, 'rb').read()).hexdigest(), wall_s=time.time() - t0)
++    print(json.dumps(res)); json.dump(res, open(a.out, 'w'), indent=1)
++
++if __name__ == '__main__':
++    main()

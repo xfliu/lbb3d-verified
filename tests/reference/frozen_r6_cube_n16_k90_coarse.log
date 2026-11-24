@@ -1,0 +1,6 @@
+[     1.6s] exact data checks passed (2 s)
+[     5.3s] W_T exact -> W_up (4 s)
+[   273.8s] pieces: 73218 (levels [67986, 5232]) (269 s)
+[   494.0s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 9/10 (min eigenvalue -1.356e+00)
+[   494.0s] wrote frozen_r6_cube_n16_k90_coarse.json
+WALL 494.16 RSS 272732

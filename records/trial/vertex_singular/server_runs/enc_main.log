@@ -1,0 +1,13 @@
+[S1 eps=1/1000000000] J=3 float Ritz 0.760730221863; float quotient of the rational pair 0.760730221863
+  12 panels, N=24, prec=160 bits, 6912 nodes
+[S1 eps=1/1000000000] ENCLOSED quotient [0.76073022186263649751153 +/- 4.59e-24]  => kappa >= 0.760730221862, beta <= 0.345882767812  (panels 12, max quad. error bound 7.2e-25, 1s)
+[S2 eps=1/1000000000] J=9 float Ritz 0.766683922458; float quotient of the rational pair 0.766683922458
+  12 panels, N=24, prec=160 bits, 6912 nodes
+[S2 eps=1/1000000000] ENCLOSED quotient [0.7666839224591999352153 +/- 5.51e-23]  => kappa >= 0.766683922459, beta <= 0.341552395352  (panels 12, max quad. error bound 7.2e-25, 2s)
+[S3 eps=1/1000000000] J=26 float Ritz 0.767201440201; float quotient of the rational pair 0.767201440201
+  183 panels, N=24, prec=160 bits, 105408 nodes
+[S3 eps=1/1000000000] ENCLOSED quotient [0.7672014401888829430617190 +/- 4.66e-26]  => kappa >= 0.767201440188, beta <= 0.341173386867  (panels 183, max quad. error bound 4.5e-28, 13s)
+[S4 eps=1/1000000000] J=39 float Ritz 0.767204354733; float quotient of the rational pair 0.767204354733
+  264 panels, N=24, prec=160 bits, 152064 nodes
+[S4 eps=1/1000000000] ENCLOSED quotient [0.7672043547250354529936491 +/- 1.55e-26]  => kappa >= 0.767204354725, beta <= 0.341171251189  (panels 264, max quad. error bound 6.3e-27, 26s)
+DONE_MARKER

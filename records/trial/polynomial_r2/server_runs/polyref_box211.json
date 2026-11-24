@@ -1,0 +1,229 @@
+{
+ "kind": "poly_ritz",
+ "domain": "box211",
+ "rows": [
+  {
+   "domain": "box211",
+   "d": 30,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 240,
+   "ritz_float": 0.8568692252050075,
+   "second_float": 0.7084397554634545,
+   "condM": 1.0,
+   "sv_gap": [
+    1.5639947757012103,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856869225205",
+    "beta_upper_exact": "0.267517078703",
+    "quotient_float_of_exact": 0.8568692252050009,
+    "quotient_minus_ritz": -6.661338147750939e-15,
+    "n_trace_coeffs": 240,
+    "dyadic_exponent": 72,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     2.7928081821718226e-13,
+     3.99871874977308e-27,
+     3.6230316120218235e-41,
+     3.98075439321192e-55
+    ],
+    "quotient_num_den_digits": [
+     102,
+     102
+    ]
+   }
+  },
+  {
+   "domain": "box211",
+   "d": 32,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 272,
+   "ritz_float": 0.8568790087370164,
+   "second_float": 0.7113274022307962,
+   "condM": 1.0,
+   "sv_gap": [
+    1.23055837515206,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856879008737",
+    "beta_upper_exact": "0.267507935643",
+    "quotient_float_of_exact": 0.8568790087370135,
+    "quotient_minus_ritz": -2.886579864025407e-15,
+    "n_trace_coeffs": 272,
+    "dyadic_exponent": 70,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     2.7779680685629124e-13,
+     3.965665154345349e-27,
+     4.843045477094189e-41,
+     9.451561409102572e-55
+    ],
+    "quotient_num_den_digits": [
+     105,
+     105
+    ]
+   }
+  },
+  {
+   "domain": "box211",
+   "d": 34,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 306,
+   "ritz_float": 0.8568839674270281,
+   "second_float": 0.7136779616041058,
+   "condM": 1.0,
+   "sv_gap": [
+    0.9628445564155766,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856883967427",
+    "beta_upper_exact": "0.267503301450",
+    "quotient_float_of_exact": 0.8568839674270201,
+    "quotient_minus_ritz": -7.993605777301127e-15,
+    "n_trace_coeffs": 306,
+    "dyadic_exponent": 69,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     3.6817690654673336e-13,
+     9.5544711976504e-27,
+     8.452893386096529e-41,
+     1.0071640730884206e-54
+    ],
+    "quotient_num_den_digits": [
+     110,
+     110
+    ]
+   }
+  },
+  {
+   "domain": "box211",
+   "d": 36,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 342,
+   "ritz_float": 0.8568919197557074,
+   "second_float": 0.7158158553451657,
+   "condM": 1.0,
+   "sv_gap": [
+    0.750137007452178,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856891919755",
+    "beta_upper_exact": "0.267495869356",
+    "quotient_float_of_exact": 0.8568919197557154,
+    "quotient_minus_ritz": 7.993605777301127e-15,
+    "n_trace_coeffs": 342,
+    "dyadic_exponent": 65,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     3.118343314513061e-13,
+     1.1419249744102632e-26,
+     2.3235057050916016e-40,
+     4.157994336305641e-54
+    ],
+    "quotient_num_den_digits": [
+     110,
+     110
+    ]
+   }
+  },
+  {
+   "domain": "box211",
+   "d": 38,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 380,
+   "ritz_float": 0.8568960315379741,
+   "second_float": 0.7178340803170443,
+   "condM": 1.0,
+   "sv_gap": [
+    0.5819386535767986,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856896031537",
+    "beta_upper_exact": "0.267492026483",
+    "quotient_float_of_exact": 0.8568960315379557,
+    "quotient_minus_ritz": -1.84297022087776e-14,
+    "n_trace_coeffs": 380,
+    "dyadic_exponent": 64,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     4.3991334047300627e-13,
+     2.693040352712049e-26,
+     1.1870267443031086e-39,
+     2.645404679642467e-53
+    ],
+    "quotient_num_den_digits": [
+     115,
+     115
+    ]
+   }
+  },
+  {
+   "domain": "box211",
+   "d": 40,
+   "sym": [
+    0,
+    1,
+    1
+   ],
+   "dim": 420,
+   "ritz_float": 0.8568994685883115,
+   "second_float": 0.7194600813510795,
+   "condM": 1.0,
+   "sv_gap": [
+    0.4499019145609534,
+    0.0
+   ],
+   "exact": {
+    "admissible_exact": true,
+    "kappa_lower_exact": "0.856899468588",
+    "beta_upper_exact": "0.267488814170",
+    "quotient_float_of_exact": 0.8568994685883032,
+    "quotient_minus_ritz": -8.215650382226158e-15,
+    "n_trace_coeffs": 420,
+    "dyadic_exponent": 60,
+    "mean_h": 0.0,
+    "refinement_residuals": [
+     4.0232081861808884e-13,
+     1.4185080332576887e-26,
+     2.3262716286480643e-40,
+     4.7647438359092976e-54
+    ],
+    "quotient_num_den_digits": [
+     116,
+     116
+    ]
+   }
+  }
+ ],
+ "seconds": 128.40670680999756
+}

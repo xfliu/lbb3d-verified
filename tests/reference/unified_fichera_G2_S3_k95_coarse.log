@@ -1,0 +1,6 @@
+[    12.1s] exact data checks passed (3 s)
+[    19.7s] W_T exact -> W_up (8 s)
+[   312.8s] pieces: 81648 (levels [73520, 8128]) (293 s)
+[   519.9s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 19/20 (min eigenvalue -2.632e-01)
+[   520.0s] wrote unified_fichera_G2_S3_k95_coarse.json
+WALL 520.14 RSS 307256

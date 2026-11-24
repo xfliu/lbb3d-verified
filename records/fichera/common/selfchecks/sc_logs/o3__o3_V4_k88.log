@@ -1,0 +1,34 @@
+[     3.5s] exact data checks passed (1 s)
+[     6.1s] W_T exact -> W_up (3 s)
+[    73.2s] pieces: 2121441 (levels [22578, 57738, 1744368, 292893, 3864]) (67 s)
+[   140.4s] weights: {"n_weights": 864060, "all_pd": true, "min_eig_float": 0.001156481024294323, "kappa0_dyadic_num_2pow50": "990791918021509", "min_eig_at": {"tet": 32281, "level": 2, "centroid": [-0.2734, -0.2578, -0.2656], "phi_min": 1.2560778822594614, "rho_up": 0.046201634802652956, "min_eig_without_rho": 0.04702570113155374}, "kappa0_minus_max_lam_W": -2.4305846658928503, "min_eig_by_location": {"reentrant_edges": 0.03005893046538307, "fichera_vertex": 0.032385093197799524, "convex_edges": 0.030058847953029395, "convex_vertices": 0.03005885738774449, "elsewhere": 0.001156481024294323}, "max_b00": 858.6289663751833, "mean_lamc_where_psi": 0.8123182772458001} (67 s)
+[   236.0s] class (1, 0, 0, 0): corrector space 331413 dofs (48 s)
+[   654.8s] class (1, 0, 0, 0) oracle: chunk assembly done (419 s)
+[   678.5s] class (1, 0, 0, 0) oracle: 288846 free dofs (2241 tied), nnz 30660248 (442 s)
+[   732.4s] factor+solve 47 s, relative residual 2.03e-14
+[   735.6s] class (1, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.89192 (not a bound)
+[   833.8s] class (1, 0, 0, 0) oracle done: N 520, ndof 331413, scale 2^-54 -> corr_V4_Q0_k88.npz
+[   834.6s] wrote o3_V4_k88.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py oracle --data ../d1/V4.npz --kappa0 88/100 --procs 16 --cref 0 --classes Q0 --lr 2 --lmaxc 3 --lmax 4 --epsc 0.15 --mu 2 --corr corr_V4_{cls}_k88.npz --out o3_V4_k88.json"
+	User time (seconds): 8334.14
+	System time (seconds): 478.88
+	Percent of CPU this job got: 1055%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:54.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 18342812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 66259886
+	Voluntary context switches: 210124
+	Involuntary context switches: 11749
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1730768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

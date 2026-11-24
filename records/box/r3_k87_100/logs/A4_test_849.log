@@ -1,0 +1,29 @@
+[TEST HARNESS] box refusal threshold replaced by 0 (code /home/xfliu/App/lbbaudit/code)
+[     1.6s] exact data checks passed (2 s)
+[     5.6s] W_T exact -> W_up (4 s)
+[   133.8s] pieces: 20109186 (levels [28960, 86872, 1391804, 11874110, 6727440]) (128 s)
+[   240.3s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 849/1000 (min eigenvalue -1.828e-02)
+[   240.5s] wrote A4_test_849.json
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/host/wrap_kl.py build --data box_B20.npz --kappa0 849/1000 --procs 32 --lr 2 --epsc 0.15 --mu 2 --out A4_test_849.json"
+	User time (seconds): 6072.17
+	System time (seconds): 72.03
+	Percent of CPU this job got: 2549%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:01.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15423964
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 9047113
+	Voluntary context switches: 233067
+	Involuntary context switches: 9250
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

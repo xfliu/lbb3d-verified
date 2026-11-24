@@ -1,0 +1,14 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    43.9s] pieces: 3464214 (levels [56916, 15102, 512214, 661086, 2218896]) (39 s)
+[    95.0s] weights: {"n_weights": 483246, "all_pd": true, "min_eig_float": 0.000488360082088829, "kappa0_dyadic_num_2pow50": "865254078408556", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.000488360082088829}, "kappa0_minus_max_lam_W": -3.8960557678476486, "max_b00": 2021.2083382675041, "mean_lamc_where_psi": 0.9125680006951441} (51 s)
+[   375.7s] class (0, 0, 0) oracle: 356296 free dofs, nnz 37728578 (189 s)
+[   401.8s] factor+solve 24 s, relative residual 6.61e-15
+[   428.6s] class (0, 0, 0) oracle done: N 117, ndof 392985, scale 2^-56 -> corr7685_000.npz
+[  1737.3s] class (0, 0, 0) Gram: 1369491246 points, 1499172 rim pieces, eps_main 6.97e-08, eps_rim 9.21e-08, delta 6.604e-02 (1259 s, peak 24.6 GB)
+[  1737.4s] class (0, 0, 0) final: {"lambda_up": 0.5490898690973546, "lambda_float": 0.5490692973186807, "lam_matrix_up": 0.5490692973186849, "shift": 2.0571778669645246e-05, "t": 0.039810717055349734, "eps_main": 6.968251735668603e-08, "eps_rim": 9.210021948341013e-08, "eps_delta": 2.314866247143102e-12, "lam_main": 0.19191322794262478, "lam_rim": 0.33358142607429964, "lam_delta": 0.0027461791057693087, "lam_main_plus_rim": 0.5240664566950248, "certified": true, "delta_trace_bound": 0.0660448905520253, "N": 117, "ndof": 392985, "points": 1369491246, "rim_pieces": 1499172, "gram_time_s": 1258.5052499771118, "final_time_s": 0.13530635833740234}
+[  2001.1s] class (1, 0, 0) oracle: 356295 free dofs, nnz 37728041 (217 s)
+[  2029.1s] factor+solve 26 s, relative residual 7.81e-15
+[  2058.3s] class (1, 0, 0) oracle done: N 125, ndof 392985, scale 2^-55 -> corr7685_100.npz
+[  3575.1s] class (1, 0, 0) Gram: 1369491246 points, 1499172 rim pieces, eps_main 7.74e-08, eps_rim 1.05e-07, delta 6.984e-02 (1466 s, peak 30.4 GB)
+[  3575.3s] class (1, 0, 0) final: {"lambda_up": 0.6862480890230668, "lambda_float": 0.6862235018085585, "lam_matrix_up": 0.6862235018085636, "shift": 2.458721450318916e-05, "t": 0.02818382931264455, "eps_main": 7.74338605735912e-08, "eps_rim": 1.052998248986765e-07, "eps_delta": 2.3553523497665983e-12, "lam_main": 0.19856148192593498, "lam_rim": 0.4653469105766037, "lam_delta": 0.0027461791057693087, "lam_main_plus_rim": 0.6608221780043246, "certified": true, "delta_trace_bound": 0.06984470963202423, "N": 125, "ndof": 392985, "points": 1369491246, "rim_pieces": 1499172, "gram_time_s": 1465.8332495689392, "final_time_s": 0.17154788970947266}

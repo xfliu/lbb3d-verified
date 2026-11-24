@@ -1,0 +1,29 @@
+[     2.2s] exact data checks passed (2 s)
+[     5.2s] W_T exact -> W_up (3 s)
+[   204.9s] pieces: 5764576 (levels [0, 358516, 510563, 4810323, 85158, 16]) (200 s)
+[   405.3s] weights: {"n_weights": 1436188, "all_pd": true, "min_eig_float": 0.0016983165746589164, "kappa0_dyadic_num_2pow50": "1031324314667843", "min_eig_at": {"tet": 41368, "level": 4, "centroid": [-0.3145, -0.2529, 0.0615], "phi_min": 1.7760329554686296, "rho_up": 0.01635635008788786, "min_eig_without_rho": 0.01789179695655783}, "kappa0_minus_max_lam_W": -2.1297501404369683, "min_eig_by_location": {"reentrant_edge": 0.021105001670353993, "reentrant_end_vertex": 0.021112158378078616, "convex_edges": 0.021104704447140077, "convex_vertices": 0.021104805215198478, "elsewhere": 0.0016983165746589164}, "max_b00": 583.013328617152, "mean_lamc_where_psi": 0.8888274020864636} (193 s)
+[   405.8s] build only (diagnostic run)
+[   405.8s] wrote pd_229_250.json
+	Command being timed: "/home/xfliu/App/lbbLcert/env/bin/python /home/xfliu/App/lbbLcert/work/v5/certL/lc_cert2.py build --pdtest 1 --data ../lprism_L7.npz --kappa0 229/250 --procs 8 --diag 1 --cref 1 --lr 3 --lmaxc 4 --lmax 5 --epsc 0.03 --mu 2 --out pd_229_250.json"
+	User time (seconds): 2960.48
+	System time (seconds): 29.79
+	Percent of CPU this job got: 736%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:46.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6807560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3942723
+	Voluntary context switches: 88884
+	Involuntary context switches: 3699
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

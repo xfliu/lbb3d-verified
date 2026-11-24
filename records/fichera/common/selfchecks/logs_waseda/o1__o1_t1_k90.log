@@ -1,0 +1,15 @@
+[     2.3s] exact data checks passed (1 s)
+[     3.2s] W_T exact -> W_up (1 s)
+[    85.6s] pieces: 769531 (levels [6278, 16439, 688750, 58064]) (82 s)
+[   137.6s] weights: {"n_weights": 307074, "all_pd": true, "min_eig_float": 0.027704695975058587, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 12413, "level": 2, "centroid": [-0.6172, 0.2109, 0.7344], "phi_min": 0.65306707065836, "rho_up": 0.01800606949009874, "min_eig_without_rho": 0.04551137111236601}, "kappa0_minus_max_lam_W": -1.7638493235163182, "min_eig_by_location": {"reentrant_edges": 0.050098963650172836, "fichera_vertex": 0.05557411145768765, "convex_edges": 0.05009875993384429, "convex_vertices": null, "elsewhere": 0.027704695975058587}, "max_b00": 35.704370408812274, "mean_lamc_where_psi": 0.8294869738859825} (52 s)
+[   231.2s] class (3, 0, 0, 1): corrector space 113797 dofs (47 s)
+[   421.9s] class (3, 0, 0, 1) oracle: chunk assembly done (191 s)
+[   434.6s] class (3, 0, 0, 1) oracle: 96292 free dofs (2268 tied), nnz 10091988 (203 s)
+[   453.4s] factor+solve 16 s, relative residual 2.16e-14
+[   455.8s] class (3, 0, 0, 1) oracle FLOAT estimate lambda_max(G) = 0.46899 (not a bound)
+[   500.5s] class (3, 0, 0, 1) oracle done: N 734, ndof 113797, scale 2^-52 -> corr_t1_S1_k90.npz
+[   503.7s] exact data checks passed (1 s)
+[   506.4s] W_T exact -> W_up (3 s)
+[   759.8s] pieces: 2308593 (levels [18834, 49317, 2066250, 174192]) (253 s)
+[   921.4s] weights: {"n_weights": 921216, "all_pd": true, "min_eig_float": 0.027704695975058587, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 27265, "level": 2, "centroid": [-0.6172, 0.2109, 0.7344], "phi_min": 0.65306707065836, "rho_up": 0.01800606949009874, "min_eig_without_rho": 0.04551137111236601}, "kappa0_minus_max_lam_W": -1.7638493235163182, "min_eig_by_location": {"reentrant_edges": 0.050098963650172836, "fichera_vertex": 0.055574111457687564, "convex_edges": 0.05009875878649869, "convex_vertices": 0.05009877663369622, "elsewhere": 0.027704695975058587}, "max_b00": 35.704370408812274, "mean_lamc_where_psi": 0.8294869738859825} (162 s)
+[  1011.5s] class (1, 0, 0, 0): corrector space 331413 dofs (45 s)

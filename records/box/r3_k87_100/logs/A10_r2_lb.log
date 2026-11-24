@@ -1,0 +1,25 @@
+[     0.0s] CHECK FAILED: refused: kappa0 = 428460528403/500000000000 is not above the enclosed lower bound 428460528403/500000000000 of kappa(box)
+[     0.0s] wrote A10_r2_lb.json
+	Command being timed: "/home/xfliu/App/lbbaudit/env/bin/python /home/xfliu/App/lbbaudit/code_r2/lc_cert2.py certify --data box_B20.npz --kappa0 856921056806/1000000000000 --procs 4 --lr 2 --epsc 0.15 --mu 2 --classes 011 --corr corr_B20_{cls}.npz --out A10_r2_lb.json"
+	User time (seconds): 0.16
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 59440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10658
+	Voluntary context switches: 1
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

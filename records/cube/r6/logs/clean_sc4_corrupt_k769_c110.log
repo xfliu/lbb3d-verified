@@ -1,0 +1,31 @@
+[     1.9s] exact data checks passed (2 s)
+[     5.1s] W_T exact -> W_up (3 s)
+[    95.1s] pieces: 3373788 (levels [56928, 15132, 513576, 652536, 2135616]) (90 s)
+[   201.3s] weights: {"n_weights": 482442, "all_pd": true, "min_eig_float": 0.0009883600820885519, "kappa0_dyadic_num_2pow50": "865817028361977", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.0009883600820885519}, "kappa0_minus_max_lam_W": -3.8955557678476485, "max_b00": 1004.4801261592385, "mean_lamc_where_psi": 0.9108957985541974} (106 s)
+[  4510.6s] class (1, 1, 0) Gram: 1345046784 points, 1480308 rim pieces, eps_main 2.11e-02, eps_rim 2.50e-04, delta 7.258e-02 (4209 s, peak 6.9 GB)
+[  4510.8s] class (1, 1, 0) final: {"lambda_up": 90488643.1455412, "lambda_float": 90488640.05765988, "lam_matrix_up": 90488640.05766079, "shift": 3.0878804149920986, "t": 0.0001, "eps_main": 0.021091347263999808, "eps_rim": 0.00025019666349123456, "eps_delta": 2.3726334811014192e-12, "lam_main": 89774018.10024315, "lam_rim": 734071.9829910215, "lam_delta": 0.002733192095328979, "lam_main_plus_rim": 90488553.35719094, "certified": false, "delta_trace_bound": 0.07258247859075323, "N": 135, "ndof": 392985, "points": 1345046784, "rim_pieces": 1480308, "gram_time_s": 4208.570161104202, "final_time_s": 0.19564056396484375}
+[  4511.5s] RESULT: NOT CERTIFIED kappa(cube) <= 769/1000
+[  4511.5s] wrote sc4_corrupt_k769_c110.json
+	Command being timed: "/home/xfliu/App/lbbcert_r6/env/bin/python lc_cert2.py certify --data rec.npz --kappa0 769/1000 --procs 12 --classes 110 --lr 2 --epsc 0.15 --mu 2 --corrupt 0.01 --corr corr769_{cls}.npz --out sc4_corrupt_k769_c110.json"
+	User time (seconds): 47633.86
+	System time (seconds): 3819.05
+	Percent of CPU this job got: 1140%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15:11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3450684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 119129473
+	Voluntary context switches: 58158
+	Involuntary context switches: 48544
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,4 @@
+{'space': 'S1', 'eps': 0.25, 'quotient_via_face_formula': 0.7021163667345411, 'quotient_via_direct_3D_quadrature': 0.702116328507713, 'difference': -3.822682814735856e-08}
+{'space': 'S2', 'eps': 0.25, 'quotient_via_face_formula': 0.7091388891399985, 'quotient_via_direct_3D_quadrature': 0.7091388510835032, 'difference': -3.8056495288429915e-08}
+{'space': 'S1', 'eps': '1/1000000000', 'mpmath_quotient': '0.7607302218626364975115331', 'arb_enclosure': '[0.76073022186263649751153 +/- 4.59e-24]', 'abs_diff_to_float_of_enclosure': 4.505563461465208e-18}
+DONE_MARKER

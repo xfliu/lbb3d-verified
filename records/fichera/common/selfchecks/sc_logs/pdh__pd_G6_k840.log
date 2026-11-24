@@ -1,0 +1,29 @@
+[    10.4s] exact data checks passed (4 s)
+[    20.9s] W_T exact -> W_up (10 s)
+[   489.1s] pieces: 9265830 (levels [89457, 255165, 6210129, 2668383, 42696]) (468 s)
+[   927.5s] weights: {"n_weights": 4945099, "all_pd": true, "min_eig_float": 0.00677632805899674, "kappa0_dyadic_num_2pow50": "945755921747804", "min_eig_at": {"tet": 108529, "level": 4, "centroid": [-0.5615, 0.4365, 0.0645], "phi_min": 2.3594240221337706, "rho_up": 0.012874801920796168, "min_eig_without_rho": 0.01957044907117002}, "kappa0_minus_max_lam_W": -2.5395828074629248, "min_eig_by_location": {"reentrant_edges": 0.02008125530955476, "fichera_vertex": 0.02247164506818533, "convex_edges": 0.020081011563306436, "convex_vertices": 0.020081043305280682, "elsewhere": 0.00677632805899674}, "max_b00": 146.65796518024578, "mean_lamc_where_psi": 0.7853775054946306} (438 s)
+[   928.5s] build only (diagnostic run)
+[   928.5s] wrote pd_G6_k840.json
+	Command being timed: "/mnt/ssd2T-2/lbbcert/env/bin/python /mnt/ssd2T-2/lbbFichera/code/certF/lc_cert2.py build --data ../d7/G6.npz --kappa0 840/1000 --procs 12 --cref 0 --classes Q0 --lr 2 --lmaxc 4 --lmax 5 --epsc 0.05 --mu 2 --out pd_G6_k840.json"
+	User time (seconds): 10207.25
+	System time (seconds): 53.52
+	Percent of CPU this job got: 1104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:28.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15061920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 13924486
+	Voluntary context switches: 312855
+	Involuntary context switches: 17382
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

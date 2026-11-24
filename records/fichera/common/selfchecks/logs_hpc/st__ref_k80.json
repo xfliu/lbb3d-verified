@@ -1,0 +1,36 @@
+{
+ "script_sha256": "3be970e4498ee201cae2da3cc7e9a9fec25c362ee990060c691c3e8e6e8fc97c",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "fb212c571f7c18610318c5a0005a79eafbf2461801e49f5d1c021f4e44840c4f",
+  "lc_cert": "a27950129dafc318c743a0e019ce9c2fa9dba8ebf026ed657fe14197f9c34642",
+  "lc_dom": "e42b7eb2e4602f42c0fc9c0df360a3570d1b4e8560a0aa376d08294dad6d81fd"
+ },
+ "data": "../d6/G2.npz",
+ "data_sha256": "fa851496b59c104c4075010068ae8f78c815486c9a74a5dce332a4b84a9c59b4",
+ "kappa0": "4/5",
+ "cmd": "certify",
+ "corrupt": 0.0,
+ "params": {
+  "LR": "2",
+  "LMAX": "5",
+  "LMAXC": "4",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.05",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)",
+  "CREF": "0",
+  "PDEG": "3",
+  "SDELTA": "3",
+  "PDTEST": "False"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "classes": {},
+ "CERTIFIED": false,
+ "refused": "CHECK FAILED: refused: kappa0 = 4/5 is not above the enclosed lower bound 5015336869/6250000000 of kappa(fichera)",
+ "wall_s": 7.8683555126190186,
+ "peak_rss_gb": 0.312048
+}

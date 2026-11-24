@@ -1,0 +1,8 @@
+00:03:54 {'kind': 'mult', 'cone': 'fichera', 'tag': 'massdiag', 'n': 32, 'tau': None, 'U_post': 0.21252736385278323, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 14.916630268096924, 'error': ''}
+00:04:35 {'kind': 'mult', 'cone': 'fichera', 'tag': 'massdiag', 'n': 32, 'tau': None, 'U_post': 0.21242481241124808, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 41.567312717437744, 'error': ''}
+00:05:37 {'kind': 'mult', 'cone': 'fichera', 'tag': 'massdiag', 'n': 32, 'tau': None, 'U_post': 0.21242584404955436, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 62.18413019180298, 'error': ''}
+00:10:24 {'kind': 'mult', 'cone': 'fichera', 'tag': 'massdiag', 'n': 64, 'tau': None, 'U_post': 0.2123672498569788, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 286.2686800956726, 'error': ''}
+00:11:04 {'kind': 'mult', 'cone': 'lcone', 'tag': 'massdiag', 'n': 32, 'tau': None, 'U_post': 0.6368755083299281, 'kappa1': None, 'status': 'Solved', 'seconds': 40.04349136352539, 'error': ''}
+00:11:14 {'kind': 'mult', 'cone': 'quarter', 'tag': 'massdiag', 'n': 32, 'tau': None, 'U_post': 0.6368755078301147, 'kappa1': None, 'status': 'Solved', 'seconds': 10.10408878326416, 'error': ''}
+00:11:27 {'kind': 'mult', 'cone': 'octant', 'tag': 'massdiag', 'n': 64, 'tau': None, 'U_post': 0.7672540866727106, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 12.892406463623047, 'error': ''}
+ALL_DONE

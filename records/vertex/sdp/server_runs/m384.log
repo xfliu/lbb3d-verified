@@ -1,0 +1,2 @@
+00:32:56 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_main', 'n': 384, 'tau': None, 'U_post': 0.7672066417220694, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 1991.2776560783386, 'error': ''}
+ALL_DONE

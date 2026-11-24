@@ -1,0 +1,35 @@
+{
+ "cls": "011",
+ "pdeg": 3,
+ "code": "/home/xfliu/App/lbbaudit/code",
+ "tets": [
+  19461,
+  43712,
+  46268,
+  55717,
+  82428
+ ],
+ "pieces": 194,
+ "rim_pieces": 97,
+ "eps_main": 5.656445816753664e-12,
+ "eps_rim": 4.05375488837678e-14,
+ "scaled_eps_main": 6.119868527972189e-06,
+ "cert_vs_GJ14": 4.6029588931015995e-10,
+ "cert_vs_GJ12": 4.60295903872844e-10,
+ "cert_vs_GJ10": 4.602958237780819e-10,
+ "GJ10_vs_GJ14": 1.922274290427157e-15,
+ "GJ12_vs_GJ14": 6.990088328826026e-16,
+ "enclosure_ratio_unscaled": 0.00023991290020989535,
+ "max_abs_diff_unscaled": 1.3667798016976071e-15,
+ "max_abs_G_unscaled": 2.638591942938362e-06,
+ "n_pieces_deg19_not_exact": 0,
+ "worst_pieces": [],
+ "bad_by_type": {
+  "rim,psi,D": 0,
+  "rim,nopsi,D": 0,
+  "norim,psi,D": 0,
+  "norim,nopsi,D": 0,
+  "noD": 0,
+  "noD,psi": 0
+ }
+}

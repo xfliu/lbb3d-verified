@@ -1,0 +1,41 @@
+{
+ "general_identity": true,
+ "spaces": {
+  "S1": {
+   "J": 3,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S2": {
+   "J": 9,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S3": {
+   "J": 26,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S4": {
+   "J": 39,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S5": {
+   "J": 51,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S6": {
+   "J": 63,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  },
+  "S7": {
+   "J": 139,
+   "all_pairs_admissible_symbolically": true,
+   "exact_frame_identities": true
+  }
+ },
+ "seconds": 83.96051836013794
+}

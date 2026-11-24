@@ -1,0 +1,4 @@
+[S4 eps=1/1000000000] J=39 float Ritz 0.767204354733; float quotient of the rational pair 0.767204354733
+  264 panels, N=32, prec=256 bits, 270336 nodes
+[S4 eps=1/1000000000] ENCLOSED quotient [0.7672043547250354529936491 +/- 1.14e-26]  => kappa >= 0.767204354725, beta <= 0.341171251189  (panels 264, max quad. error bound 7.3e-38, 34s)
+DONE_MARKER

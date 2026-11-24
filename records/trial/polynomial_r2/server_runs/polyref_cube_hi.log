@@ -1,0 +1,7 @@
+[cube] d=44 class=(0, 1, 1) dim=  506 ritz=0.741942114914 second=0.6755659155479075 condM=1.00e+00
+[cube] d=44 EXACT: admissible=True kappa>=0.741942114914 beta<=0.359205989014  (exact-float diff 2.00e-15)
+[cube] d=44 done in 85.8s
+[cube] d=48 class=(0, 1, 1) dim=  600 ritz=0.743070318917 second=0.6794297549730891 condM=1.00e+00
+[cube] d=48 EXACT: admissible=True kappa>=0.743070318916 beta<=0.358419922078  (exact-float diff 3.33e-16)
+[cube] d=48 done in 147.8s
+DONE_MARKER poly 233.7s

@@ -1,0 +1,24 @@
+{"kind": "FLOAT Monte Carlo estimate (not a bound)", "cls": "Q0", "kappa0": "87/100", "diag": 1, "N": 520, "points": 3687936, "cref": 0, "lambda_mc": 0.8663855453414198, "half_sample_quotients": [0.8643742725919025, 0.8683968180909353], "nonpositive_weight_points": 0, "corrector": "corr_c87_Q0.npz", "corrector_sha256": "affc5625725581fb1ae12fe29a29bab8d4ed19816eef1104821f6d46a2328e18", "wall_s": 787.5909683704376}
+	Command being timed: "/mnt/ssd2T-2/lbbcert/env/bin/python /mnt/ssd2T-2/lbbFichera/code/certF/lc_mc.py --data fichera_V4.npz --corr corr_c87_Q0.npz --cls Q0 --kappa0 87/100 --cref 0 --npt 64 --procs 6 --mu 2 --seed 12 --out mc_k87_Q0_s12.json"
+	User time (seconds): 3717.50
+	System time (seconds): 3.93
+	Percent of CPU this job got: 472%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:08.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2772124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 439519
+	Voluntary context switches: 2936
+	Involuntary context switches: 179330
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

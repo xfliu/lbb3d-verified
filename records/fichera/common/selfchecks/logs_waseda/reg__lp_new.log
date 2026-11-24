@@ -1,0 +1,31 @@
+[     1.9s] exact data checks passed (1 s)
+[     4.8s] W_T exact -> W_up (3 s)
+[    51.6s] pieces: 1010218 (levels [40082, 63768, 905856, 512]) (47 s)
+[    92.3s] weights: {"n_weights": 265773, "all_pd": true, "min_eig_float": 0.004074462633617558, "kappa0_dyadic_num_2pow50": "1058345912432066", "min_eig_at": {"tet": 37699, "level": 2, "centroid": [-0.4414, 0.3086, 0.1172], "phi_min": 1.3557331356795839, "rho_up": 0.00909306772796107, "min_eig_without_rho": 0.013156357952701066}, "kappa0_minus_max_lam_W": -2.1057501404369683, "min_eig_by_location": {"reentrant_edge": 0.045105001670354014, "reentrant_end_vertex": 0.045112158378078644, "convex_edges": 0.0451047044471401, "convex_vertices": 0.045104805215198496, "elsewhere": 0.004074462633617558}, "max_b00": 245.13140937058046, "mean_lamc_where_psi": 0.8867997456559784} (41 s)
+[  1184.3s] class (0, 0, 1, 0) Gram: 422046126 points, 543297 rim pieces, eps_main 1.11e-07, eps_rim 4.89e-08, delta 3.120e-02 (989 s, peak 5.3 GB)
+[  1185.0s] class (0, 0, 1, 0) final: {"lambda_up": 0.9571934981085075, "lambda_float": 0.9571500514195432, "lam_matrix_up": 0.9571500514195602, "shift": 4.344668894734099e-05, "t": 0.00707945784384138, "eps_main": 1.1079690713602059e-07, "eps_rim": 4.885893574071307e-08, "eps_delta": 7.824715467802994e-13, "lam_main": 0.5688655512000631, "lam_rim": 0.3861760545795858, "lam_delta": 0.00025582869998902984, "lam_main_plus_rim": 0.951912553909595, "certified": true, "delta_trace_bound": 0.031197067858835206, "N": 252, "ndof": 357701, "points": 422046126, "rim_pieces": 543297, "gram_time_s": 988.648360490799, "final_time_s": 0.6458933353424072}
+[  1186.3s] RESULT: NOT CERTIFIED kappa(lprism) <= 47/50
+[  1186.3s] wrote lp_new.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py certify --data /home/xfliu/App/lbbLcert/work/lprism_L7.npz --kappa0 94/100 --diag 1 --cref 0 --classes 0010 --lr 2 --lmaxc 3 --lmax 4 --epsc 0.15 --mu 2 --corr /home/xfliu/App/lbbLcert/work/c94/corr_d1c0_0010_k94.npz --procs 16 --out lp_new.json"
+	User time (seconds): 14817.92
+	System time (seconds): 1992.52
+	Percent of CPU this job got: 1416%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:46.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2819524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 139854606
+	Voluntary context switches: 32496
+	Involuntary context switches: 25699
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

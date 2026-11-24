@@ -1,0 +1,67 @@
+--- v4_used_for_c94_c93/certL/lc_cert2.py	2026-11-21 01:22:14.000000000 +0900
++++ lc_cert2.py	2026-11-21 06:52:11.549433946 +0900
+@@ -16,7 +16,7 @@
+ from lc_cert import IA, Fail, require, log, peak_gb, Data, ClassData, eval_D, Acc, d2_bounds, rem_const, harmonic_checks, final_lambda, Dstar_pattern
+ U = C.U; QW = G.QW
+ KAPPA_LOWER_ENCLOSED = L1.KAPPA_LOWER_ENCLOSED
+-PRM = dict(LR=2, LMAX=4, LMAXC=3, EPSB=1e9, EPSC=0.08, RHOLM=0.05, DIP=0.0, MU=1, RULES=(1, 2, 3, 4, 5, 6), CREF=0)   # [L-prism generalisation] CREF
++PRM = dict(LR=2, LMAX=4, LMAXC=3, EPSB=1e9, EPSC=0.08, RHOLM=0.05, DIP=0.0, MU=1, RULES=(1, 2, 3, 4, 5, 6), CREF=0, PDEG=3, SDELTA=3)   # [L-prism generalisation] CREF; [audit r3 ported] PDEG: max Taylor degree, SDELTA: rule of the Young remainder
+ 
+ def ball_checks2(D):
+     res = dict(R_is_dist=True, r_le_R=True, Rp_lt_R=True, beta_pos=True)
+@@ -488,7 +488,7 @@
+             delta += dl; nrim += int(rim.sum()); actp_all[rim] = br
+             # matrix remainder: Delta += b00 n_P ebar_c^2 int_P v_c v_c^T  (v_c = omega_c P_j(x - c), exact rule s = 3)
+             nP = (ebar > 0).sum(1)
+-            lamT, x, w = pieces_points(RU, 3, LAM[ri], LEV[ri], volT, Xt); nq3 = RU.gm[3][2].shape[0]
++            lamT, x, w = pieces_points(RU, PRM['SDELTA'], LAM[ri], LEV[ri], volT, Xt); nq3 = RU.gm[PRM['SDELTA']][2].shape[0]   # [audit r3 ported] v_c v_c^T has degree 2*PDEG
+             for ci in np.where((ebar > 0).any(0))[0]:
+                 sel_p = np.where(ebar[:, ci] > 0)[0]; pts = (sel_p[:, None] * nq3 + np.arange(nq3)[None]).ravel()
+                 cols, Cm, Rp2, cen = CD.cop_cols[ci]
+@@ -497,7 +497,7 @@
+                 Vfull = IA(np.zeros((len(pts), CD.N)), np.zeros((len(pts), CD.N))); Vfull.m[:, cols] = np.ldexp(Pv.m, CD.k2[cols][None, :]); Vfull.r[:, cols] = np.ldexp(Pv.r, CD.k2[cols][None, :])
+                 coef = np.repeat(b00r[sel_p] * nP[sel_p] * ebar[sel_p, ci] ** 2 * (1 + 1e-12), nq3)
+                 aD.add(Vfull, Vfull, IA(w.m[pts], w.r[pts]) * IA(coef, np.zeros(len(coef))))
+-        dD = 2 * PRM['MU'] + 3; sr = lambda deg: (deg) // 2            # smallest s with 2s+1 >= deg
++        dD = 2 * PRM['MU'] + PRM['PDEG']; sr = lambda deg: (deg) // 2            # smallest s with 2s+1 >= deg   [audit r3 ported] degree of psi^mu P_j is 2 mu + PDEG
+         for gm_, (sDD, sX, sC) in (((hasD & haspsi), (sr(2 * dD + 2), sr(dD + 3), 2)), ((hasD & ~haspsi), (sr(2 * dD), sr(dD + 1), 1)), ((~hasD & haspsi), (0, 0, 2)), ((~hasD & ~haspsi), (0, 0, 1))):
+             allsel = np.where(gm_)[0]
+             if len(allsel) == 0: continue
+@@ -618,6 +618,10 @@
+ 
+ def setup_class2(D, P, s, CHI=None):
+     CD = ClassData(D, s); SP = SpaceP2(corr_mesh(D), s); CD.k2 = np.rint(0.5 * np.log2(CD.s2_up)).astype(np.int64)
++    dD = 2 * PRM['MU'] + PRM['PDEG']                                                       # [audit r3 ported] every integrand degree within its rule
++    require(max(int(D.hdeg[j]) for _, j in CD.funcs) <= PRM['PDEG'] and 2 * PRM['SDELTA'] + 1 >= 2 * PRM['PDEG'] and PRM['SDELTA'] in PRM['RULES']
++            and all(sd in PRM['RULES'] and 2 * sd + 1 >= dg for sd, dg in (((2 * dD + 2) // 2, 2 * dD + 2), ((2 * dD) // 2, 2 * dD), ((dD + 3) // 2, dD + 3), ((dD + 1) // 2, dD + 1), (2, 4), (1, 2))),
++            'rules exact for the Taylor degree of every functional')
+     _GV.update(D=D, CD=CD, SP=SP, P=P); _GV.setdefault('RU', Rules2())
+     if CHI is not None: _GV['CHI'] = np.ldexp(CHI, CD.k2[None, :])         # exact column scaling by 2^k2 (verifier only)
+     return CD, SP
+@@ -749,8 +753,10 @@
+     a = ap.parse_args(); PRM.update(LR=a.lr, LMAX=max(a.lmax, a.lr, a.lmaxc, 1), LMAXC=a.lmaxc, EPSB=a.epsb, EPSC=a.epsc, RHOLM=a.rholm, DIP=a.dip, MU=a.mu, PDTEST=bool(a.pdtest), CREF=a.cref)
+     L1.DIAG[0] = a.diag
+     if a.pdtest: require(a.cmd == 'build', '--pdtest only with cmd build')
+-    L1.PSI_MU[0] = a.mu; dD = 2 * a.mu + 3; PRM['RULES'] = tuple(sorted(set([1, 2, 3, (2 * dD + 2) // 2, (2 * dD) // 2, (dD + 3) // 2, (dD + 1) // 2])))
++    L1.PSI_MU[0] = a.mu
+     kappa0 = Fr(a.kappa0); D = Data(a.data)
++    PRM['PDEG'] = max(min(b['p'], int(D.hdeg.max())) for b in D.balls); PRM['SDELTA'] = PRM['PDEG']; dD = 2 * a.mu + PRM['PDEG']   # [audit r3 ported]
++    PRM['RULES'] = tuple(sorted(set([1, 2, 3, PRM['SDELTA'], (2 * dD + 2) // 2, (2 * dD) // 2, (dD + 3) // 2, (dD + 1) // 2])))   # [audit r3 ported]
+     me = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
+     res = dict(script_sha256=me(__file__), modules_sha256={m.__name__: me(m.__file__) for m in (C, G, L1, L1.DOM)}, data=a.data, data_sha256=D.sha,
+                kappa0=str(kappa0), cmd=a.cmd, corrupt=a.corrupt, params={k: str(v) for k, v in PRM.items()}, RPF=str(L1.RPF), psi_mu=L1.PSI_MU[0])
+--- v4_used_for_c94_c93/certL/lc_cert.py	2026-11-21 00:46:47.000000000 +0900
++++ lc_cert.py	2026-11-21 06:52:11.549433946 +0900
+@@ -63,6 +63,12 @@
+         self.hcoef = np.rint(d['harm_coef_int']).astype(np.int64); require(np.abs(d['harm_coef_int'] - self.hcoef).max() == 0, 'harmonic coefficients integral')
+         self.hnu = [Fr(int(a), int(b)) for a, b in zip(d['harm_nu_num'], d['harm_nu_den'])]
+         self.hdeg = d['harm_degree'].astype(np.int64); self.hpar = d['harm_parity'].astype(np.int64)
++        if self.dom is not None:                                                                    # [audit r2 F2 analogue] tie the label to the declared geometry
++            require('domain_boxes_num' in d.files and 'symmetry_red' in d.files and 'symmetry_perm' in d.files, 'lprism data declare region and symmetries')
++            bx = sorted(tuple(tuple(Fr(int(v), int(d['domain_boxes_den'])) for v in corner) for corner in box) for box in d['domain_boxes_num'])
++            h_ = Fr(1, 2); exp = sorted([((-1, -1, 0), (0, 0, h_)), ((0, -1, 0), (1, 0, h_)), ((-1, 0, 0), (0, 1, h_))])
++            require(bx == [tuple(tuple(Fr(v) for v in c) for c in b) for b in exp], 'declared region = L x [0,1/2] (three boxes)')
++            require(list(map(bool, d['symmetry_red'])) == [False, False, True] and list(map(int, d['symmetry_perm'])) == [1, 0, 2], 'declared symmetries: z-mirror, x <-> y')
+         if self.dom is not None and self.dom.diag: self._reduce_diag()                              # [L-prism generalisation]
+         # all images (distinct centres) of every ball under the group
+         self.copies = []

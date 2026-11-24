@@ -1,0 +1,22 @@
+[lprism] d=19 class=(None, None, 0) dim=  420 ritz=0.714118039188 second=0.7136006208492784 condM=3.99e+10
+[lprism] d=19 class=(None, None, 1) dim=  420 ritz=0.902913501656 second=0.7930267782076205 condM=3.99e+10
+[lprism] d=19 done in 14.8s
+[lprism] d=20 class=(None, None, 0) dim=  462 ritz=0.715404892166 second=0.7151734757215672 condM=6.95e+10
+[lprism] d=20 class=(None, None, 1) dim=  462 ritz=0.903319011814 second=0.7936504367971774 condM=6.95e+10
+[lprism] d=20 EXACT: admissible=True kappa>=0.903319011837 beta<=0.219864717683  (exact-float diff 2.38e-11)
+[lprism] d=20 done in 24.0s
+[lprism] d=21 class=(None, None, 0) dim=  506 ritz=0.716842657326 second=0.7163437494341007 condM=1.37e+10
+[lprism] d=21 class=(None, None, 1) dim=  506 ritz=0.903667503980 second=0.7940403555355388 condM=1.37e+10
+[lprism] d=21 done in 31.9s
+[lprism] d=22 class=(None, None, 0) dim=  552 ritz=0.718470503197 second=0.7180600212394054 condM=5.84e+10
+[lprism] d=22 class=(None, None, 1) dim=  552 ritz=0.903959040508 second=0.7945899668671117 condM=5.84e+10
+[lprism] d=22 EXACT: admissible=True kappa>=0.903959040488 beta<=0.219135756453  (exact-float diff -2.01e-11)
+[lprism] d=22 done in 48.7s
+[lprism] d=23 class=(None, None, 0) dim=  600 ritz=0.720133203840 second=0.7198931245627271 condM=3.21e+10
+[lprism] d=23 class=(None, None, 1) dim=  600 ritz=0.904211599251 second=0.794983784924319 condM=3.21e+10
+[lprism] d=23 done in 65.1s
+[lprism] d=24 class=(None, None, 0) dim=  650 ritz=0.721845340085 second=0.7213161925859297 condM=8.07e+10
+[lprism] d=24 class=(None, None, 1) dim=  650 ritz=0.904417176898 second=0.7954754796002572 condM=8.07e+10
+[lprism] d=24 EXACT: admissible=True kappa>=0.904417176994 beta<=0.218612468773  (exact-float diff 9.62e-11)
+[lprism] d=24 done in 96.6s
+DONE_MARKER poly 281.0s

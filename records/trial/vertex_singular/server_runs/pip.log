@@ -1,0 +1,11 @@
+Looking in indexes: https://pypi.org/simple, https://pypi.ngc.nvidia.com
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x74d3cde81660>: Failed to establish a new connection: [Errno -2] Name or service not known')': /python-flint/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x74d3cde81810>: Failed to establish a new connection: [Errno -2] Name or service not known')': /python-flint/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x74d3cde81a20>: Failed to establish a new connection: [Errno -2] Name or service not known')': /python-flint/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x74d3cde81bd0>: Failed to establish a new connection: [Errno -2] Name or service not known')': /python-flint/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x74d3cde81d80>: Failed to establish a new connection: [Errno -2] Name or service not known')': /python-flint/
+Collecting python-flint
+  Downloading python_flint-0.9.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.1/10.1 MB 35.2 MB/s eta 0:00:00
+Installing collected packages: python-flint
+Successfully installed python-flint-0.9.0

@@ -1,0 +1,4 @@
+# tested in this release: Python 3.11.18
+numpy==2.4.6
+python-flint==0.9.0
+mpmath==1.4.1

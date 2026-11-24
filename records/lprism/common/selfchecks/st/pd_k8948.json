@@ -1,0 +1,33 @@
+{
+ "script_sha256": "57ca516513ab97aa49c8c0a857e21887753ac2109d44c6535f1bfcededb98520",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "189d4afbec4c507d300202ebaab191afc268c53fb53887d680785a737fe8e319",
+  "lc_cert": "2f88481107d350dfc689b96c8a6570f9d8e1ba3f04ae88ede7e53e8066360759",
+  "lc_dom": "11c2e0da203e7f872fc6203f0ecd9bd8bf7a2b37a051e0362d9c0a6b76dda4f2"
+ },
+ "data": "../lprism_L7.npz",
+ "data_sha256": "d5e75392f88f925fb22926d006e90714f24f89cbcbd7a0f99fdceedc97919126",
+ "kappa0": "2237/2500",
+ "cmd": "build",
+ "corrupt": 0.0,
+ "params": {
+  "LR": "2",
+  "LMAX": "2",
+  "LMAXC": "2",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.15",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)",
+  "CREF": "0",
+  "PDTEST": "True"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "CERTIFIED": false,
+ "refused": "refused: B_P (hence C') is not positive definite on every piece at kappa0 = 2237/2500 (min eigenvalue -8.308e-02)",
+ "wall_s": 336.74479031562805,
+ "peak_rss_gb": 3.272736
+}

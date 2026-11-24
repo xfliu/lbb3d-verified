@@ -1,0 +1,37 @@
+[     1.9s] exact data checks passed (1 s)
+[     2.7s] W_T exact -> W_up (1 s)
+[    15.3s] pieces: 699132 (levels [7526, 19336, 581630, 90640]) (13 s)
+[    30.5s] weights: {"n_weights": 282230, "all_pd": true, "min_eig_float": 0.021156481024293898, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 13952, "level": 2, "centroid": [-0.2734, -0.2656, -0.2578], "phi_min": 1.2560778822594614, "rho_up": 0.046201634802652956, "min_eig_without_rho": 0.06702570113155332}, "kappa0_minus_max_lam_W": -2.4105846658928503, "min_eig_by_location": {"reentrant_edges": 0.050058930465382866, "fichera_vertex": 0.052385093197799555, "convex_edges": 0.05005884795302897, "convex_vertices": null, "elsewhere": 0.021156481024293898}, "max_b00": 46.93893972060068, "mean_lamc_where_psi": 0.8188558856841578} (15 s)
+[   545.8s] class (3, 0, 0, 1) Gram: 331349760 points, 460818 rim pieces, eps_main 1.69e-08, eps_rim 4.47e-08, delta 7.258e-02 (423 s, peak 3.0 GB)
+[   546.2s] class (3, 0, 0, 1) final: {"lambda_up": 0.4929019557889904, "lambda_float": 0.4928872069555971, "lam_matrix_up": 0.49288720695560445, "shift": 1.4748833385943748e-05, "t": 0.01995262314968881, "eps_main": 1.6890289674850664e-08, "eps_rim": 4.472554588404747e-08, "eps_delta": 1.561507395253643e-12, "lam_main": 0.21436705275593415, "lam_rim": 0.2787307750841628, "lam_delta": 0.0011262843998578144, "lam_main_plus_rim": 0.4820850441697293, "certified": true, "delta_trace_bound": 0.07257689394322113, "N": 216, "ndof": 113797, "points": 331349760, "rim_pieces": 460818, "gram_time_s": 423.3302674293518, "final_time_s": 0.4205291271209717}
+[   549.7s] exact data checks passed (1 s)
+[   552.4s] W_T exact -> W_up (3 s)
+[   591.0s] pieces: 2097396 (levels [22578, 58008, 1744890, 271920]) (39 s)
+[   633.3s] weights: {"n_weights": 846666, "all_pd": true, "min_eig_float": 0.02115648102429389, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 32280, "level": 2, "centroid": [-0.2656, -0.2578, -0.2734], "phi_min": 1.2560778822594614, "rho_up": 0.046201634802652956, "min_eig_without_rho": 0.06702570113155332}, "kappa0_minus_max_lam_W": -2.4105846658928503, "min_eig_by_location": {"reentrant_edges": 0.050058930465382866, "fichera_vertex": 0.052385093197799215, "convex_edges": 0.05005884795302895, "convex_vertices": 0.05005885738774404, "elsewhere": 0.02115648102429389}, "max_b00": 46.93893972060068, "mean_lamc_where_psi": 0.8188558856841577} (42 s)
+[  3113.2s] class (1, 0, 0, 0) Gram: 994049280 points, 1382454 rim pieces, eps_main 8.58e-08, eps_rim 1.96e-07, delta 1.632e-01 (2370 s, peak 11.7 GB)
+[  3116.9s] class (1, 0, 0, 0) final: {"lambda_up": 0.8466011677813473, "lambda_float": 0.8464298321184733, "lam_matrix_up": 0.8464298321184965, "shift": 0.0001713356628508183, "t": 0.01584893192461114, "eps_main": 8.57939762460173e-08, "eps_rim": 1.9613331509096973e-07, "eps_delta": 8.836239805240599e-12, "lam_main": 0.3732642949471785, "lam_rim": 0.4681453760808528, "lam_delta": 0.0011262843998578126, "lam_main_plus_rim": 0.8315691072403033, "certified": true, "delta_trace_bound": 0.16316904595255435, "N": 520, "ndof": 331413, "points": 994049280, "rim_pieces": 1382454, "gram_time_s": 2369.712876558304, "final_time_s": 3.681077003479004}
+[  3119.1s] RESULT: CERTIFIED kappa(fichera) <= 9/10
+[  3119.1s] wrote cert_k90.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py certify --data fichera_V4.npz --kappa0 9/10 --procs 32 --cref 0 --classes S1,Q0 --lr 2 --lmaxc 3 --lmax 4 --epsc 0.15 --mu 2 --corr corr_c90_{cls}.npz --out cert_k90.json"
+	User time (seconds): 74478.31
+	System time (seconds): 16044.41
+	Percent of CPU this job got: 2901%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 51:59.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5925624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 602580646
+	Voluntary context switches: 127626
+	Involuntary context switches: 127164
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

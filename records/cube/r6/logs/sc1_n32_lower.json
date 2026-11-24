@@ -1,0 +1,30 @@
+{
+ "script_sha256": "b3bbdff5d54ac8a974c53d5d54f085aa76cd213e95d4600b323dda8093e15ce6",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "17b7e7d44dbad819927173e1ca6f464697de6bd1a1d6812ca0e692138f135b02",
+  "lc_cert": "840871bd5c5561090652bce010fd7c32c8ba05b52a6bb34f67d1a9f5f56e03e5"
+ },
+ "data": "tight.npz",
+ "data_sha256": "f1ff217aae1403f903e30456de7e16935c8a3f2d994e3d8f0420ff64e0a66d0d",
+ "kappa0": "383602280953/500000000000",
+ "cmd": "certify",
+ "corrupt": 0.0,
+ "params": {
+  "LR": "2",
+  "LMAX": "4",
+  "LMAXC": "3",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.15",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "CERTIFIED": false,
+ "refused": "CHECK FAILED: refused: kappa0 = 383602280953/500000000000 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)",
+ "wall_s": 0.0821075439453125,
+ "peak_rss_gb": 0.059444
+}

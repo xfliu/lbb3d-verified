@@ -1,0 +1,152 @@
+{
+ "statement": "kappa(cube) <= 39/50 for the cube (-1,1)^3, hence beta(cube)^2 = (1-kappa)/2 >= 11/100 and beta(cube) >= 331662/1000000 = 0.331662 (rounded down; (331662e-6)^2 <= 0.11 checked exactly)",
+ "kappa0_exact": "39/50",
+ "kappa0_decimal": 0.78,
+ "beta_lower_rounded_down": 0.331662,
+ "beta_lower_exact_fraction": "331662/1000000",
+ "CERTIFIED": true,
+ "method": "Theorem reliability of lbb3d_cube.tex with C'(x) = B_P + psi_P(x) e0e0^T on sub-tetrahedral pieces (B_P exact dyadic, PD by exact leading minors), Sherman-Morrison chord bound, P2 correctors, exact Grundmann-Moeller rules in interval arithmetic, Young split with matrix remainder on representer rims, Arb Gershgorin after congruence",
+ "per_class": {
+  "000": {
+   "lambda_up": 0.47867986586417904,
+   "certified": true,
+   "N": 117,
+   "lam_main_plus_rim": 0.45600674200050173,
+   "lam_delta": 0.0030331875317557303,
+   "t": 0.039810717055349734,
+   "shift": 5.497502508309159e-06,
+   "points": 754510380,
+   "rim_pieces": 984696,
+   "gram_time_s": 753.9534590244293,
+   "corrector_sha256": "e21a01d48a7fe2b58e4c80a62f441783ad533ca65867946779cc9397bb2e241e"
+  },
+  "100": {
+   "lambda_up": 0.616825959819913,
+   "certified": true,
+   "N": 125,
+   "lam_main_plus_rim": 0.593327171183526,
+   "lam_delta": 0.0030331875317557303,
+   "t": 0.03162277660168379,
+   "shift": 7.1035383228336385e-06,
+   "points": 754510380,
+   "rim_pieces": 984696,
+   "gram_time_s": 794.3446826934814,
+   "corrector_sha256": "9c272e8a41f6f2650662b85cb684f47991ca40776cc91fdbd254c962469c4aa9"
+  },
+  "110": {
+   "lambda_up": 0.7989938069006702,
+   "certified": true,
+   "N": 135,
+   "lam_main_plus_rim": 0.774572061818108,
+   "lam_delta": 0.003033187531755731,
+   "t": 0.0223872113856834,
+   "shift": 9.456847646639329e-06,
+   "points": 754510380,
+   "rim_pieces": 984696,
+   "gram_time_s": 867.6844861507416,
+   "corrector_sha256": "0450b58634056d155fd8d7b06ce20575cb44a3c7018b99a24c971d2524de5b75"
+  },
+  "111": {
+   "lambda_up": 0.5859448567842777,
+   "certified": true,
+   "N": 143,
+   "lam_main_plus_rim": 0.5688486320118171,
+   "lam_delta": 0.0030331875317557303,
+   "t": 0.025118864315095822,
+   "shift": 1.238067410450116e-05,
+   "points": 754510380,
+   "rim_pieces": 984696,
+   "gram_time_s": 952.1361663341522,
+   "corrector_sha256": "57f78f8bbaef8e10a48e37a8af7d469bbc5b36e9699ab38962cd173d14338591"
+  }
+ },
+ "sizes": {
+  "tetrahedra": 68640,
+  "pieces": 1635660,
+  "pieces_per_level": [
+   57084,
+   14796,
+   552252,
+   486024,
+   525504
+  ],
+  "distinct_weights_B_P": 466428,
+  "functionals_per_class": {
+   "000": 117,
+   "100": 125,
+   "110": 135,
+   "111": 143
+  },
+  "corrector_dofs_P2": 392985,
+  "balls": 12,
+  "ball_copies": "all reflections",
+  "psi_mu": 2,
+  "Rprime_over_R": "63/64"
+ },
+ "pd_margin": {
+  "min_eig_B_float": 0.011988360082088617,
+  "at": {
+   "tet": 22,
+   "level": 0,
+   "centroid": [
+    0.9062,
+    0.9998,
+    1.0
+   ],
+   "phi_min": -1e-300,
+   "rho_up": 1e-300,
+   "min_eig_without_rho": 0.011988360082088617
+  }
+ },
+ "data": {
+  "file": "lbb3d_cert_data_n16_12balls.npz (identical to the float track's lbb3d_cert_data_v2_recommended_n16_12balls.npz)",
+  "sha256": "102a1ae10feeaa9515062369d0e489bc11beb826bdd795bcbb24caa8d93f563d",
+  "corrector_files_on_ssh_hpc": {
+   "corrM2_000.npz": "e21a01d48a7fe2b58e4c80a62f441783ad533ca65867946779cc9397bb2e241e",
+   "corrM2_100.npz": "9c272e8a41f6f2650662b85cb684f47991ca40776cc91fdbd254c962469c4aa9",
+   "corrM2_110.npz": "0450b58634056d155fd8d7b06ce20575cb44a3c7018b99a24c971d2524de5b75",
+   "corrM2_111.npz": "57f78f8bbaef8e10a48e37a8af7d469bbc5b36e9699ab38962cd173d14338591"
+  },
+  "corrector_location": "/mnt/ssd2T-2/lbbcert/r5/w2 on ssh:hpc (4 files, 238-263 MB each)"
+ },
+ "code_sha256": {
+  "lc_cert2.py (= lbb3d_certify.py)": "b3bbdff5d54ac8a974c53d5d54f085aa76cd213e95d4600b323dda8093e15ce6",
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "17b7e7d44dbad819927173e1ca6f464697de6bd1a1d6812ca0e692138f135b02",
+  "lc_cert": "840871bd5c5561090652bce010fd7c32c8ba05b52a6bb34f67d1a9f5f56e03e5"
+ },
+ "compute": {
+  "host": "ssh:hpc",
+  "workdir": "/mnt/ssd2T-2/lbbcert/r5/w2",
+  "processes": 30,
+  "wall_time_s": 4375.7,
+  "wall_time_hms": "1:12:56 (/usr/bin/time)",
+  "cpu_user_s": 101346.67,
+  "avg_cpu_percent": 2435,
+  "max_rss_largest_process_GB": 22.17,
+  "note": "wall time includes the oracle (float corrector solves) for 3 classes; class 110 correctors came from an earlier identical-configuration run"
+ },
+ "self_checks": {
+  "refuse_at_enclosed_lower_bound_0.767204561906": "CHECK FAILED: refused: kappa0 = 383602280953/500000000000 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)",
+  "refuse_at_0.76": "CHECK FAILED: refused: kappa0 = 19/25 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)",
+  "refuse_not_PD_at_0.7675": "refused: B_P (hence C') is not positive definite on every piece at kappa0 = 307/400 (min eigenvalue -5.116e-04)",
+  "just_above_PD_limit_0.7681_class110_lambda_up": 3.340541448244248,
+  "just_above_PD_limit_certified": false,
+  "corrupted_correctors_class110_lambda_up": 9868422.459219055,
+  "corrupted_certified": false,
+  "gram_vs_same_integrand_other_rule_max_rel_diff": 3.7256801823073107e-13,
+  "sample_tets_lambda_min_bound_minus_true_MC": 1.731893829891022e-13,
+  "global_MC_class110": {
+   "cls": "110",
+   "kappa0": "39/50",
+   "mu": 2,
+   "points": 30496896,
+   "lam_true_MC": 0.7360559861963583,
+   "lam_cert_main_plus_rim": 0.7745720618188829,
+   "lam_min_certMR_minus_true": 6.918895873959638e-07,
+   "lam_max_certMR_minus_true": 0.03873246961315267,
+   "rel_frob_diff": 0.05004832751546566,
+   "time_s": 71.10333633422852
+  }
+ }
+}

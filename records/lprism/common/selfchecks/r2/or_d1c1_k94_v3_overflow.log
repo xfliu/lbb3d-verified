@@ -1,0 +1,44 @@
+[     2.0s] exact data checks passed (1 s)
+[     5.0s] W_T exact -> W_up (3 s)
+[    31.2s] pieces: 1291338 (levels [0, 384346, 906480, 512]) (26 s)
+[    57.4s] weights: {"n_weights": 274466, "all_pd": true, "min_eig_float": 0.004074462633617558, "kappa0_dyadic_num_2pow50": "1058345912432066", "min_eig_at": {"tet": 37699, "level": 2, "centroid": [-0.4414, 0.3086, 0.1172], "phi_min": 1.3557331356795839, "rho_up": 0.00909306772796107, "min_eig_without_rho": 0.013156357952701066}, "kappa0_minus_max_lam_W": -2.1057501404369683, "min_eig_by_location": {"reentrant_edge": 0.045105001670354014, "reentrant_end_vertex": 0.045112158378078644, "convex_edges": 0.0451047044471401, "convex_vertices": 0.045104805215198496, "elsewhere": 0.004074462633617558}, "max_b00": 245.13140937058046, "mean_lamc_where_psi": 0.9063642754126178} (24 s)
+[   169.2s] class (0, 0, 1, 0): corrector space 2756741 dofs (62 s)
+[   295.4s] class (0, 0, 1, 0) oracle: chunk assembly done (126 s)
+[   443.7s] class (0, 0, 1, 0) oracle: 2590175 free dofs (4560 tied), nnz 286485887 (275 s)
+Traceback (most recent call last):
+  File "/home/xfliu/App/lbbLcert/work/v3/certL/lc_cert2.py", line 781, in <module>
+    main()
+  File "/home/xfliu/App/lbbLcert/work/v3/certL/lc_cert2.py", line 761, in main
+    if a.cmd == 'oracle' or (a.cmd == 'run' and not os.path.exists(fn)): run_oracle2(D, P, s, a.procs, fn)
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xfliu/App/lbbLcert/work/v3/certL/lc_cert2.py", line 648, in run_oracle2
+    F = cho_factor(sp.csc_matrix(Af))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/sksparse/cholmod.pyx", line 2701, in sksparse.cholmod.cho_factor
+  File "src/sksparse/cholmod.pyx", line 1470, in sksparse.cholmod.CholeskyFactor.__init__
+  File "src/sksparse/cholmod.pyx", line 276, in sksparse.cholmod._handle_errors
+sksparse.cholmod.CholmodOverflowError: CHOLMOD encountered an integer overflow. (code -3) Failed at column -1.
+Command exited with non-zero status 1
+	Command being timed: "/home/xfliu/App/lbbLcert/env/bin/python /home/xfliu/App/lbbLcert/work/v3/certL/lc_cert2.py oracle --data ../lprism_L7.npz --kappa0 94/100 --procs 48 --diag 1 --cref 1 --classes 0010 --lr 2 --epsc 0.15 --mu 2 --corr corr_d1c1_{cls}_k94.npz --out or_d1c1_k94.json"
+	User time (seconds): 6092.45
+	System time (seconds): 261.49
+	Percent of CPU this job got: 1221%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:40.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 50736980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39804726
+	Voluntary context switches: 731198
+	Involuntary context switches: 10644
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

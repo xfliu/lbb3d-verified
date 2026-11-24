@@ -1,0 +1,99 @@
+{
+ "script_sha256": "652bbde2d17901424c55bbce8222d3be09d3ceddaf4cbab2474ffbb8f6fb80c8",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "d4966540ad4cdeb7d52351d99172c958de5f36687f1f97188b7246baa4867c75",
+  "lc_cert": "8f59a488bee4c07c585c018bb19ed2aee8a03c62c8d986122024d2c8c3e6168b"
+ },
+ "data": "box_B20.npz",
+ "data_sha256": "7b37e68b1a93106e7ca75b637c4ddadad1aeea453ba4b739376a5aafcf6c5ba2",
+ "kappa0": "87/100",
+ "cmd": "build",
+ "corrupt": 0.0,
+ "params": {
+  "LR": "2",
+  "LMAX": "4",
+  "LMAXC": "3",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.15",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "build": {
+  "mesh": {
+   "vertices_in_closed_octant": true,
+   "all_tets_nondegenerate": true,
+   "volume_sum_equals_1": true,
+   "faces_shared_by_at_most_two": true,
+   "boundary_faces_on_octant_boundary": true,
+   "interior_faces_opposite_sides": true,
+   "n_boundary_faces": 7360,
+   "n_faces": 176480,
+   "tiling": true
+  },
+  "multiplier": {
+   "m_zero_on_faces_x=1": true,
+   "m_normal_component_zero_on_symmetry_planes": true,
+   "m_permutation_equivariant (informational)": true
+  },
+  "harmonic": {
+   "homogeneous": true,
+   "harmonic": true,
+   "parity": true,
+   "sphere_orthogonal_with_nu": true,
+   "dim_2d_plus_1": true,
+   "pmax": 4,
+   "all": true
+  },
+  "balls": {
+   "R_is_dist": true,
+   "r_le_R": true,
+   "Rp_lt_R": true,
+   "beta_pos": true,
+   "all": true
+  },
+  "red_refinement_tiling": true,
+  "pieces": {
+   "n": 1782878,
+   "per_level": [
+    48580,
+    98762,
+    1629654,
+    5834,
+    48
+   ]
+  },
+  "weights": {
+   "n_weights": 697772,
+   "all_pd": true,
+   "min_eig_float": 9.60925298220584e-05,
+   "kappa0_dyadic_num_2pow50": "979532918953082",
+   "min_eig_at": {
+    "tet": 43712,
+    "level": 2,
+    "centroid": [
+     0.5898,
+     0.1543,
+     0.1816
+    ],
+    "phi_min": 0.6637513991000339,
+    "rho_up": 0.005086335985230142,
+    "min_eig_without_rho": 0.005180416895981682
+   },
+   "kappa0_minus_max_lam_W": -1.8831697848551583,
+   "max_b00": 10402.532545739994,
+   "mean_lamc_where_psi": 0.8226361221497213
+  },
+  "Phi_low_max": 1.9462281419828726,
+  "rho_up_max": 0.006901690666383524
+ },
+ "classes": {},
+ "CERTIFIED": false,
+ "refused": "build only (diagnostic run)",
+ "wall_s": 108.198397397995,
+ "peak_rss_gb": 4.657536
+}

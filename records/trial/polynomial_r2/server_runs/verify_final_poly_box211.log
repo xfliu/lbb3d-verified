@@ -1,0 +1,12 @@
+box211 d=4 sym=[0, 1, 1] admissible=True kappa>=0.847149067432 beta<=0.276451562275 matches_stored=True
+box211 d=8 sym=[0, 1, 1] admissible=True kappa>=0.855591513896 beta<=0.268708472238 matches_stored=True
+box211 d=12 sym=[0, 1, 1] admissible=True kappa>=0.856431780102 beta<=0.267925567927 matches_stored=True
+box211 d=16 sym=[0, 1, 1] admissible=True kappa>=0.856668780769 beta<=0.267704332456 matches_stored=True
+box211 d=20 sym=[0, 1, 1] admissible=True kappa>=0.856760501669 beta<=0.267618663710 matches_stored=True
+box211 d=24 sym=[0, 1, 1] admissible=True kappa>=0.856816484469 beta<=0.267566361424 matches_stored=True
+box211 d=28 sym=[0, 1, 1] admissible=True kappa>=0.856855017310 beta<=0.267530355932 matches_stored=True
+box211 d=30 sym=[0, 1, 1] admissible=True kappa>=0.856869225205 beta<=0.267517078703 matches_stored=True
+box211 d=32 sym=[0, 1, 1] admissible=True kappa>=0.856879008737 beta<=0.267507935643 matches_stored=True
+box211 d=34 sym=[0, 1, 1] admissible=True kappa>=0.856883967427 beta<=0.267503301450 matches_stored=True
+box211 d=36 sym=[0, 1, 1] admissible=True kappa>=0.856891919755 beta<=0.267495869356 matches_stored=True
+DONE_MARKER verify 3.3s

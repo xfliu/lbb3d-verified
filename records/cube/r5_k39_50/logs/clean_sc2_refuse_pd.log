@@ -1,0 +1,5 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[   106.6s] pieces: 24502938 (levels [16704, 14808, 499320, 21317082, 2655024]) (102 s)
+[   190.4s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 307/400 (min eigenvalue -5.116e-04)
+[   190.5s] wrote sc2_refuse_pd.json

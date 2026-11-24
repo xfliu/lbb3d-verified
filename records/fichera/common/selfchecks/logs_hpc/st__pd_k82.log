@@ -1,0 +1,28 @@
+[    13.0s] exact data checks passed (5 s)
+[    25.3s] W_T exact -> W_up (12 s)
+[   309.8s] pieces: 6327762 (levels [94968, 285738, 5947056]) (284 s)
+[   476.3s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 41/50 (min eigenvalue -6.875e-02)
+[   476.7s] wrote pd_k82.json
+	Command being timed: "/mnt/ssd2T-2/lbbcert/env/bin/python /mnt/ssd2T-2/lbbFichera/code/certF/lc_cert2.py build --data ../d6/G2.npz --mu 2 --cref 0 --kappa0 41/50 --procs 16 --classes Q0 --lr 2 --lmaxc 2 --lmax 2 --epsc 0.15 --out pd_k82.json"
+	User time (seconds): 6778.11
+	System time (seconds): 21.82
+	Percent of CPU this job got: 1425%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:57.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6965472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4427394
+	Voluntary context switches: 148358
+	Involuntary context switches: 9548
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

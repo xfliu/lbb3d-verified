@@ -1,0 +1,10 @@
+fa851496b59c104c4075010068ae8f78c815486c9a74a5dce332a4b84a9c59b4  ../c85/fichera_G2.npz
+57413eb0cfd235ba9532ba1eaf145de36191bcc9e3c21f33eb4dccf7b792b855  ../c85/corr_c85_Q0.npz
+824d7e2e32edec8bef4620a9327729a6d5e72221a3441a5e9bb40ed5f4aff625  ../o5/corr_G2_Q0_k85_c3.npz
+258c689800a8c3a38084742d427a05bdc1630123862561a42aef412c445f64b1  ../o5/corr_G2_S1_k85_c3.npz
+a27950129dafc318c743a0e019ce9c2fa9dba8ebf026ed657fe14197f9c34642  /home/xfliu/App/lbbFichera/code/certF/lc_cert.py
+3be970e4498ee201cae2da3cc7e9a9fec25c362ee990060c691c3e8e6e8fc97c  /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py
+9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2  /home/xfliu/App/lbbFichera/code/certF/lc_core.py
+e42b7eb2e4602f42c0fc9c0df360a3570d1b4e8560a0aa376d08294dad6d81fd  /home/xfliu/App/lbbFichera/code/certF/lc_dom.py
+fb212c571f7c18610318c5a0005a79eafbf2461801e49f5d1c021f4e44840c4f  /home/xfliu/App/lbbFichera/code/certF/lc_geom.py
+ec322a7dcf1d7041d90ea69846a4a69bc06f53bbb3929fa1c27ce728972586d0  /home/xfliu/App/lbbFichera/code/certF/lc_mc.py

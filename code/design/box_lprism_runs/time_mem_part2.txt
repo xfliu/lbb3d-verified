@@ -1,0 +1,63 @@
+r1/B1_kuhn_r256_k87.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:42.62 	Maximum resident set size (kbytes): 2041132 
+r1/B2_kuhn_r256s2_k87.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03:42 	Maximum resident set size (kbytes): 5444600 
+r1/B3_con16_k87.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 44:25.42 	Maximum resident set size (kbytes): 6908800 
+r1/B4_kuhn_r256_k86.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 12:53.94 	Maximum resident set size (kbytes): 2039552 
+
+
+
+r10/B16_kq2.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:50.70 	Maximum resident set size (kbytes): 4747676 
+r10/B16_kq2_nt3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:23.21 	Maximum resident set size (kbytes): 6796236 
+r10/B16_kq4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 37:31.84 	Maximum resident set size (kbytes): 41317824 
+
+r11/L4_kq2.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:46:25 	Maximum resident set size (kbytes): 43325876 
+r11/L6_kq2.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 33:34.58 	Maximum resident set size (kbytes): 20252620 
+
+r12/B20_all_hc64.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:35.68 	Maximum resident set size (kbytes): 9416500 
+r12/B20_hc64_q3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:57.96 	Maximum resident set size (kbytes): 9028268 
+r12/B20_kq2.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 18:36.13 	Maximum resident set size (kbytes): 21012008 
+
+r13/L6_kq4_001.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:53:48 	Maximum resident set size (kbytes): 114829108 
+r13/L7_fine_p3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:48:10 	Maximum resident set size (kbytes): 41275208 
+
+r14/L6_kq2_hi.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 31:49.27 	Maximum resident set size (kbytes): 20251908 
+
+
+r15/L7_hi_001.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:49.97 	Maximum resident set size (kbytes): 28608056 
+
+r2/B5_k86_cap02_loss20_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:20.90 	Maximum resident set size (kbytes): 2041344 
+r2/B6_k86_cap02_loss20_p3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:36.15 	Maximum resident set size (kbytes): 2041304 
+r2/B7_B1design_point.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:05.43 	Maximum resident set size (kbytes): 2001488 
+r2/B8_k86_cap02_loss100_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:18.31 	Maximum resident set size (kbytes): 2041576 
+r2/B9_k86_cap01_loss20_p4_th6.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:58.29 	Maximum resident set size (kbytes): 1932768 
+
+r3/B10_k86_cap02_loss20_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:02.01 	Maximum resident set size (kbytes): 4582996 
+r3/B11_k86_cap05_loss20_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 22:26.44 	Maximum resident set size (kbytes): 4582480 
+r3/B12_k86_cap02_loss100_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:19.34 	Maximum resident set size (kbytes): 3631240 
+r3/B13_k86_cap02_loss20_p4_th6.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 23:43.63 	Maximum resident set size (kbytes): 4598476 
+r3/B14_k87_cap05_loss20_p4.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:33.39 	Maximum resident set size (kbytes): 3933924 
+r3/B15_k86_cap02_loss20_p5.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 36:43.97 	Maximum resident set size (kbytes): 6155508 
+
+r4/B12_hc16.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:44.53 	Maximum resident set size (kbytes): 2040288 
+r4/B12_q3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 26:05.69 	Maximum resident set size (kbytes): 4360408 
+r4/B16_prune05.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:54.11 	Maximum resident set size (kbytes): 2043644 
+r4/B17_prune05_hc64.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 23:00.40 	Maximum resident set size (kbytes): 10924452 
+r4/B18_prune10.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:25.96 	Maximum resident set size (kbytes): 2042652 
+
+
+
+
+
+r6/B16_graded512_hmax64.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:05.33 	Maximum resident set size (kbytes): 14691532 
+r6/B16_hc128.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 33:15.07 	Maximum resident set size (kbytes): 59757736 
+r6/B16_hc64_all.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:33.41 	Maximum resident set size (kbytes): 10496288 
+r6/B16_hc64_q3.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 12:50.43 	Maximum resident set size (kbytes): 9256092 
+r6/B19_k85_prune05_hc64.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 22:06.08 	Maximum resident set size (kbytes): 12046328 
+
+r7/L3b.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:01:42 	Maximum resident set size (kbytes): 3476544 
+
+r7/L6_k905_p4_pr15.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:34:12 	Maximum resident set size (kbytes): 25667984 
+
+r8/B16_graded1024_hmax96.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 35:49.06 	Maximum resident set size (kbytes): 53212708 
+
+r9/B20_fine_r512_h32.log 	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:02.08 	Maximum resident set size (kbytes): 9307512 
+

@@ -1,0 +1,3 @@
+cube d=44 sym=[0, 1, 1] admissible=True kappa>=0.741942114914 beta<=0.359205989014 matches_stored=True
+cube d=48 sym=[0, 1, 1] admissible=True kappa>=0.743070318916 beta<=0.358419922078 matches_stored=True
+DONE_MARKER verify 8.4s

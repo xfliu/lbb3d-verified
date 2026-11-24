@@ -1,0 +1,23 @@
+23:51:03 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7667290824767068, 'status': None, 'seconds': 15.225958585739136, 'error': ''}
+23:51:35 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7670744182574134, 'status': None, 'seconds': 32.064491510391235, 'error': ''}
+23:52:30 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620914644, 'status': None, 'seconds': 55.00111126899719, 'error': ''}
+23:53:38 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620924467, 'status': None, 'seconds': 67.61109828948975, 'error': ''}
+23:55:07 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620923716, 'status': None, 'seconds': 88.46796774864197, 'error': ''}
+23:56:54 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620927931, 'status': None, 'seconds': 107.57903909683228, 'error': ''}
+23:58:40 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.7672045620461622, 'status': None, 'seconds': 105.92548489570618, 'error': ''}
+00:00:31 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_conv', 'n': None, 'tau': 0.0, 'U_post': None, 'kappa1': 0.767204562045002, 'status': None, 'seconds': 110.6659107208252, 'error': ''}
+00:01:33 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 0.05, 'U_post': None, 'kappa1': 0.7670137510666897, 'status': None, 'seconds': 62.29998707771301, 'error': ''}
+00:02:36 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 0.1, 'U_post': None, 'kappa1': 0.7664421019269657, 'status': None, 'seconds': 62.94537162780762, 'error': ''}
+00:03:40 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 0.25, 'U_post': None, 'kappa1': 0.7624733980876482, 'status': None, 'seconds': 63.50123882293701, 'error': ''}
+00:04:43 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 0.5, 'U_post': None, 'kappa1': 0.7487641224631965, 'status': None, 'seconds': 62.847939014434814, 'error': ''}
+00:05:44 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 0.75, 'U_post': None, 'kappa1': 0.7275002518828773, 'status': None, 'seconds': 61.205220222473145, 'error': ''}
+00:06:50 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 1, 'U_post': None, 'kappa1': 0.7010005726917904, 'status': None, 'seconds': 65.81181836128235, 'error': ''}
+00:07:54 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 1.25, 'U_post': None, 'kappa1': 0.6725875883937514, 'status': None, 'seconds': 64.10837626457214, 'error': ''}
+00:08:57 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 1.5, 'U_post': None, 'kappa1': 0.6474047855945744, 'status': None, 'seconds': 63.488208293914795, 'error': ''}
+00:09:57 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 1.75, 'U_post': None, 'kappa1': 0.6349321736221176, 'status': None, 'seconds': 59.402409076690674, 'error': ''}
+00:10:58 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 2, 'U_post': None, 'kappa1': 0.6331183339828284, 'status': None, 'seconds': 61.45596790313721, 'error': ''}
+00:11:59 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 2.5, 'U_post': None, 'kappa1': 0.6325313358345566, 'status': None, 'seconds': 60.641416788101196, 'error': ''}
+00:13:03 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 3, 'U_post': None, 'kappa1': 0.6323659567354334, 'status': None, 'seconds': 64.08811283111572, 'error': ''}
+00:14:04 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 4, 'U_post': None, 'kappa1': 0.6322136380467003, 'status': None, 'seconds': 60.64494585990906, 'error': ''}
+00:15:07 {'kind': 'trefftz', 'cone': 'octant', 'tag': 'oct_tau', 'n': None, 'tau': 5, 'U_post': None, 'kappa1': 0.6316863913536668, 'status': None, 'seconds': 63.30415439605713, 'error': ''}
+ALL_DONE

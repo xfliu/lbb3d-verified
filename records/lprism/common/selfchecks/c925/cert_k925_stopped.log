@@ -1,0 +1,10 @@
+[     1.8s] exact data checks passed (1 s)
+[     4.7s] W_T exact -> W_up (3 s)
+[    65.6s] pieces: 5710774 (levels [0, 359272, 508761, 4779037, 63704]) (61 s)
+[   154.6s] weights: {"n_weights": 1404904, "all_pd": true, "min_eig_float": 0.010698316574659257, "kappa0_dyadic_num_2pow50": "1041457413829427", "min_eig_at": {"tet": 41368, "level": 4, "centroid": [-0.3145, -0.2529, 0.0615], "phi_min": 1.7760329554686296, "rho_up": 0.01635635008788786, "min_eig_without_rho": 0.026891796956558172}, "kappa0_minus_max_lam_W": -2.120750140436968, "min_eig_by_location": {"reentrant_edge": 0.030105001670354334, "reentrant_end_vertex": 0.03011215837807896, "convex_edges": 0.030104704447140425, "convex_vertices": 0.03010480521519882, "elsewhere": 0.010698316574659257}, "max_b00": 92.55569326571792, "mean_lamc_where_psi": 0.8947781243467292} (82 s)
+[   260.5s] class (0, 0, 0, 0): corrector space 2756741 dofs (60 s)
+[   943.3s] class (0, 0, 0, 0) oracle: chunk assembly done (683 s)
+[  1073.6s] class (0, 0, 0, 0) oracle: 2590175 free dofs (4465 tied), nnz 286484687 (813 s)
+[  1716.0s] factor+solve 607 s, relative residual 3.70e-14
+[  1722.8s] class (0, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.07638 (not a bound)
+[  2086.4s] class (0, 0, 0, 0) oracle done: N 208, ndof 2756741, scale 2^-55 -> corr_c925_0000.npz

@@ -1,0 +1,12 @@
+{
+ "cls": "110",
+ "kappa0": "769/1000",
+ "mu": 2,
+ "points": 30496896,
+ "lam_true_MC": 0.7907414440085287,
+ "lam_cert_main_plus_rim": 0.8359383916680869,
+ "lam_min_certMR_minus_true": 8.263361773324638e-07,
+ "lam_max_certMR_minus_true": 0.04546540120685198,
+ "rel_frob_diff": 0.05534737329277918,
+ "time_s": 193.57076692581177
+}

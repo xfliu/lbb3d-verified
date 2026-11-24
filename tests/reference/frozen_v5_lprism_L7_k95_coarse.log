@@ -1,0 +1,6 @@
+[     2.0s] exact data checks passed (1 s)
+[     5.3s] W_T exact -> W_up (3 s)
+[   219.4s] pieces: 67801 (levels [61409, 6392]) (214 s)
+[   439.5s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 19/20 (min eigenvalue -3.791e-01)
+[   439.5s] wrote frozen_v5_lprism_L7_k95_coarse.json
+WALL 439.76 RSS 262448

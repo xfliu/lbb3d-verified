@@ -1,0 +1,29 @@
+[    11.9s] exact data checks passed (4 s)
+[    21.7s] W_T exact -> W_up (10 s)
+[   451.6s] pieces: 6099534 (levels [97410, 300018, 5674011, 18999, 9096]) (429 s)
+[   832.8s] weights: {"n_weights": 2528252, "all_pd": true, "min_eig_float": 2.2271780997765765e-05, "kappa0_dyadic_num_2pow50": "957014920816230", "min_eig_at": {"tet": 113443, "level": 2, "centroid": [-0.4414, -0.1211, 0.4297], "phi_min": 1.7250338478796134, "rho_up": 0.0207292373245556, "min_eig_without_rho": 0.020412333123314044}, "kappa0_minus_max_lam_W": -2.380377858742194, "min_eig_by_location": {"reentrant_edges": 0.020113069561055002, "fichera_vertex": 0.02388106436467436, "convex_edges": 0.02011267226970883, "convex_vertices": 0.020112689998342537, "elsewhere": 2.2271780997765765e-05}, "max_b00": 44173.09622820081, "mean_lamc_where_psi": 0.8050237684396194} (381 s)
+[   833.3s] build only (diagnostic run)
+[   833.3s] wrote pd_F2_k85.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py build --data ../d4/F2.npz --kappa0 85/100 --procs 8 --cref 0 --classes Q0 --lr 2 --lmaxc 3 --lmax 4 --epsc 0.15 --mu 2 --out pd_F2_k85.json"
+	User time (seconds): 6246.42
+	System time (seconds): 37.32
+	Percent of CPU this job got: 753%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:53.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7415064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7502496
+	Voluntary context switches: 138506
+	Involuntary context switches: 10232
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

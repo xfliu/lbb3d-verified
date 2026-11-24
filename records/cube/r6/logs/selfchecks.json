@@ -1,0 +1,194 @@
+{
+ "sc1_n16_lower": {
+  "kappa0": "383602280953/500000000000",
+  "data": "rec.npz",
+  "refused": "CHECK FAILED: refused: kappa0 = 383602280953/500000000000 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)",
+  "lam": {},
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc1_n32_lower": {
+  "kappa0": "383602280953/500000000000",
+  "data": "tight.npz",
+  "refused": "CHECK FAILED: refused: kappa0 = 383602280953/500000000000 is not above the enclosed lower bound 383602280953/500000000000 of kappa(cube)",
+  "lam": {},
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc2_n16_belowfloor": {
+  "kappa0": "96/125",
+  "data": "rec.npz",
+  "refused": "refused: B_P (hence C') is not positive definite on every piece at kappa0 = 96/125 (min eigenvalue -1.164e-05)",
+  "lam": {},
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc2_n32_belowfloor": {
+  "kappa0": "1919/2500",
+  "data": "tight.npz",
+  "refused": "refused: B_P (hence C') is not positive definite on every piece at kappa0 = 1919/2500 (min eigenvalue -4.464e-05)",
+  "lam": {},
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc3_nearfloor_k7681_c000": {
+  "kappa0": "7681/10000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "000": 0.579795293616269
+  },
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc3_nearfloor_k7681_c100": {
+  "kappa0": "7681/10000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "100": 0.7118701746909104
+  },
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc3_nearfloor_k7681_c110": {
+  "kappa0": "7681/10000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "110": 0.8887352731190071
+  },
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc3_nearfloor_k7681_c111": {
+  "kappa0": "7681/10000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "111": 0.65969703150589
+  },
+  "certified": false,
+  "corrupt": 0.0
+ },
+ "sc4_corrupt_k7685_c000": {
+  "kappa0": "1537/2000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "000": 2513158.0440819436
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k7685_c100": {
+  "kappa0": "1537/2000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "100": 10096536.344054202
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k7685_c110": {
+  "kappa0": "1537/2000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "110": 164184156.4682251
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k7685_c111": {
+  "kappa0": "1537/2000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "111": 163301759.627986
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k769_c000": {
+  "kappa0": "769/1000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "000": 1383378.2977545096
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k769_c100": {
+  "kappa0": "769/1000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "100": 5557189.976371624
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k769_c110": {
+  "kappa0": "769/1000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "110": 90488643.1455412
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_k769_c111": {
+  "kappa0": "769/1000",
+  "data": "rec.npz",
+  "refused": null,
+  "lam": {
+   "111": 90134807.05371201
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_n32_k7685_c000": {
+  "kappa0": "1537/2000",
+  "data": "tight.npz",
+  "refused": null,
+  "lam": {
+   "000": 21689400.575128138
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_n32_k7685_c100": {
+  "kappa0": "1537/2000",
+  "data": "tight.npz",
+  "refused": null,
+  "lam": {
+   "100": 88216202.66321535
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_n32_k7685_c110": {
+  "kappa0": "1537/2000",
+  "data": "tight.npz",
+  "refused": null,
+  "lam": {
+   "110": 1406492508.1631806
+  },
+  "certified": false,
+  "corrupt": 0.01
+ },
+ "sc4_corrupt_n32_k7685_c111": {
+  "kappa0": "1537/2000",
+  "data": "tight.npz",
+  "refused": null,
+  "lam": {
+   "111": 1418750731.718414
+  },
+  "certified": false,
+  "corrupt": 0.01
+ }
+}

@@ -1,0 +1,41 @@
+# kappa(Om_F) <= 169/200 and <= 17/20 certificates (data G2): sha256 of all inputs (data, verifier, correctors) and outputs
+# exact data (design G2); delivered as lbb3d_fichera_design_G2.npz; server copies ssh:waseda-hpc:~/App/lbbFichera/work/c85/fichera_G2.npz and .../c845/fichera_G2.npz (ssh:hpc /mnt/ssd2T-2/lbbFichera/work/d5/G2.npz, d6/G2.npz)
+fa851496b59c104c4075010068ae8f78c815486c9a74a5dce332a4b84a9c59b4  fichera_G2.npz
+# verifier (certF), ssh:waseda-hpc:~/App/lbbFichera/code/certF/ (identical copies on ssh:hpc:/mnt/ssd2T-2/lbbFichera/code/certF/); same in both runs
+a27950129dafc318c743a0e019ce9c2fa9dba8ebf026ed657fe14197f9c34642  lc_cert.py
+3be970e4498ee201cae2da3cc7e9a9fec25c362ee990060c691c3e8e6e8fc97c  lc_cert2.py
+9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2  lc_core.py
+e42b7eb2e4602f42c0fc9c0df360a3570d1b4e8560a0aa376d08294dad6d81fd  lc_dom.py
+fb212c571f7c18610318c5a0005a79eafbf2461801e49f5d1c021f4e44840c4f  lc_geom.py
+ec322a7dcf1d7041d90ea69846a4a69bc06f53bbb3929fa1c27ce728972586d0  lc_mc.py
+# correctors of 169/200 (stay on the server): ssh:waseda-hpc:~/App/lbbFichera/work/c845/ (copied from o7/corr_G2_{Q0,S1}_k845_lr2.npz)
+f7710e1e01c0d03faed95c977e8972a0f15075a62a628e7d9e134d0215628256  corr_c845_Q0.npz   (3333669346 bytes)
+57e035e10529089cd343f4c7655b693d71f5e08ced905ac830ebc6ca7f300483  corr_c845_S1.npz   (458944206 bytes)
+# correctors of 17/20 (stay on the server): ssh:waseda-hpc:~/App/lbbFichera/work/c85/ (copied from o6/corr_G2_{Q0,S1}_k85_100_c4.npz)
+57413eb0cfd235ba9532ba1eaf145de36191bcc9e3c21f33eb4dccf7b792b855  corr_c85_Q0.npz   (3333286866 bytes)
+95c166359a62863f97dd64b2a489d11d520da13d86cd3de0e128a2b4f490386f  corr_c85_S1.npz   (458865053 bytes)
+# correctors of the corrupted-corrector test (17/20, coarse-piece configuration, same data): ssh:waseda-hpc:~/App/lbbFichera/work/o5/
+824d7e2e32edec8bef4620a9327729a6d5e72221a3441a5e9bb40ed5f4aff625  corr_G2_Q0_k85_c3.npz   (3333957839 bytes)
+258c689800a8c3a38084742d427a05bdc1630123862561a42aef412c445f64b1  corr_G2_S1_k85_c3.npz   (458867760 bytes)
+# Gram matrices written by the certificates (stay on the server)
+0582d51ccebaf8c59f25e18fe749c70c78f73c526c3260cb55f12d43b4b21633  c845/cert_k845_GQ0.npz
+bca0db3d3b7025051723b909dc796f268b0549aa4407d2268881ae378443ec3c  c845/cert_k845_GS1.npz
+de661614d31e567daf891a4258fe145fc69878fa95d8d6cd201e1b29c7bb5f96  c85/cert_k85_GQ0.npz
+e03f8a4adfb51e31524560d0bc44cdd5d024561ca79ccbb699e582d8156e0266  c85/cert_k85_GS1.npz
+# outputs (delivered)
+882763895fbf71924d034327a2960007f63641ad9f040d40fa555efd1b655c0b  lbb3d_cert_fichera_k845.json   (= c845/cert_k845.json)
+b559dbbb78944338d27fc38de78e259a5aec8112359c30964f7924794d8d132b  lbb3d_cert_fichera_k845.log   (= c845/cert_k845.log)
+2c9d1fc0d87c51efd469c7c7f42a8a0bd9d9733c1b5c453c62cb7322e7a9d9e0  lbb3d_cert_fichera_k85.json   (= c85/cert_k85.json)
+3eabc0595441981bad4fb5f8296787448fad40ac44c4ce3397b5e27b0ff5100a  lbb3d_cert_fichera_k85.log   (= c85/cert_k85.log)
+# Monte Carlo outputs
+b903896537e378156939c7ca168eca7fa34e2cbf7da807c0c1481244b52f6832  sc85/mc_k85_Q0_s11.json
+2f3012f8e51fe1559fa1d0c67164757d8e50c17a2c21c2f3a38634073a6ca675  sc85/mc_k85_Q0_s12.json
+a1c05540139ee72fea43aee62d78398af4dfe8a00c3144cc15ef3ea7b2e791d2  sc845/mc_k845_Q0_s11.json
+ff699c1ed904337d07db443bf18aad2202b8c1cf09e35f214572d1112a99c73f  sc845/mc_k845_Q0_s12.json
+# corrupted-corrector test (17/20, data G2; ssh:waseda-hpc ~/App/lbbFichera/work/sc85/)
+1b4d2d62f61e0e011465c1f5fc0c1c79ce5481cf3ca3e9224c76f42464417cb9  sc85/corrupt_k85.json
+cc733ae8e4f0ea05fefb48ab17a9d67ada88dd5dae57973f8eb51d7499d41cb0  sc85/corrupt_k85.log
+# code bundle, diff, group-algebra check (unchanged from version 1)
+79d52af8471c76b1cbcc0af28e2dc0005b65d6737087dcfd9424a45dd9d14c4e  lbb3d_fichera_code.tgz
+c2ae479ae12a474514f435fec6e091dea15effcf1f2c46d2707247c3e423561d  lbb3d_fichera_certifier_changes.diff
+f09c0e831d351c456144da0327d27e20d4eb2b1eb89f1f56aa9aa2d81c7eb305  s3_identity_check.py

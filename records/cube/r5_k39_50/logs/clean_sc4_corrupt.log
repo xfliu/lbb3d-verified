@@ -1,0 +1,8 @@
+[     1.4s] exact data checks passed (1 s)
+[     4.5s] W_T exact -> W_up (3 s)
+[    63.9s] pieces: 1635660 (levels [57084, 14796, 552252, 486024, 525504]) (59 s)
+[   135.5s] weights: {"n_weights": 466428, "all_pd": true, "min_eig_float": 0.011988360082088617, "kappa0_dyadic_num_2pow50": "878201927337246", "min_eig_at": {"tet": 22, "level": 0, "centroid": [0.9062, 0.9998, 1.0], "phi_min": -1e-300, "rho_up": 1e-300, "min_eig_without_rho": 0.011988360082088617}, "kappa0_minus_max_lam_W": -3.8845557678476483, "max_b00": 83.30373330742586, "mean_lamc_where_psi": 0.8434390223589824} (72 s)
+[  2029.8s] class (1, 1, 0) Gram: 754510380 points, 984696 rim pieces, eps_main 1.54e-03, eps_rim 8.07e-05, delta 7.870e-02 (1796 s, peak 5.0 GB)
+[  2030.0s] class (1, 1, 0) final: {"lambda_up": 9868422.459219055, "lambda_float": 9868422.224560004, "lam_matrix_up": 9868422.224560112, "shift": 0.23465894317286207, "t": 0.0001, "eps_main": 0.0015410995525729132, "eps_rim": 8.068901729310515e-05, "eps_delta": 2.6392486934556153e-12, "lam_main": 9532672.907720251, "lam_rim": 341457.0888513847, "lam_delta": 0.003033187531755733, "lam_main_plus_rim": 9868372.193694469, "certified": false, "delta_trace_bound": 0.07869800785415468, "N": 135, "ndof": 392985, "points": 754510380, "rim_pieces": 984696, "gram_time_s": 1795.6136858463287, "final_time_s": 0.1828784942626953}
+[  2030.4s] RESULT: NOT CERTIFIED kappa(cube) <= 39/50
+[  2030.4s] wrote sc4_corrupt.json

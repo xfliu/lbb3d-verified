@@ -1,0 +1,28 @@
+[     2.1s] exact data checks passed (2 s)
+[     5.2s] W_T exact -> W_up (3 s)
+[   201.8s] pieces: 5780564 (levels [0, 358385, 510360, 4819509, 91654, 656]) (196 s)
+[   319.6s] refused: B_P (hence C') is not positive definite on every piece at kappa0 = 4567/5000 (min eigenvalue -9.017e-04)
+[   320.0s] wrote pd_4567_5000.json
+	Command being timed: "/home/xfliu/App/lbbLcert/env/bin/python /home/xfliu/App/lbbLcert/work/v5/certL/lc_cert2.py build --pdtest 1 --data ../lprism_L7.npz --kappa0 4567/5000 --procs 8 --diag 1 --cref 1 --lr 3 --lmaxc 4 --lmax 5 --epsc 0.03 --mu 2 --out pd_4567_5000.json"
+	User time (seconds): 2283.42
+	System time (seconds): 24.49
+	Percent of CPU this job got: 719%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:20.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5999884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3336421
+	Voluntary context switches: 71255
+	Involuntary context switches: 3261
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

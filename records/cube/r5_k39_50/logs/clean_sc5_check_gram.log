@@ -1,0 +1,3 @@
+[check_gram] 12 tets, 600 pieces (376 rim), 295030 points, eps 8.3e-15 1.4e-13 1.4e-18  (252 s)
+[check_gram] (1) certified kernel vs same integrand with GM s=9: max rel entry diff 3.73e-13  (897 s)
+[check_gram] RESULT {"tets": 12, "pieces": 600, "rim_pieces": 376, "cls": "110", "kappa0": "39/50", "mu": 2, "t": 0.0223872113856834, "rel_diff_same_integrand": 3.7256801823073107e-13, "lam_max_true": 4.058703432625231e-05, "lam_max_bound": 4.369747103615249e-05, "lam_min_bound_minus_true": 1.731893829891022e-13, "lam_min_rel": 4.267111058101643e-09, "lam_max_main_plus_rim_minus_true": 1.7511637139440985e-06, "lam_min_main_plus_rim_minus_true": -7.846174134362814e-10, "n_mc_per_tet": 400000, "time_s": 2355.2906019687653}

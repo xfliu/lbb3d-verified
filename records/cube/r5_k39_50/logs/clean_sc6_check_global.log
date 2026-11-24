@@ -1,0 +1,25 @@
+[check_global] RESULT {"cls": "110", "kappa0": "39/50", "mu": 2, "points": 30496896, "lam_true_MC": 0.7360559861963583, "lam_cert_main_plus_rim": 0.7745720618188829, "lam_min_certMR_minus_true": 6.918895873959638e-07, "lam_max_certMR_minus_true": 0.03873246961315267, "rel_frob_diff": 0.05004832751546566, "time_s": 71.10333633422852}
+	Command being timed: "/mnt/ssd2T-2/lbb2d_poly/env/bin/python check_global.py rec.npz 39/50 110 corrM2_110.npz 30000000 16 2 29 cert_k78_G110.npz"
+	User time (seconds): 1966.54
+	System time (seconds): 41.14
+	Percent of CPU this job got: 2546%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:18.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1009816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5082442
+	Voluntary context switches: 1929
+	Involuntary context switches: 3242
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CG_DONE

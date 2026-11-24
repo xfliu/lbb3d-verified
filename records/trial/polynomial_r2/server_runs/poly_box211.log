@@ -1,0 +1,278 @@
+[box211] d= 1 class=(0, 0, 0) dim=    2 ritz=-1.000000000000 second=-1.0 condM=1.00e+00
+[box211] d= 1 class=(0, 0, 1) dim=    1 ritz=-1.000000000000 second=None condM=1.00e+00
+[box211] d= 1 class=(0, 1, 0) dim=    1 ritz=-1.000000000000 second=None condM=1.00e+00
+[box211] d= 1 class=(0, 1, 1) dim=    2 ritz=0.777777777778 second=-1.0 condM=1.00e+00
+[box211] d= 1 class=(1, 0, 0) dim=    1 ritz=-1.000000000000 second=None condM=1.00e+00
+[box211] d= 1 class=(1, 0, 1) dim=    2 ritz=0.111111111111 second=-1.0 condM=1.00e+00
+[box211] d= 1 class=(1, 1, 0) dim=    2 ritz=0.111111111111 second=-1.0 condM=1.00e+00
+[box211] d=1 done in 0.0s
+[box211] d= 2 class=(0, 0, 0) dim=    2 ritz=-1.000000000000 second=-1.0 condM=1.00e+00
+[box211] d= 2 class=(0, 0, 1) dim=    4 ritz=0.342875731945 second=-1.0 condM=1.00e+00
+[box211] d= 2 class=(0, 1, 0) dim=    4 ritz=0.342875731945 second=-0.9999999999999999 condM=1.00e+00
+[box211] d= 2 class=(0, 1, 1) dim=    2 ritz=0.777777777778 second=-1.0 condM=1.00e+00
+[box211] d= 2 class=(1, 0, 0) dim=    4 ritz=0.448275862069 second=-0.9999999999999998 condM=1.00e+00
+[box211] d= 2 class=(1, 0, 1) dim=    2 ritz=0.111111111111 second=-1.0 condM=1.00e+00
+[box211] d= 2 class=(1, 1, 0) dim=    2 ritz=0.111111111111 second=-1.0 condM=1.00e+00
+[box211] d= 2 class=(1, 1, 1) dim=    4 ritz=0.245283018868 second=-0.3793103448275861 condM=1.00e+00
+[box211] d=2 done in 0.0s
+[box211] d= 3 class=(0, 0, 0) dim=    6 ritz=0.486140105171 second=-1.0 condM=1.00e+00
+[box211] d= 3 class=(0, 0, 1) dim=    4 ritz=0.342875731945 second=-1.0 condM=1.00e+00
+[box211] d= 3 class=(0, 1, 0) dim=    4 ritz=0.342875731945 second=-0.9999999999999999 condM=1.00e+00
+[box211] d= 3 class=(0, 1, 1) dim=    6 ritz=0.847149067432 second=-0.15610550923254166 condM=1.00e+00
+[box211] d= 3 class=(1, 0, 0) dim=    4 ritz=0.448275862069 second=-0.9999999999999998 condM=1.00e+00
+[box211] d= 3 class=(1, 0, 1) dim=    6 ritz=0.549695214274 second=0.28010523799697634 condM=1.00e+00
+[box211] d= 3 class=(1, 1, 0) dim=    6 ritz=0.549695214274 second=0.2801052379969762 condM=1.00e+00
+[box211] d= 3 class=(1, 1, 1) dim=    4 ritz=0.245283018868 second=-0.3793103448275861 condM=1.00e+00
+[box211] d=3 done in 0.0s
+[box211] d= 4 class=(0, 0, 0) dim=    6 ritz=0.486140105171 second=-1.0 condM=1.00e+00
+[box211] d= 4 class=(0, 0, 1) dim=    9 ritz=0.595179619745 second=0.15397236843573928 condM=1.00e+00
+[box211] d= 4 class=(0, 1, 0) dim=    9 ritz=0.595179619745 second=0.15397236843574033 condM=1.00e+00
+[box211] d= 4 class=(0, 1, 1) dim=    6 ritz=0.847149067432 second=-0.15610550923254166 condM=1.00e+00
+[box211] d= 4 class=(1, 0, 0) dim=    9 ritz=0.537642760404 second=0.3871889921984155 condM=1.00e+00
+[box211] d= 4 class=(1, 0, 1) dim=    6 ritz=0.549695214274 second=0.28010523799697634 condM=1.00e+00
+[box211] d= 4 class=(1, 1, 0) dim=    6 ritz=0.549695214274 second=0.2801052379969762 condM=1.00e+00
+[box211] d= 4 class=(1, 1, 1) dim=    9 ritz=0.595536560297 second=0.3827158377157933 condM=1.00e+00
+[box211] d=4 EXACT: admissible=True kappa>=0.847149067432 beta<=0.276451562275  (exact-float diff -7.77e-16)
+[box211] d=4 done in 0.0s
+[box211] d= 5 class=(0, 0, 0) dim=   12 ritz=0.592827242911 second=0.2520742050757091 condM=1.00e+00
+[box211] d= 5 class=(0, 0, 1) dim=    9 ritz=0.595179619745 second=0.15397236843573928 condM=1.00e+00
+[box211] d= 5 class=(0, 1, 0) dim=    9 ritz=0.595179619745 second=0.15397236843574033 condM=1.00e+00
+[box211] d= 5 class=(0, 1, 1) dim=   12 ritz=0.854334797961 second=0.5101430386553645 condM=1.00e+00
+[box211] d= 5 class=(1, 0, 0) dim=    9 ritz=0.537642760404 second=0.3871889921984155 condM=1.00e+00
+[box211] d= 5 class=(1, 0, 1) dim=   12 ritz=0.618213466865 second=0.43447149463533086 condM=1.00e+00
+[box211] d= 5 class=(1, 1, 0) dim=   12 ritz=0.618213466865 second=0.43447149463533136 condM=1.00e+00
+[box211] d= 5 class=(1, 1, 1) dim=    9 ritz=0.595536560297 second=0.3827158377157933 condM=1.00e+00
+[box211] d=5 done in 0.0s
+[box211] d= 6 class=(0, 0, 0) dim=   12 ritz=0.592827242911 second=0.2520742050757091 condM=1.00e+00
+[box211] d= 6 class=(0, 0, 1) dim=   16 ritz=0.642639103627 second=0.37214794522031364 condM=1.00e+00
+[box211] d= 6 class=(0, 1, 0) dim=   16 ritz=0.642639103627 second=0.37214794522031397 condM=1.00e+00
+[box211] d= 6 class=(0, 1, 1) dim=   12 ritz=0.854334797961 second=0.5101430386553645 condM=1.00e+00
+[box211] d= 6 class=(1, 0, 0) dim=   16 ritz=0.637880473451 second=0.47142623776366155 condM=1.00e+00
+[box211] d= 6 class=(1, 0, 1) dim=   12 ritz=0.618213466865 second=0.43447149463533086 condM=1.00e+00
+[box211] d= 6 class=(1, 1, 0) dim=   12 ritz=0.618213466865 second=0.43447149463533136 condM=1.00e+00
+[box211] d= 6 class=(1, 1, 1) dim=   16 ritz=0.643112724399 second=0.44236922656464206 condM=1.00e+00
+[box211] d=6 done in 0.0s
+[box211] d= 7 class=(0, 0, 0) dim=   20 ritz=0.655467780588 second=0.4198553300777 condM=1.00e+00
+[box211] d= 7 class=(0, 0, 1) dim=   16 ritz=0.642639103627 second=0.37214794522031364 condM=1.00e+00
+[box211] d= 7 class=(0, 1, 0) dim=   16 ritz=0.642639103627 second=0.37214794522031397 condM=1.00e+00
+[box211] d= 7 class=(0, 1, 1) dim=   20 ritz=0.855591513896 second=0.5337323243265816 condM=1.00e+00
+[box211] d= 7 class=(1, 0, 0) dim=   16 ritz=0.637880473451 second=0.47142623776366155 condM=1.00e+00
+[box211] d= 7 class=(1, 0, 1) dim=   20 ritz=0.664717082930 second=0.48368318016555256 condM=1.00e+00
+[box211] d= 7 class=(1, 1, 0) dim=   20 ritz=0.664717082930 second=0.48368318016555334 condM=1.00e+00
+[box211] d= 7 class=(1, 1, 1) dim=   16 ritz=0.643112724399 second=0.44236922656464206 condM=1.00e+00
+[box211] d=7 done in 0.0s
+[box211] d= 8 class=(0, 0, 0) dim=   20 ritz=0.655467780588 second=0.4198553300777 condM=1.00e+00
+[box211] d= 8 class=(0, 0, 1) dim=   25 ritz=0.678490249511 second=0.46297882670118634 condM=1.00e+00
+[box211] d= 8 class=(0, 1, 0) dim=   25 ritz=0.678490249511 second=0.4629788267011856 condM=1.00e+00
+[box211] d= 8 class=(0, 1, 1) dim=   20 ritz=0.855591513896 second=0.5337323243265816 condM=1.00e+00
+[box211] d= 8 class=(1, 0, 0) dim=   25 ritz=0.662682176668 second=0.50125572933567 condM=1.00e+00
+[box211] d= 8 class=(1, 0, 1) dim=   20 ritz=0.664717082930 second=0.48368318016555256 condM=1.00e+00
+[box211] d= 8 class=(1, 1, 0) dim=   20 ritz=0.664717082930 second=0.48368318016555334 condM=1.00e+00
+[box211] d= 8 class=(1, 1, 1) dim=   25 ritz=0.656716327197 second=0.5053704549617897 condM=1.00e+00
+[box211] d=8 EXACT: admissible=True kappa>=0.855591513896 beta<=0.268708472238  (exact-float diff -2.00e-15)
+[box211] d=8 done in 0.0s
+[box211] d= 9 class=(0, 0, 0) dim=   30 ritz=0.671241402484 second=0.4810577791843248 condM=1.00e+00
+[box211] d= 9 class=(0, 0, 1) dim=   25 ritz=0.678490249511 second=0.46297882670118634 condM=1.00e+00
+[box211] d= 9 class=(0, 1, 0) dim=   25 ritz=0.678490249511 second=0.4629788267011856 condM=1.00e+00
+[box211] d= 9 class=(0, 1, 1) dim=   30 ritz=0.856074832171 second=0.6106523075048547 condM=1.00e+00
+[box211] d= 9 class=(1, 0, 0) dim=   25 ritz=0.662682176668 second=0.50125572933567 condM=1.00e+00
+[box211] d= 9 class=(1, 0, 1) dim=   30 ritz=0.683560098819 second=0.5090684077114654 condM=1.00e+00
+[box211] d= 9 class=(1, 1, 0) dim=   30 ritz=0.683560098819 second=0.509068407711466 condM=1.00e+00
+[box211] d= 9 class=(1, 1, 1) dim=   25 ritz=0.656716327197 second=0.5053704549617897 condM=1.00e+00
+[box211] d=9 done in 0.0s
+[box211] d=10 class=(0, 0, 0) dim=   30 ritz=0.671241402484 second=0.4810577791843248 condM=1.00e+00
+[box211] d=10 class=(0, 0, 1) dim=   36 ritz=0.688245238018 second=0.5042635160228808 condM=1.00e+00
+[box211] d=10 class=(0, 1, 0) dim=   36 ritz=0.688245238018 second=0.5042635160228809 condM=1.00e+00
+[box211] d=10 class=(0, 1, 1) dim=   30 ritz=0.856074832171 second=0.6106523075048547 condM=1.00e+00
+[box211] d=10 class=(1, 0, 0) dim=   36 ritz=0.681651296913 second=0.5217914819409902 condM=1.00e+00
+[box211] d=10 class=(1, 0, 1) dim=   30 ritz=0.683560098819 second=0.5090684077114654 condM=1.00e+00
+[box211] d=10 class=(1, 1, 0) dim=   30 ritz=0.683560098819 second=0.509068407711466 condM=1.00e+00
+[box211] d=10 class=(1, 1, 1) dim=   36 ritz=0.680622744315 second=0.5590717130252119 condM=1.00e+00
+[box211] d=10 done in 0.1s
+[box211] d=11 class=(0, 0, 0) dim=   42 ritz=0.689062185266 second=0.5047456366746058 condM=1.00e+00
+[box211] d=11 class=(0, 0, 1) dim=   36 ritz=0.688245238018 second=0.5042635160228808 condM=1.00e+00
+[box211] d=11 class=(0, 1, 0) dim=   36 ritz=0.688245238018 second=0.5042635160228809 condM=1.00e+00
+[box211] d=11 class=(0, 1, 1) dim=   42 ritz=0.856431780103 second=0.6369562511379561 condM=1.00e+00
+[box211] d=11 class=(1, 0, 0) dim=   36 ritz=0.681651296913 second=0.5217914819409902 condM=1.00e+00
+[box211] d=11 class=(1, 0, 1) dim=   42 ritz=0.694522030784 second=0.5302273603028756 condM=1.00e+00
+[box211] d=11 class=(1, 1, 0) dim=   42 ritz=0.694522030784 second=0.5302273603028761 condM=1.00e+00
+[box211] d=11 class=(1, 1, 1) dim=   36 ritz=0.680622744315 second=0.5590717130252119 condM=1.00e+00
+[box211] d=11 done in 0.1s
+[box211] d=12 class=(0, 0, 0) dim=   42 ritz=0.689062185266 second=0.5047456366746058 condM=1.00e+00
+[box211] d=12 class=(0, 0, 1) dim=   49 ritz=0.701337194586 second=0.5423560609799745 condM=1.00e+00
+[box211] d=12 class=(0, 1, 0) dim=   49 ritz=0.701337194586 second=0.5423560609799736 condM=1.00e+00
+[box211] d=12 class=(0, 1, 1) dim=   42 ritz=0.856431780103 second=0.6369562511379561 condM=1.00e+00
+[box211] d=12 class=(1, 0, 0) dim=   49 ritz=0.693613991591 second=0.5351369566702161 condM=1.00e+00
+[box211] d=12 class=(1, 0, 1) dim=   42 ritz=0.694522030784 second=0.5302273603028756 condM=1.00e+00
+[box211] d=12 class=(1, 1, 0) dim=   42 ritz=0.694522030784 second=0.5302273603028761 condM=1.00e+00
+[box211] d=12 class=(1, 1, 1) dim=   49 ritz=0.684303709621 second=0.5711835254023137 condM=1.00e+00
+[box211] d=12 EXACT: admissible=True kappa>=0.856431780102 beta<=0.267925567927  (exact-float diff 1.22e-15)
+[box211] d=12 done in 0.1s
+[box211] d=13 class=(0, 0, 0) dim=   56 ritz=0.697781304098 second=0.5400247974113047 condM=1.00e+00
+[box211] d=13 class=(0, 0, 1) dim=   49 ritz=0.701337194586 second=0.5423560609799745 condM=1.00e+00
+[box211] d=13 class=(0, 1, 0) dim=   49 ritz=0.701337194586 second=0.5423560609799736 condM=1.00e+00
+[box211] d=13 class=(0, 1, 1) dim=   56 ritz=0.856524844440 second=0.6509709536753089 condM=1.00e+00
+[box211] d=13 class=(1, 0, 0) dim=   49 ritz=0.693613991591 second=0.5351369566702161 condM=1.00e+00
+[box211] d=13 class=(1, 0, 1) dim=   56 ritz=0.704975848611 second=0.5507375693235408 condM=1.00e+00
+[box211] d=13 class=(1, 1, 0) dim=   56 ritz=0.704975848611 second=0.550737569323541 condM=1.00e+00
+[box211] d=13 class=(1, 1, 1) dim=   49 ritz=0.684303709621 second=0.5711835254023137 condM=1.00e+00
+[box211] d=13 done in 0.2s
+[box211] d=14 class=(0, 0, 0) dim=   56 ritz=0.697781304098 second=0.5400247974113047 condM=1.00e+00
+[box211] d=14 class=(0, 0, 1) dim=   64 ritz=0.707147812155 second=0.5597869426220912 condM=1.00e+00
+[box211] d=14 class=(0, 1, 0) dim=   64 ritz=0.707147812155 second=0.5597869426220904 condM=1.00e+00
+[box211] d=14 class=(0, 1, 1) dim=   56 ritz=0.856524844440 second=0.6509709536753089 condM=1.00e+00
+[box211] d=14 class=(1, 0, 0) dim=   64 ritz=0.702229251212 second=0.5490209602580395 condM=1.00e+00
+[box211] d=14 class=(1, 0, 1) dim=   56 ritz=0.704975848611 second=0.5507375693235408 condM=1.00e+00
+[box211] d=14 class=(1, 1, 0) dim=   56 ritz=0.704975848611 second=0.550737569323541 condM=1.00e+00
+[box211] d=14 class=(1, 1, 1) dim=   64 ritz=0.695763077937 second=0.5906773225045088 condM=1.00e+00
+[box211] d=14 done in 0.2s
+[box211] d=15 class=(0, 0, 0) dim=   72 ritz=0.705456247158 second=0.5487064477816005 condM=1.00e+00
+[box211] d=15 class=(0, 0, 1) dim=   64 ritz=0.707147812155 second=0.5597869426220912 condM=1.00e+00
+[box211] d=15 class=(0, 1, 0) dim=   64 ritz=0.707147812155 second=0.5597869426220904 condM=1.00e+00
+[box211] d=15 class=(0, 1, 1) dim=   72 ritz=0.856668780770 second=0.6707481233324504 condM=1.00e+00
+[box211] d=15 class=(1, 0, 0) dim=   64 ritz=0.702229251212 second=0.5490209602580395 condM=1.00e+00
+[box211] d=15 class=(1, 0, 1) dim=   72 ritz=0.709432633672 second=0.5703171600025879 condM=1.00e+00
+[box211] d=15 class=(1, 1, 0) dim=   72 ritz=0.709432633672 second=0.5703171600025877 condM=1.00e+00
+[box211] d=15 class=(1, 1, 1) dim=   64 ritz=0.695763077937 second=0.5906773225045088 condM=1.00e+00
+[box211] d=15 done in 0.3s
+[box211] d=16 class=(0, 0, 0) dim=   72 ritz=0.705456247158 second=0.5487064477816005 condM=1.00e+00
+[box211] d=16 class=(0, 0, 1) dim=   81 ritz=0.712948785325 second=0.5813757594220342 condM=1.00e+00
+[box211] d=16 class=(0, 1, 0) dim=   81 ritz=0.712948785325 second=0.5813757594220331 condM=1.00e+00
+[box211] d=16 class=(0, 1, 1) dim=   72 ritz=0.856668780770 second=0.6707481233324504 condM=1.00e+00
+[box211] d=16 class=(1, 0, 0) dim=   81 ritz=0.707693001039 second=0.5604960350623897 condM=1.00e+00
+[box211] d=16 class=(1, 0, 1) dim=   72 ritz=0.709432633672 second=0.5703171600025879 condM=1.00e+00
+[box211] d=16 class=(1, 1, 0) dim=   72 ritz=0.709432633672 second=0.5703171600025877 condM=1.00e+00
+[box211] d=16 class=(1, 1, 1) dim=   81 ritz=0.701442489378 second=0.6016158517694795 condM=1.00e+00
+[box211] d=16 EXACT: admissible=True kappa>=0.856668780769 beta<=0.267704332456  (exact-float diff -2.22e-15)
+[box211] d=16 done in 0.6s
+[box211] d=17 class=(0, 0, 0) dim=   90 ritz=0.710121816580 second=0.5722947627435956 condM=1.00e+00
+[box211] d=17 class=(0, 0, 1) dim=   81 ritz=0.712948785325 second=0.5813757594220342 condM=1.00e+00
+[box211] d=17 class=(0, 1, 0) dim=   81 ritz=0.712948785325 second=0.5813757594220331 condM=1.00e+00
+[box211] d=17 class=(0, 1, 1) dim=   90 ritz=0.856719351353 second=0.6762893095325915 condM=1.00e+00
+[box211] d=17 class=(1, 0, 0) dim=   81 ritz=0.707693001039 second=0.5604960350623897 condM=1.00e+00
+[box211] d=17 class=(1, 0, 1) dim=   90 ritz=0.715647778279 second=0.5869650617434754 condM=1.00e+00
+[box211] d=17 class=(1, 1, 0) dim=   90 ritz=0.715647778279 second=0.5869650617434752 condM=1.00e+00
+[box211] d=17 class=(1, 1, 1) dim=   81 ritz=0.701442489378 second=0.6016158517694795 condM=1.00e+00
+[box211] d=17 done in 0.8s
+[box211] d=18 class=(0, 0, 0) dim=   90 ritz=0.710121816580 second=0.5722947627435956 condM=1.00e+00
+[box211] d=18 class=(0, 0, 1) dim=  100 ritz=0.717460218310 second=0.5925798702367365 condM=1.00e+00
+[box211] d=18 class=(0, 1, 0) dim=  100 ritz=0.717460218310 second=0.5925798702367345 condM=1.00e+00
+[box211] d=18 class=(0, 1, 1) dim=   90 ritz=0.856719351353 second=0.6762893095325915 condM=1.00e+00
+[box211] d=18 class=(1, 0, 0) dim=  100 ritz=0.713130563821 second=0.5816003974377771 condM=1.00e+00
+[box211] d=18 class=(1, 0, 1) dim=   90 ritz=0.715647778279 second=0.5869650617434754 condM=1.00e+00
+[box211] d=18 class=(1, 1, 0) dim=   90 ritz=0.715647778279 second=0.5869650617434752 condM=1.00e+00
+[box211] d=18 class=(1, 1, 1) dim=  100 ritz=0.705834966712 second=0.6087755387659112 condM=1.00e+00
+[box211] d=18 done in 1.1s
+[box211] d=19 class=(0, 0, 0) dim=  110 ritz=0.715579567807 second=0.5852017960475716 condM=1.00e+00
+[box211] d=19 class=(0, 0, 1) dim=  100 ritz=0.717460218310 second=0.5925798702367365 condM=1.00e+00
+[box211] d=19 class=(0, 1, 0) dim=  100 ritz=0.717460218310 second=0.5925798702367345 condM=1.00e+00
+[box211] d=19 class=(0, 1, 1) dim=  110 ritz=0.856760501670 second=0.6865042277399305 condM=1.00e+00
+[box211] d=19 class=(1, 0, 0) dim=  100 ritz=0.713130563821 second=0.5816003974377771 condM=1.00e+00
+[box211] d=19 class=(1, 0, 1) dim=  110 ritz=0.718565912038 second=0.5979360075582418 condM=1.00e+00
+[box211] d=19 class=(1, 1, 0) dim=  110 ritz=0.718565912038 second=0.5979360075582415 condM=1.00e+00
+[box211] d=19 class=(1, 1, 1) dim=  100 ritz=0.705834966712 second=0.6087755387659112 condM=1.00e+00
+[box211] d=19 done in 1.5s
+[box211] d=20 class=(0, 0, 0) dim=  110 ritz=0.715579567807 second=0.5852017960475716 condM=1.00e+00
+[box211] d=20 class=(0, 0, 1) dim=  121 ritz=0.720379784657 second=0.6053474587561134 condM=1.00e+00
+[box211] d=20 class=(0, 1, 0) dim=  121 ritz=0.720379784657 second=0.6053474587561148 condM=1.00e+00
+[box211] d=20 class=(0, 1, 1) dim=  110 ritz=0.856760501670 second=0.6865042277399305 condM=1.00e+00
+[box211] d=20 class=(1, 0, 0) dim=  121 ritz=0.716868268726 second=0.5886397452457234 condM=1.00e+00
+[box211] d=20 class=(1, 0, 1) dim=  110 ritz=0.718565912038 second=0.5979360075582418 condM=1.00e+00
+[box211] d=20 class=(1, 1, 0) dim=  110 ritz=0.718565912038 second=0.5979360075582415 condM=1.00e+00
+[box211] d=20 class=(1, 1, 1) dim=  121 ritz=0.711009295930 second=0.61774241250252 condM=1.00e+00
+[box211] d=20 EXACT: admissible=True kappa>=0.856760501669 beta<=0.267618663710  (exact-float diff 6.66e-16)
+[box211] d=20 done in 2.3s
+[box211] d=21 class=(0, 0, 0) dim=  132 ritz=0.717958775465 second=0.595075755458474 condM=1.00e+00
+[box211] d=21 class=(0, 0, 1) dim=  121 ritz=0.720379784657 second=0.6053474587561134 condM=1.00e+00
+[box211] d=21 class=(0, 1, 0) dim=  121 ritz=0.720379784657 second=0.6053474587561148 condM=1.00e+00
+[box211] d=21 class=(0, 1, 1) dim=  132 ritz=0.856810191338 second=0.6921391220210318 condM=1.00e+00
+[box211] d=21 class=(1, 0, 0) dim=  121 ritz=0.716868268726 second=0.5886397452457234 condM=1.00e+00
+[box211] d=21 class=(1, 0, 1) dim=  132 ritz=0.722166581386 second=0.6099491212234542 condM=1.00e+00
+[box211] d=21 class=(1, 1, 0) dim=  132 ritz=0.722166581386 second=0.6099491212234547 condM=1.00e+00
+[box211] d=21 class=(1, 1, 1) dim=  121 ritz=0.711009295930 second=0.61774241250252 condM=1.00e+00
+[box211] d=21 done in 2.6s
+[box211] d=22 class=(0, 0, 0) dim=  132 ritz=0.717958775465 second=0.595075755458474 condM=1.00e+00
+[box211] d=22 class=(0, 0, 1) dim=  144 ritz=0.723776052324 second=0.6140702097426392 condM=1.00e+00
+[box211] d=22 class=(0, 1, 0) dim=  144 ritz=0.723776052324 second=0.6140702097426414 condM=1.00e+00
+[box211] d=22 class=(0, 1, 1) dim=  132 ritz=0.856810191338 second=0.6921391220210318 condM=1.00e+00
+[box211] d=22 class=(1, 0, 0) dim=  144 ritz=0.719698470828 second=0.6023592982737367 condM=1.00e+00
+[box211] d=22 class=(1, 0, 1) dim=  132 ritz=0.722166581386 second=0.6099491212234542 condM=1.00e+00
+[box211] d=22 class=(1, 1, 0) dim=  132 ritz=0.722166581386 second=0.6099491212234547 condM=1.00e+00
+[box211] d=22 class=(1, 1, 1) dim=  144 ritz=0.713784434458 second=0.6222463456222276 condM=1.00e+00
+[box211] d=22 done in 3.2s
+[box211] d=23 class=(0, 0, 0) dim=  156 ritz=0.721695410093 second=0.6075000744101497 condM=1.00e+00
+[box211] d=23 class=(0, 0, 1) dim=  144 ritz=0.723776052324 second=0.6140702097426392 condM=1.00e+00
+[box211] d=23 class=(0, 1, 0) dim=  144 ritz=0.723776052324 second=0.6140702097426414 condM=1.00e+00
+[box211] d=23 class=(0, 1, 1) dim=  156 ritz=0.856816484469 second=0.6971760857804372 condM=1.00e+00
+[box211] d=23 class=(1, 0, 0) dim=  144 ritz=0.719698470828 second=0.6023592982737367 condM=1.00e+00
+[box211] d=23 class=(1, 0, 1) dim=  156 ritz=0.724649373402 second=0.6171198501982647 condM=1.00e+00
+[box211] d=23 class=(1, 1, 0) dim=  156 ritz=0.724649373402 second=0.6171198501982657 condM=1.00e+00
+[box211] d=23 class=(1, 1, 1) dim=  144 ritz=0.713784434458 second=0.6222463456222276 condM=1.00e+00
+[box211] d=23 done in 4.4s
+[box211] d=24 class=(0, 0, 0) dim=  156 ritz=0.721695410093 second=0.6075000744101497 condM=1.00e+00
+[box211] d=24 class=(0, 0, 1) dim=  169 ritz=0.725712321223 second=0.6219824734487235 condM=1.00e+00
+[box211] d=24 class=(0, 1, 0) dim=  169 ritz=0.725712321223 second=0.6219824734487207 condM=1.00e+00
+[box211] d=24 class=(0, 1, 1) dim=  156 ritz=0.856816484469 second=0.6971760857804372 condM=1.00e+00
+[box211] d=24 class=(1, 0, 0) dim=  169 ritz=0.723090384741 second=0.6104442732479445 condM=1.00e+00
+[box211] d=24 class=(1, 0, 1) dim=  156 ritz=0.724649373402 second=0.6171198501982647 condM=1.00e+00
+[box211] d=24 class=(1, 1, 0) dim=  156 ritz=0.724649373402 second=0.6171198501982657 condM=1.00e+00
+[box211] d=24 class=(1, 1, 1) dim=  169 ritz=0.716976417372 second=0.6283915101600362 condM=1.00e+00
+[box211] d=24 EXACT: admissible=True kappa>=0.856816484469 beta<=0.267566361424  (exact-float diff 4.11e-15)
+[box211] d=24 done in 5.5s
+[box211] d=25 class=(0, 0, 0) dim=  182 ritz=0.723821987188 second=0.6135907028843901 condM=1.00e+00
+[box211] d=25 class=(0, 0, 1) dim=  169 ritz=0.725712321223 second=0.6219824734487235 condM=1.00e+00
+[box211] d=25 class=(0, 1, 0) dim=  169 ritz=0.725712321223 second=0.6219824734487207 condM=1.00e+00
+[box211] d=25 class=(0, 1, 1) dim=  182 ritz=0.856849412622 second=0.7017867985332314 condM=1.00e+00
+[box211] d=25 class=(1, 0, 0) dim=  169 ritz=0.723090384741 second=0.6104442732479445 condM=1.00e+00
+[box211] d=25 class=(1, 0, 1) dim=  182 ritz=0.726772387238 second=0.6256180026660038 condM=1.00e+00
+[box211] d=25 class=(1, 1, 0) dim=  182 ritz=0.726772387238 second=0.6256180026660036 condM=1.00e+00
+[box211] d=25 class=(1, 1, 1) dim=  169 ritz=0.716976417372 second=0.6283915101600362 condM=1.00e+00
+[box211] d=25 done in 6.8s
+[box211] d=26 class=(0, 0, 0) dim=  182 ritz=0.723821987188 second=0.6135907028843901 condM=1.00e+00
+[box211] d=26 class=(0, 0, 1) dim=  196 ritz=0.728053539003 second=0.6291109319971833 condM=1.00e+00
+[box211] d=26 class=(0, 1, 0) dim=  196 ritz=0.728053539003 second=0.629110931997182 condM=1.00e+00
+[box211] d=26 class=(0, 1, 1) dim=  182 ritz=0.856849412622 second=0.7017867985332314 condM=1.00e+00
+[box211] d=26 class=(1, 0, 0) dim=  196 ritz=0.724636169423 second=0.6177216408935268 condM=1.00e+00
+[box211] d=26 class=(1, 0, 1) dim=  182 ritz=0.726772387238 second=0.6256180026660038 condM=1.00e+00
+[box211] d=26 class=(1, 1, 0) dim=  182 ritz=0.726772387238 second=0.6256180026660036 condM=1.00e+00
+[box211] d=26 class=(1, 1, 1) dim=  196 ritz=0.719638617158 second=0.6323175644261015 condM=1.00e+00
+[box211] d=26 done in 9.0s
+[box211] d=27 class=(0, 0, 0) dim=  210 ritz=0.725866564334 second=0.6219750119905082 condM=1.00e+00
+[box211] d=27 class=(0, 0, 1) dim=  196 ritz=0.728053539003 second=0.6291109319971833 condM=1.00e+00
+[box211] d=27 class=(0, 1, 0) dim=  196 ritz=0.728053539003 second=0.629110931997182 condM=1.00e+00
+[box211] d=27 class=(0, 1, 1) dim=  210 ritz=0.856855017310 second=0.705316908447217 condM=1.00e+00
+[box211] d=27 class=(1, 0, 0) dim=  196 ritz=0.724636169423 second=0.6177216408935268 condM=1.00e+00
+[box211] d=27 class=(1, 0, 1) dim=  210 ritz=0.728869291456 second=0.6312021138444922 condM=1.00e+00
+[box211] d=27 class=(1, 1, 0) dim=  210 ritz=0.728869291456 second=0.6312021138444902 condM=1.00e+00
+[box211] d=27 class=(1, 1, 1) dim=  196 ritz=0.719638617158 second=0.6323175644261015 condM=1.00e+00
+[box211] d=27 done in 11.7s
+[box211] d=28 class=(0, 0, 0) dim=  210 ritz=0.725866564334 second=0.6219750119905082 condM=1.00e+00
+[box211] d=28 class=(0, 0, 1) dim=  225 ritz=0.729688744629 second=0.6344827991166185 condM=1.00e+00
+[box211] d=28 class=(0, 1, 0) dim=  225 ritz=0.729688744629 second=0.6344827991166173 condM=1.00e+00
+[box211] d=28 class=(0, 1, 1) dim=  210 ritz=0.856855017310 second=0.705316908447217 condM=1.00e+00
+[box211] d=28 class=(1, 0, 0) dim=  225 ritz=0.727136200785 second=0.6251917571054814 condM=1.00e+00
+[box211] d=28 class=(1, 0, 1) dim=  210 ritz=0.728869291456 second=0.6312021138444922 condM=1.00e+00
+[box211] d=28 class=(1, 1, 0) dim=  210 ritz=0.728869291456 second=0.6312021138444902 condM=1.00e+00
+[box211] d=28 class=(1, 1, 1) dim=  225 ritz=0.721619870752 second=0.6369303673675495 condM=1.00e+00
+[box211] d=28 EXACT: admissible=True kappa>=0.856855017301 beta<=0.267530355941  (exact-float diff -8.82e-12)
+[box211] d=28 done in 16.2s
+[box211] d=29 class=(0, 0, 0) dim=  240 ritz=0.728050082723 second=0.6277601619658154 condM=1.00e+00
+[box211] d=29 class=(0, 0, 1) dim=  225 ritz=0.729688744629 second=0.6344827991166185 condM=1.00e+00
+[box211] d=29 class=(0, 1, 0) dim=  225 ritz=0.729688744629 second=0.6344827991166173 condM=1.00e+00
+[box211] d=29 class=(0, 1, 1) dim=  240 ritz=0.856869225205 second=0.7084397554634547 condM=1.00e+00
+[box211] d=29 class=(1, 0, 0) dim=  225 ritz=0.727136200785 second=0.6251917571054814 condM=1.00e+00
+[box211] d=29 class=(1, 0, 1) dim=  240 ritz=0.730333413021 second=0.6371695113426851 condM=1.00e+00
+[box211] d=29 class=(1, 1, 0) dim=  240 ritz=0.730333413021 second=0.6371695113426855 condM=1.00e+00
+[box211] d=29 class=(1, 1, 1) dim=  225 ritz=0.721619870752 second=0.6369303673675495 condM=1.00e+00
+[box211] d=29 done in 19.8s
+[box211] d=30 class=(0, 0, 0) dim=  240 ritz=0.728050082723 second=0.6277601619658154 condM=1.00e+00
+[box211] d=30 class=(0, 0, 1) dim=  256 ritz=0.731249672216 second=0.6401868294655002 condM=1.00e+00
+[box211] d=30 class=(0, 1, 0) dim=  256 ritz=0.731249672216 second=0.6401868294655008 condM=1.00e+00
+[box211] d=30 class=(0, 1, 1) dim=  240 ritz=0.856869225205 second=0.7084397554634547 condM=1.00e+00
+[box211] d=30 class=(1, 0, 0) dim=  256 ritz=0.728646435636 second=0.6303265350329322 condM=1.00e+00
+[box211] d=30 class=(1, 0, 1) dim=  240 ritz=0.730333413021 second=0.6371695113426851 condM=1.00e+00
+[box211] d=30 class=(1, 1, 0) dim=  240 ritz=0.730333413021 second=0.6371695113426855 condM=1.00e+00
+[box211] d=30 class=(1, 1, 1) dim=  256 ritz=0.723745655344 second=0.6400068983133999 condM=1.00e+00
+[box211] d=30 EXACT: admissible=True kappa>=0.856869225014 beta<=0.267517078881  (exact-float diff -1.90e-10)
+[box211] d=30 done in 25.0s
+DONE_MARKER poly 111.6s

@@ -1,0 +1,27 @@
+[     2.7s] exact data checks passed (1 s)
+[     3.6s] W_T exact -> W_up (1 s)
+[    58.7s] pieces: 824271 (levels [7002, 16505, 627484, 173280]) (55 s)
+[   103.0s] weights: {"n_weights": 382725, "all_pd": true, "min_eig_float": 0.0361665705165619, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 13952, "level": 3, "centroid": [-0.2617, -0.2578, -0.2539], "phi_min": 2.455570836136042, "rho_up": 0.15866085519048367, "min_eig_without_rho": 0.19385944129929963}, "kappa0_minus_max_lam_W": -2.6939343251842964, "min_eig_by_location": {"reentrant_edges": 0.05005559236427882, "fichera_vertex": 0.05193605162986671, "convex_edges": 0.05005532208216742, "convex_vertices": null, "elsewhere": 0.0361665705165619}, "max_b00": 27.495256870108946, "mean_lamc_where_psi": 0.8007834506875916} (44 s)
+[   141.3s] class (3, 0, 0, 0): corrector space 113797 dofs (19 s)
+[   295.9s] class (3, 0, 0, 0) oracle: chunk assembly done (155 s)
+[   300.3s] class (3, 0, 0, 0) oracle: 96291 free dofs (2214 tied), nnz 9899465 (159 s)
+[   306.3s] factor+solve 5 s, relative residual 1.11e-14
+[   306.5s] class (3, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.16674 (not a bound)
+[   319.8s] class (3, 0, 0, 0) oracle done: N 210, ndof 113797, scale 2^-54 -> corr_V5_S0_k90.npz
+[   339.6s] class (3, 0, 0, 1): corrector space 113797 dofs (20 s)
+[   515.8s] class (3, 0, 0, 1) oracle: chunk assembly done (176 s)
+[   520.8s] class (3, 0, 0, 1) oracle: 96292 free dofs (2268 tied), nnz 10092032 (181 s)
+[   529.2s] factor+solve 7 s, relative residual 1.92e-14
+[   529.4s] class (3, 0, 0, 1) oracle FLOAT estimate lambda_max(G) = 0.58249 (not a bound)
+[   545.5s] class (3, 0, 0, 1) oracle done: N 264, ndof 113797, scale 2^-52 -> corr_V5_S1_k90.npz
+[   548.6s] exact data checks passed (1 s)
+[   551.3s] W_T exact -> W_up (3 s)
+[   718.3s] pieces: 2472813 (levels [21006, 49515, 1882452, 519840]) (167 s)
+[   847.4s] weights: {"n_weights": 1148160, "all_pd": true, "min_eig_float": 0.03616657051656188, "kappa0_dyadic_num_2pow50": "1013309916158361", "min_eig_at": {"tet": 32280, "level": 3, "centroid": [-0.2578, -0.2539, -0.2617], "phi_min": 2.4555708361360415, "rho_up": 0.15866085519048367, "min_eig_without_rho": 0.1938594412992996}, "kappa0_minus_max_lam_W": -2.6939343251842964, "min_eig_by_location": {"reentrant_edges": 0.05005559236427842, "fichera_vertex": 0.05193605162986652, "convex_edges": 0.050055307698485194, "convex_vertices": 0.05005533022850012, "elsewhere": 0.03616657051656188}, "max_b00": 27.495256870108946, "mean_lamc_where_psi": 0.8007834506875916} (129 s)
+[   886.5s] class (1, 0, 0, 0): corrector space 331413 dofs (20 s)
+[  1489.6s] class (1, 0, 0, 0) oracle: chunk assembly done (603 s)
+[  1517.2s] class (1, 0, 0, 0) oracle: 288846 free dofs (2241 tied), nnz 30660834 (631 s)
+[  1579.0s] factor+solve 54 s, relative residual 1.73e-14
+[  1584.2s] class (1, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.89168 (not a bound)
+[  1712.7s] class (1, 0, 0, 0) oracle done: N 684, ndof 331413, scale 2^-54 -> corr_V5_Q0_k90.npz
+[  1733.7s] class (1, 0, 0, 1): corrector space 331413 dofs (20 s)

@@ -1,0 +1,29 @@
+[    11.1s] exact data checks passed (4 s)
+[    21.5s] W_T exact -> W_up (10 s)
+[   252.2s] pieces: 6214929 (levels [95955, 302136, 5748285, 30609, 37944]) (230 s)
+[   468.8s] weights: {"n_weights": 2557593, "all_pd": true, "min_eig_float": 0.00022951691393267452, "kappa0_dyadic_num_2pow50": "945755921747804", "min_eig_at": {"tet": 125110, "level": 2, "centroid": [-0.3828, 0.3242, -0.0664], "phi_min": 1.5603656747233483, "rho_up": 0.02521219364182094, "min_eig_without_rho": 0.025250791995250814}, "kappa0_minus_max_lam_W": -2.429974475452702, "min_eig_by_location": {"reentrant_edges": 0.020088637710619917, "fichera_vertex": 0.02417005738605823, "convex_edges": 0.020088295045241074, "convex_vertices": 0.02008831387345117, "elsewhere": 0.00022951691393267452}, "max_b00": 4324.425340360995, "mean_lamc_where_psi": 0.8050062115592559} (217 s)
+[   469.3s] build only (diagnostic run)
+[   469.3s] wrote pd_G2_k84_c3_e0.15.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py build --data ../d5/G2.npz --kappa0 84/100 --procs 16 --cref 0 --classes Q0 --lr 2 --lmaxc 3 --lmax 4 --epsc 0.15 --mu 2 --out pd_G2_k84_c3_e0.15.json"
+	User time (seconds): 6613.08
+	System time (seconds): 41.52
+	Percent of CPU this job got: 1416%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:49.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8215680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6156354
+	Voluntary context switches: 139942
+	Involuntary context switches: 7859
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

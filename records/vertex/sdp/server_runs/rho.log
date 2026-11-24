@@ -1,0 +1,15 @@
+00:13:42 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672546856889003, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 9.000381708145142, 'error': ''}
+00:13:43 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672541374681475, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 10.588186025619507, 'error': ''}
+00:13:44 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672540866727106, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 10.778858184814453, 'error': ''}
+00:13:54 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672540848802388, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 12.463186740875244, 'error': ''}
+00:13:58 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672540952411526, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 14.815908193588257, 'error': ''}
+00:14:01 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672541117335102, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 17.04843521118164, 'error': ''}
+00:14:14 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 64, 'tau': None, 'U_post': 0.7672541294416837, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 19.85293197631836, 'error': ''}
+00:14:40 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672181354385845, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 41.82198405265808, 'error': ''}
+00:14:47 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672180881611054, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 46.13427734375, 'error': ''}
+00:15:03 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672180141208499, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 48.435253858566284, 'error': ''}
+00:15:34 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672180466351409, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 54.177237033843994, 'error': ''}
+00:15:45 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672180770053946, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 58.3199405670166, 'error': ''}
+00:16:10 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.767218086376998, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 67.47759699821472, 'error': ''}
+00:16:50 {'kind': 'mult', 'cone': 'octant', 'tag': 'oct_rho0_fixedratio', 'n': 128, 'tau': None, 'U_post': 0.7672180515878418, 'kappa1': None, 'status': 'AlmostSolved', 'seconds': 75.42427396774292, 'error': ''}
+ALL_DONE

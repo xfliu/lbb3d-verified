@@ -1,0 +1,34 @@
+[     2.7s] exact data checks passed (1 s)
+[     5.3s] W_T exact -> W_up (3 s)
+[    58.3s] pieces: 6561681 (levels [0, 232743, 1465299, 2642694, 1903065, 317880]) (53 s)
+[   197.0s] weights: {"n_weights": 4211907, "all_pd": true, "min_eig_float": 0.01019989278835653, "kappa0_dyadic_num_2pow50": "979532918953082", "min_eig_at": {"tet": 37517, "level": 4, "centroid": [-0.1309, 0.6211, -0.252], "phi_min": 0.651735800445978, "rho_up": 0.025478932382104386, "min_eig_without_rho": 0.035048211443999326}, "kappa0_minus_max_lam_W": -2.44058466589285, "min_eig_by_location": {"reentrant_edges": 0.020058930465382617, "fichera_vertex": 0.022385093197798946, "convex_edges": 0.0200588479530287, "convex_vertices": 0.020058857387743816, "elsewhere": 0.01019989278835653}, "max_b00": 95.66053469097044, "mean_lamc_where_psi": 0.7839745266669195} (131 s)
+[   303.4s] class (1, 0, 0, 0): corrector space 2553829 dofs (59 s)
+[  1683.4s] class (1, 0, 0, 0) oracle: chunk assembly done (1380 s)
+[  1845.6s] class (1, 0, 0, 0) oracle: 2384030 free dofs (9185 tied), nnz 263581298 (1542 s)
+[  2431.4s] factor+solve 533 s, relative residual 4.36e-14
+[  2451.8s] class (1, 0, 0, 0) oracle FLOAT estimate lambda_max(G) = 0.88605 (not a bound)
+[  3246.0s] class (1, 0, 0, 0) oracle done: N 520, ndof 2553829, scale 2^-54 -> corr_V4_Q0_k87_cr1.npz
+[  3255.2s] wrote o4_V4_k87_cr1.json
+	Command being timed: "/home/xfliu/App/lbbFichera/env/bin/python /home/xfliu/App/lbbFichera/code/certF/lc_cert2.py oracle --data ../d1/V4.npz --kappa0 87/100 --procs 32 --cref 1 --classes Q0 --lr 2 --lmaxc 4 --lmax 5 --epsc 0.05 --mu 2 --corr corr_V4_{cls}_k87_cr1.npz --out o4_V4_k87_cr1.json"
+	User time (seconds): 36457.04
+	System time (seconds): 3827.51
+	Percent of CPU this job got: 1236%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 54:17.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 177242284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 344056254
+	Voluntary context switches: 2027986
+	Involuntary context switches: 55881
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 14147632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

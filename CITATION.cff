@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite the paper and this repository."
+title: "lbb3d-verified: code and certificate records for verified two-sided bounds for the inf-sup constant of the divergence on rectangular polyhedra"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Xuefeng
+    affiliation: "Tokyo Woman's Christian University"
+version: "1.0"
+date-released: "2026-11-24"
+license: MIT
+repository-code: "https://github.com/xfliu/lbb3d-verified"
+preferred-citation:
+  type: article
+  title: "Verified two-sided bounds for the inf-sup constant of the divergence on rectangular polyhedra"
+  authors:
+    - family-names: Liu
+      given-names: Xuefeng
+  year: 2026
+  notes: "Submitted to Mathematics of Computation"

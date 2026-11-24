@@ -1,0 +1,160 @@
+{
+ "script_sha256": "2b8b9d854d5df9980770dee4a6a8fb2c1f7bd4cbce09f7db12ef789c7afe57fa",
+ "modules_sha256": {
+  "lc_core": "9febc673fe91198be569a21206ace25a13ed9404b018363f02e7076f18c1b7d2",
+  "lc_geom": "189d4afbec4c507d300202ebaab191afc268c53fb53887d680785a737fe8e319",
+  "lc_cert": "925743bc68366b1b853052accffe78e5f1141d7b3493827cb4f2722b6a9b5907",
+  "lc_dom": "11c2e0da203e7f872fc6203f0ecd9bd8bf7a2b37a051e0362d9c0a6b76dda4f2"
+ },
+ "data": "../lprism_L7.npz",
+ "data_sha256": "d5e75392f88f925fb22926d006e90714f24f89cbcbd7a0f99fdceedc97919126",
+ "kappa0": "23/25",
+ "cmd": "build",
+ "corrupt": 0.0,
+ "params": {
+  "LR": "3",
+  "LMAX": "5",
+  "LMAXC": "4",
+  "EPSB": "1000000000.0",
+  "EPSC": "0.03",
+  "RHOLM": "0.05",
+  "DIP": "0.0",
+  "MU": "2",
+  "RULES": "(1, 2, 3, 4, 5, 7, 8)",
+  "CREF": "1",
+  "PDEG": "3",
+  "SDELTA": "3",
+  "PDTEST": "True"
+ },
+ "RPF": "63/64",
+ "psi_mu": 2,
+ "build": {
+  "domain": {
+   "name": "lprism",
+   "diag": 1,
+   "group_order": 4,
+   "classes": "0000,0001,0010,0011",
+   "volume_F": "3/4",
+   "tets_half": 124416,
+   "tets_quarter": 62208,
+   "verts_half": 23725,
+   "verts_quarter": 12025,
+   "balls_half": 40,
+   "balls_quarter": 21
+  },
+  "mesh": {
+   "vertices_in_closed_region": true,
+   "all_tets_nondegenerate": true,
+   "volume_sum_equals_region_volume": true,
+   "faces_shared_by_at_most_two": true,
+   "boundary_faces_in_boundary_pieces": true,
+   "interior_faces_opposite_sides": true,
+   "n_boundary_faces": 6336,
+   "n_faces": 127584,
+   "boundary_faces_by_kind": {
+    "true": 4032,
+    "mirror_diag": 576,
+    "mirror_z": 1728
+   },
+   "tiling": true
+  },
+  "multiplier": {
+   "m_zero_on_true_boundary": true,
+   "m3_zero_on_mirror_z": true,
+   "m1_eq_m2_on_mirror_diag": true,
+   "n_vertices_true_boundary": 2089,
+   "n_vertices_mirror_z": 925,
+   "n_vertices_mirror_diag": 325,
+   "m_zero_on_faces_x=1": true,
+   "m_normal_component_zero_on_symmetry_planes": true
+  },
+  "harmonic": {
+   "homogeneous": true,
+   "harmonic": true,
+   "parity": true,
+   "sphere_orthogonal_with_nu": true,
+   "dim_2d_plus_1": true,
+   "pmax": 3,
+   "all": true
+  },
+  "balls": {
+   "R_is_dist": true,
+   "r_le_R": true,
+   "Rp_lt_R": true,
+   "beta_pos": true,
+   "all": true
+  },
+  "red_refinement_tiling": true,
+  "W_by_location": {
+   "reentrant_edge": {
+    "n_tets": 108,
+    "max_lambda_max_W": 0.8948949983296421
+   },
+   "reentrant_end_vertex": {
+    "n_tets": 9,
+    "max_lambda_max_W": 0.8948878416219173
+   },
+   "convex_edges": {
+    "n_tets": 689,
+    "max_lambda_max_W": 0.8948952955528559
+   },
+   "convex_vertices": {
+    "n_tets": 12,
+    "max_lambda_max_W": 0.8948951947847975
+   },
+   "elsewhere": {
+    "n_tets": 61413,
+    "max_lambda_max_W": 3.045750140436968
+   }
+  },
+  "corrector_mesh": {
+   "kind": "P2 on the red refinement of every multiplier tetrahedron",
+   "n_child_tets": 497664
+  },
+  "pieces": {
+   "n": 5740237,
+   "per_level": [
+    0,
+    358846,
+    509776,
+    4796791,
+    74824
+   ]
+  },
+  "weights": {
+   "n_weights": 1421898,
+   "all_pd": true,
+   "min_eig_float": 0.005698316574659374,
+   "kappa0_dyadic_num_2pow50": "1035827914295214",
+   "min_eig_at": {
+    "tet": 41368,
+    "level": 4,
+    "centroid": [
+     -0.3145,
+     -0.2529,
+     0.0615
+    ],
+    "phi_min": 1.7760329554686296,
+    "rho_up": 0.01635635008788786,
+    "min_eig_without_rho": 0.02189179695655828
+   },
+   "kappa0_minus_max_lam_W": -2.1257501404369683,
+   "min_eig_by_location": {
+    "reentrant_edge": 0.02510500167035444,
+    "reentrant_end_vertex": 0.025112158378079064,
+    "convex_edges": 0.02510470444714053,
+    "convex_vertices": 0.025104805215198926,
+    "elsewhere": 0.005698316574659374
+   },
+   "max_b00": 173.76412610947497,
+   "mean_lamc_where_psi": 0.8915451574871653
+  },
+  "Phi_low_max": 2.3843160386805393,
+  "rho_up_max": 0.019387372663874882
+ },
+ "classes": {},
+ "CERTIFIED": false,
+ "refused": "build only (diagnostic run)",
+ "wall_s": 402.2491509914398,
+ "peak_rss_gb": 12.6324
+}

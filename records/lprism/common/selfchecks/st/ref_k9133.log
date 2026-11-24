@@ -1,0 +1,2 @@
+[     0.9s] CHECK FAILED: refused: kappa0 = 9133/10000 is not above the enclosed lower bound 14270859047/15625000000 of kappa(lprism)
+[     0.9s] wrote ref_k9133.json
