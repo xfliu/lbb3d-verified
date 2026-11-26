@@ -1,6 +1,6 @@
 # Records and supplementary documents
 
-This page belongs to the paper *Verified two-sided bounds for the inf-sup constant of the divergence on rectangular polyhedra* (X. Liu). The paper refers to the computer-assisted data by the labels **R1–R12** (records) and **D1–D10** (supplementary documents) defined here (paper, Section 10.6). Theorem and table numbers are those of the submitted version.
+This page belongs to the paper *Verified two-sided bounds for the inf-sup constant of the divergence on rectangular polyhedra* (X. Liu). The paper refers to the computer-assisted data by the labels **R1–R12** (records) and **D1–D10** (supplementary documents) defined here (paper, Section 10.5). Theorem and table numbers are those of the submitted version.
 
 Paths are relative to the repository root. The hash column gives the first 16 hexadecimal digits of the SHA-256 of the file. Full hashes of every file in `records/` and `data/` are in [`records/INDEX.sha256`](../records/INDEX.sha256). The corrector files and Gram matrices are too large for the repository; their hashes are in `records/<area>/LARGE_FILES.md` and in the certificate JSON files.
 
@@ -8,11 +8,11 @@ Paths are relative to the repository root. The hash column gives the first 16 he
 
 | record | statement in the paper | file | role | SHA-256 (first 16) |
 |---|---|---|---|---|
-| **R1** | Proposition 5.3, Table 1; Proposition 9.15 (polynomial trial pairs: cube, L-prism $d=24$, Fichera $d=20$) | [`records/trial/polynomial_r2/lbb3d_trial_certificates.json`](../records/trial/polynomial_r2/lbb3d_trial_certificates.json) | data / result | `8e453ab3e2c797c7` |
+| **R1** | Proposition 5.4, Table 1; Proposition 9.15 (polynomial trial pairs: cube, L-prism $d=24$, Fichera $d=20$) | [`records/trial/polynomial_r2/lbb3d_trial_certificates.json`](../records/trial/polynomial_r2/lbb3d_trial_certificates.json) | data / result | `8e453ab3e2c797c7` |
 |  |  | [`code/trial/lbb3d_trial.py`](../code/trial/lbb3d_trial.py) | verifier | `de93f32cc4334028` |
 | **R2** | Propositions 9.5, 9.10 (box $d=64$, L-prism $36^\ast$) | [`records/trial/polynomial_r3/lbb3d_trial_r3_certificates.json`](../records/trial/polynomial_r3/lbb3d_trial_r3_certificates.json) | data / result | `629375fd9ee7de3c` |
 |  |  | [`code/trial/lbb3d_lprism_sing.py`](../code/trial/lbb3d_lprism_sing.py) | verifier | `4397201b15779f92` |
-| **R3** | Theorem 5.8 (vertex-singular space V6, $\epsilon=10^{-12}$) | [`records/trial/vertex_singular/server_runs/final_enc_eps12.json`](../records/trial/vertex_singular/server_runs/final_enc_eps12.json) | data / result | `c8b93f553773d4ca` |
+| **R3** | Theorem 5.9 (vertex-singular space V6, $\epsilon=10^{-12}$) | [`records/trial/vertex_singular/server_runs/final_enc_eps12.json`](../records/trial/vertex_singular/server_runs/final_enc_eps12.json) | data / result | `c8b93f553773d4ca` |
 |  |  | [`code/trial/lbb3d_vertex_enclosed.py`](../code/trial/lbb3d_vertex_enclosed.py) | verifier | `2ea1f7e8192cd5c8` |
 | **R4** | vertex-singular spaces V1–V7, $\epsilon=10^{-9}$ (document D4) | [`records/trial/vertex_singular/server_runs/final_enc_main.json`](../records/trial/vertex_singular/server_runs/final_enc_main.json) | data / result | `e8a8b13fc7f1873f` |
 | **R5** | Theorem 6.1, Table 3 (cube, $n=32$, $\kappa_0=96/125$) | [`data/cube_n32_22balls.npz`](../data/cube_n32_22balls.npz) | data / result | `f1ff217aae1403f9` |
@@ -29,7 +29,7 @@ Paths are relative to the repository root. The hash column gives the first 16 he
 |  |  | [`records/lprism/common/code/lc_cert2.py`](../records/lprism/common/code/lc_cert2.py) | verifier | `2b8b9d854d5df998` |
 | **R11** | Theorem 9.19, Table 6 (Fichera domain, $\kappa_0=169/200$) | [`data/fichera_G2.npz`](../data/fichera_G2.npz) | data / result | `fa851496b59c104c` |
 |  |  | [`code/certify/lc_cert2.py`](../code/certify/lc_cert2.py) | verifier | `3be970e4498ee201` |
-| **R12** | Section 10.7 (Lean 4 / Mathlib checks; projects in `lean/`) | [`records/lean/VALIDATION_REPORT.md`](../records/lean/VALIDATION_REPORT.md) | data / result | `2f70acd8cc20a1c4` |
+| **R12** | Section 10.6 (Lean 4 / Mathlib checks; projects in `lean/`) | [`records/lean/VALIDATION_REPORT.md`](../records/lean/VALIDATION_REPORT.md) | data / result | `2f70acd8cc20a1c4` |
 
 Each record directory also contains the command line, the full output with all per-class bounds, the logs, the software versions, the self-checks and the frozen verifier; see [`records/README.md`](../records/README.md) for the command that reproduces each record.
 

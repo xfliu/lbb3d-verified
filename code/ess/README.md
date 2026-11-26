@@ -1,7 +1,7 @@
 # code/ess — essential-spectrum enclosures
 
 Paper results: Lemma 7.6, Table 2, Corollary 7.7 (L_* = 0.767204562046, inf sigma_ess(S) <= 0.116397718977),
-Corollary 7.8. Section 10.6 (`docs/records.md`) record: data `records/ess/lbb3d_ess_results.json` (e84bcce447539a30), verifier
+Corollary 7.8. Section 10.5 (`docs/records.md`) record: data `records/ess/lbb3d_ess_results.json` (e84bcce447539a30), verifier
 `lbb3d_ess_enclosure.py` (82e2136a654e6cbe), frozen.
 
 The script encloses, in Arb ball arithmetic, the eps -> 0 limit R_0(c) of the Rayleigh quotient of the

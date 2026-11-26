@@ -5,7 +5,7 @@ n = 64, 128, 384 fan sectors per edge), `docs/vertex.md` and `docs/vertex.md` (f
 
 | file | role | frozen | sha256 (first 16) |
 |---|---|---|---|
-| lbb3d_vertex_exact.py | exact integer verification of a conical multiplier: conformity of the cone mesh, m=0 on the boundary, positive leading minors of the scaled U_cert I - W(Dm) on every cone (Section 10.6 (`docs/records.md`) verifier 44eec18abda6b1a6) | yes | 44eec18abda6b1a6 |
+| lbb3d_vertex_exact.py | exact integer verification of a conical multiplier: conformity of the cone mesh, m=0 on the boundary, positive leading minors of the scaled U_cert I - W(Dm) on every cone (Section 10.5 (`docs/records.md`) verifier 44eec18abda6b1a6) | yes | 44eec18abda6b1a6 |
 | lbb3d_vertex.py | floating-point SDP (Clarabel) for the octant multiplier, FE angular symbol, Trefftz checks (not on the proof path) | yes | 26ca2d9a076e2adc |
 
 The copy of lbb3d_vertex.py used on the server for the last SDP runs is in

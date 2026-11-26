@@ -30,7 +30,7 @@ Every convex rectangular vertex produces essential spectrum of the Cosserat oper
 | `code/figures/` | Script and data for the vertex-convergence figure (`docs/vertex.md`). |
 | `data/` | Exact input data of the certificates (`.npz`; integers and dyadic rationals), checked by `data/SHA256SUMS`. |
 | `records/` | Byte-identical certificate records: JSON, logs, SHA-256 lists, audits, self-checks and the **frozen verifier** of each certificate. `records/INDEX.sha256` holds the SHA-256 of every file in `records/` and `data/`. |
-| `lean/` | Lean 4 / Mathlib projects that check the decimal steps, the cube polynomial pairs and the reliability statement (Section 10.7). |
+| `lean/` | Lean 4 / Mathlib projects that check the decimal steps, the cube polynomial pairs and the reliability statement (Section 10.6). |
 | `docs/` | Material that accompanies the paper: designs, validation runs, convergence tables, proofs of published results, notation, record and trust-base tables. See `docs/README.md`. |
 | `tests/` | Quick tests (`pytest`). |
 
@@ -54,12 +54,12 @@ scikit-sparse (CHOLMOD) is only needed to *compute* correctors in floating point
 | Thm 9.17 (box, 87/100) | `records/box/r3_k87_100/` | `python code/certify/certify.py --preset box_87_100 --verifier frozen --corr corr_B20_{cls}.npz` |
 | Thm 9.18, Table 6 (L-prism, 37/40) | `records/lprism/` | `python code/certify/certify.py --preset lprism_37_40 --verifier frozen --corr corr_c925_{cls}.npz` |
 | Thm 9.19, Table 6 (Fichera, 169/200) | `records/fichera/k169_200/` | `python code/certify/certify.py --preset fichera_169_200 --procs 32 --corr corr_c845_{cls}.npz` |
-| Prop 5.3, Table 1 (polynomial pairs) | `records/trial/polynomial_r2/` | `python code/trial/lbb3d_trial.py verify --cert records/trial/polynomial_r2/server_runs/final_poly_cube_certs.json --out v.json` |
+| Prop 5.4, Table 1 (polynomial pairs) | `records/trial/polynomial_r2/` | `python code/trial/lbb3d_trial.py verify --cert records/trial/polynomial_r2/server_runs/final_poly_cube_certs.json --out v.json` |
 | Prop 9.5 (box), Prop 9.10 (L-prism) | `records/trial/polynomial_r3/` | see `code/trial/README.md` |
-| Thm 5.8, Table 2 (vertex-singular pairs) | `records/trial/vertex_singular/` | `python code/trial/lbb3d_vertex_enclosed.py run --spaces S5,S6,S7 --eps 1/1000000000000 --procs 8 --out final_enc_eps12.json` |
+| Thm 5.9, Table 2 (vertex-singular pairs) | `records/trial/vertex_singular/` | `python code/trial/lbb3d_vertex_enclosed.py run --spaces S5,S6,S7 --eps 1/1000000000000 --procs 8 --out final_enc_eps12.json` |
 | Lemma 7.6, Cor 7.7–7.8 (essential spectrum) | `records/ess/` | `python code/ess/lbb3d_ess_enclosure.py --spaces S8,S9,S7,S10 --procs 4 --out res_more.json` |
 | Thm 8.3 (vertex, exact) | `records/vertex/exact/` | `python code/vertex/lbb3d_vertex_exact.py verify --npz records/vertex/exact/oct_main_n64.npz --label n64 --procs 8 --full --out n64.json` |
-| Section 10.7 (Lean) | `lean/` | `cd lean/lbbcheck && lake exe cache get && lake build Lbbcheck` |
+| Section 10.6 (Lean) | `lean/` | `cd lean/lbbcheck && lake exe cache get && lake build Lbbcheck` |
 
 Full per-certificate commands, including the weaker certificates and self-checks, are in `records/README.md`.
 

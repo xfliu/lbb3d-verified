@@ -5,7 +5,7 @@
 
 | test | checks | runtime in this release (8 cores) |
 |---|---|---|
-| test_table14_hash (9 cases) | first 16 hex digits of Section 10.6 (`docs/records.md`) for every upper-bound record and verifier | < 0.01 s each |
+| test_table14_hash (9 cases) | first 16 hex digits of Section 10.5 (`docs/records.md`) for every upper-bound record and verifier | < 0.01 s each |
 | test_hashes_recorded_in_records | script/input sha256 recorded inside the JSON records (trial, r3, ess, vertex exact, vertex-singular) | 0.10 s |
 | test_cube_d8_stored_pair_exact | exact rational quotient of the stored cube d=8 pair, admissible, floor_12 = 0.689070697130 (Table 1) | 0.16 s |
 | test_cube_d8_from_scratch | `lbb3d_trial.py poly --domain cube --dlist 8 --exact 8` reproduces kappa >= 0.689070697130 | 0.24 s |

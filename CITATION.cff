@@ -6,8 +6,8 @@ authors:
   - family-names: Liu
     given-names: Xuefeng
     affiliation: "Tokyo Woman's Christian University"
-version: "1.0"
-date-released: "2026-11-24"
+version: "1.1"
+date-released: "2026-11-26"
 license: MIT
 repository-code: "https://github.com/xfliu/lbb3d-verified"
 preferred-citation:

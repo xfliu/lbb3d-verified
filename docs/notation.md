@@ -30,6 +30,6 @@ Main symbols of the paper with the place of their definition (formerly Table 1 o
 | $\kappa_{\rm PD}(m,\Phi)$ | limit of positive definiteness of a design | (6.1) |
 | $\sigma_{\rm ess}$, $\lambda_{\rm e}$, $\kappa_{\rm e}$, $L_*$ | essential spectrum, its bottom, $1-2\lambda_{\rm e}$, enclosed constant | (7.1), (7.4) |
 | $U(m)$, $U_*$, $L$, $U_{\rm cert}$ | vertex constants | (8.1), (8.2), Thm. 8.3 |
-| $\Omega_{\rm B}$, $\Omega_{\rm L}$, $\Omega_{\rm F}$, $\omega_{\rm L}$ | box, L-shaped prism, Fichera domain, L-shaped cross-section | (`oth:eq:domains`), Lem. 5.4 |
+| $\Omega_{\rm B}$, $\Omega_{\rm L}$, $\Omega_{\rm F}$, $\omega_{\rm L}$ | box, L-shaped prism, Fichera domain, L-shaped cross-section | (`oth:eq:domains`), Lem. 5.5 |
 | $\kappa_{\rm PD}^{\rm ex}$, $\kappa_\partial$ | exact and boundary floors of a design | (`oth:eq:kpd`) |
 | $B_P$, $C'\|_P$, $G_{\rm up}$ | implemented weight on a piece $P$, Gram bound | (`B-eq:BP`), (`B-eq:Gup`) |

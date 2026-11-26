@@ -22,20 +22,22 @@ Trust base. "Paper": proof in this paper or its appendix; "lit.": also in the li
 |---|---|
 | Theorem 1.1 | summary of the results below |
 | Lemmas 2.1, 2.3, 2.7, Corollary 2.8 | paper |
-| Lemmas 2.2, 2.5, Theorem 2.6 | paper (Appendix A); lit. [Costabel 2017; Costabel–Crouzeix–Dauge–Lafranche 2015] |
+| Theorem 2.6 | paper (Section 2.3); lit. [Velte 1998; Costabel 2017] |
+| Lemmas 2.2, 2.5 | lit. [Costabel 2017; Costabel–Crouzeix–Dauge–Lafranche 2015]; proofs reproduced in D2 |
+| Proposition 5.3 (explicit degree-7 pair) | paper (exact rational integrals, checkable by hand) |
 | Lemma 3.1, Proposition 3.3 | paper; symb. |
 | Lemma 3.2, Lemma 4.2, Theorem 4.7 | paper; planar analogues in Lean |
 | Lemmas 4.1, 4.4, 4.9, 4.10, 4.14 | paper |
 | Corollary 4.11, Proposition 4.13, Corollaries 4.15, 9.4, 9.7 | paper; transformation rules symb. |
 | Lemmas 9.11, 9.12, 9.13, Proposition 9.14 | paper; identities (9.14) and the idempotent relations in exact rationals |
-| Lemmas 5.1, 5.2, 5.4, 5.5, 5.7, 9.8, 9.9 | paper |
-| Proposition 5.3 | CA (exact rationals); cube: Lean |
+| Lemmas 5.1, 5.2, 5.5, 5.6, 5.8, 9.8, 9.9 | paper |
+| Proposition 5.4 | CA (exact rationals); cube: Lean |
 | Propositions 9.5, 9.15 | CA (exact rationals) |
-| Theorem 5.8, Lemma 7.6, Proposition 9.10 | CA (ball arithmetic) |
+| Theorem 5.9, Lemma 7.6, Proposition 9.10 | CA (ball arithmetic) |
 | Theorems 6.1, 9.17, 9.18; Corollaries 6.2, 9.20, 9.21 | CA; final decimal step: Lean |
 | Theorem 9.19, Corollary 9.22 | CA; final decimal step: exact rational arithmetic (not in Lean) |
 | Lemma 7.4, Theorem 7.5, Corollaries 7.7, 7.8 | paper |
-| Lemma 7.3 | lit. [Haeseler–Keller–Wojciechowski 2013, Prop. 2.1]; Appendix A.5 |
+| Lemma 7.3 | lit. [Haeseler–Keller–Wojciechowski 2013, Prop. 2.1]; Appendix A.1 |
 | Theorem 7.2 | lit. [Costabel–Crouzeix–Dauge–Lafranche 2015, Thm. 4.1] |
 | Theorem 8.3 | CA (exact rationals) |
 | Propositions 8.2, 8.5, Lemma 8.4, Corollary 8.6 | paper |

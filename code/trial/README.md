@@ -1,15 +1,15 @@
 # code/trial — trial pairs (rigorous lower bounds for kappa = upper bounds for beta)
 
-Paper results: Proposition 5.3 / Table 1 (polynomial pairs on the cube, the L-prism d=24, the Fichera domain d=20),
+Paper results: Proposition 5.4 / Table 1 (polynomial pairs on the cube, the L-prism d=24, the Fichera domain d=20),
 Proposition 9.5 (box, d=64), Proposition 9.10 (L-prism, degree 36 + edge-singular pairs, row 36*),
-Proposition 9.15 (Fichera, d=20), Appendix `docs/upper_bounds_polyhedra.md`-`docs/upper_bounds_polyhedra.md` (lower degrees), Theorem 5.8 / Table 2 (vertex-singular
+Proposition 9.15 (Fichera, d=20), Appendix `docs/upper_bounds_polyhedra.md`-`docs/upper_bounds_polyhedra.md` (lower degrees), Theorem 5.9 / Table 2 (vertex-singular
 pairs V1-V7 on the cube). beta^2 <= (1-kappa)/2 (Theorem 2.6).
 
 | file | role | frozen | sha256 (first 16) |
 |---|---|---|---|
 | lbb3d_trial.py | exact admissible polynomial pairs (Cauchy-Kovalevskaya extension), float Ritz, exact quotient; subcommands `poly`, `verify`, ... | yes | de93f32cc4334028 |
 | lbb3d_lprism_sing.py | L-prism edge-singular pairs: exact admissibility in Gaussian rationals, Arb moments, `verify` | yes | 4397201b15779f92 |
-| lbb3d_vertex_enclosed.py | vertex-singular pairs on Q=(0,1)^3, Arb face quadrature (Section 10.6 (`docs/records.md`) verifier 2ea1f7e8192cd5c8) | yes | 2ea1f7e8192cd5c8 |
+| lbb3d_vertex_enclosed.py | vertex-singular pairs on Q=(0,1)^3, Arb face quadrature (Section 10.5 (`docs/records.md`) verifier 2ea1f7e8192cd5c8) | yes | 2ea1f7e8192cd5c8 |
 | checks_r2.py, symcheck.py | consistency / symbolic admissibility checks of the vertex pairs | yes | |
 | check_quad.py, box_edge_float.py | floating-point cross-checks (not on the proof path) | yes | |
 | tools/collect_r3.py, tools/make_report.py | collectors that assembled the record JSON files | yes | |
@@ -18,7 +18,7 @@ pairs V1-V7 on the cube). beta^2 <= (1-kappa)/2 (Theorem 2.6).
 
 Exact re-verification of stored pairs (no floating point on the proof path):
 
-    # Prop. 5.3, 9.15 and Table 1 rows cube/Fichera/L-prism d=24 (record 8e453ab3..., 41 pairs)
+    # Prop. 5.4, 9.15 and Table 1 rows cube/Fichera/L-prism d=24 (record 8e453ab3..., 41 pairs)
     python -c "import json,importlib.util as u; s=u.spec_from_file_location('t','code/trial/lbb3d_trial.py'); t=u.module_from_spec(s); s.loader.exec_module(t); c=[x for x in json.load(open('records/trial/polynomial_r2/lbb3d_trial_certificates.json')) if x['domain']=='cube' and x['d']==8][0]; print(t.verify_certificate(c))"
     # whole certificate files, as on the server (records/trial/polynomial_r2/server_runs/run_final_poly.sh):
     python code/trial/lbb3d_trial.py verify --cert records/trial/polynomial_r2/server_runs/final_poly_cube_certs.json --out verify_cube.json
@@ -31,7 +31,7 @@ Recomputation from scratch (float Ritz, rounding, exact quotient):
 
     python code/trial/lbb3d_trial.py poly --domain cube --dlist 8 --exact 8 --out poly_cube_d8.json
 
-Vertex-singular pairs (Theorem 5.8, Table 2), commands of records/trial/vertex_singular/server_runs/run_final_enc.sh:
+Vertex-singular pairs (Theorem 5.9, Table 2), commands of records/trial/vertex_singular/server_runs/run_final_enc.sh:
 
     python code/trial/lbb3d_vertex_enclosed.py run --spaces S1,S2,S3,S4,S5,S6,S7 --eps 1/1000000000 --procs 8 --out final_enc_main.json
     python code/trial/lbb3d_vertex_enclosed.py run --spaces S5,S6,S7 --eps 1/1000000000000 --procs 8 --out final_enc_eps12.json

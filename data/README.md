@@ -26,7 +26,7 @@ Original names (provenance):
 
 How to check: `sha256sum -c SHA256SUMS` (in this directory). Every sha256 above equals the `data_sha256` field of the
 certificate JSONs in `records/` that use this file (checked by `tests/test_certify_smoke.py::test_data_hashes_match_certificates`).
-The first 16 hex digits are those printed in Section 10.6 (`docs/records.md`) of the paper (cube n = 32 `f1ff217aae1403f9`, n = 16 `102a1ae10feeaa95`,
+The first 16 hex digits are those printed in Section 10.5 (`docs/records.md`) of the paper (cube n = 32 `f1ff217aae1403f9`, n = 16 `102a1ae10feeaa95`,
 box `7b37e68b1a93106e`, L-prism `d5e75392f88f925f`, Fichera G2 `fa851496b59c104c`).
 
 The design code that produced these files (floating-point SDP) is in `code/design/` (separate part of this repository) and, for the

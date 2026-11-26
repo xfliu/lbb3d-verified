@@ -7,7 +7,7 @@
 
 ## 1. Polynomial trial pairs (Section 5.1)
 
-Table P is the full version of Table 1 of the paper; the paper keeps the cube row $d=48$ and the rows of the other domains. The computation is described in Section 5.1 of the paper (Proposition 5.3).
+Table P is the full version of Table 1 of the paper; the paper keeps the cube row $d=48$ and the rows of the other domains. The computation is described in Section 5.1 of the paper (Proposition 5.4).
 
 **Table P.** Lower bounds for $\kappa$ from polynomial trial pairs of degree $d$ (rational coefficients, exact quotients), and the resulting upper bounds for $\beta$. $^\ast$: polynomials of degree $36$ enriched by pairs singular at the re-entrant edge (exponents from $\sin(\lambda\omega)=\pm\lambda\sin\omega/\kappa^\sharp$, $\omega=\frac{3\pi}2$, at the design value $\kappa^\sharp=0.913$ of Section `oth:ssec:lp`; polynomial in $z$ up to degree $8$); exact admissibility, Gram entries enclosed in ball arithmetic.
 
@@ -44,14 +44,14 @@ The rounding to exact rational frames is described in Section `B-sec:faceint` of
 | V3 | 5 | $3\times7$ | 26 | Table V |
 | V4 | 9 | $3\times10$ | 39 | Table V |
 | V5 | 9 | $3\times14$ | 51 | Table V |
-| V6 | 9 | $3\times18$ | 63 | Theorem 5.8, Tables V, E |
+| V6 | 9 | $3\times18$ | 63 | Theorem 5.9, Tables V, E |
 | V7 | 13 | $3\times14\ (3)$ | 139 | Tables V, E |
 | V8 | 9 | $3\times22$ | 75 | Table E |
 | V9 | 9 | $3\times26$ | 87 | Lemma 7.6, Table E |
 
 ## 3. Enclosed Rayleigh quotients on the cube
 
-Table V is the full version of the V6 row of Table 2 of the paper (Theorem 5.8 uses V6).
+Table V is the full version of the V6 row of Table 2 of the paper (Theorem 5.9 uses V6).
 
 **Table V.** Enclosed Rayleigh quotients (5.16) of vertex-singular trial pairs on the cube: $J$ frames, $4J$ real coefficients, $\epsilon=10^{-12}$ for V5–V7 and $10^{-9}$ for V1–V4.
 
@@ -71,9 +71,9 @@ Table V is the full version of the V6 row of Table 2 of the paper (Theorem 5.8 u
 
 (b) Table E lists a second enclosure for V6 at $\epsilon=10^{-12}$, with a different midpoint. There the coefficient vector is the one refined by inverse iteration and rounded to dyadic rationals; here it is the floating-point Ritz vector rounded to Gaussian rationals. Both are valid lower bounds.
 
-(c) $\beta^2<\frac12-\frac1\pi$ already follows from Proposition 5.3: for $d=48$, $(1-0.743070318916)/2=0.128464840542$.
+(c) $\beta^2<\frac12-\frac1\pi$ already follows from Proposition 5.4: for $d=48$, $(1-0.743070318916)/2=0.128464840542$.
 
-(d) The quotients agree to $10^{-10}$ with the numerical angular value $L\approx0.7672045620$ of Remark `B-rem:vnum` (now in `docs/vertex.md`) (not certified), as they should for $\epsilon\to0$. Corollary 7.8(c) improves Theorem 5.8 by about $1.4\cdot10^{-10}$, to $\kappa\ge L_*=0.767204562046$; both give $\beta\le0.3411711$.
+(d) The quotients agree to $10^{-10}$ with the numerical angular value $L\approx0.7672045620$ of Remark `B-rem:vnum` (now in `docs/vertex.md`) (not certified), as they should for $\epsilon\to0$. Corollary 7.8(c) improves Theorem 5.9 by about $1.4\cdot10^{-10}$, to $\kappa\ge L_*=0.767204562046$; both give $\beta\le0.3411711$.
 
 ## 4. Enclosed limit quotients (Section 7)
 

@@ -76,7 +76,7 @@ def test_hashes_recorded_in_records():
         assert sha256(p("records/trial/vertex_singular/server_runs", f)) == row["sha256"]
 
 
-# 2. cube, degree 8 (Proposition 5.3, Table 2: kappa >= 0.689070697130)
+# 2. cube, degree 8 (Proposition 5.4, Table 2: kappa >= 0.689070697130)
 def _load_trial():
     spec = importlib.util.spec_from_file_location("lbb3d_trial", p("code/trial/lbb3d_trial.py"))
     mod = importlib.util.module_from_spec(spec)
